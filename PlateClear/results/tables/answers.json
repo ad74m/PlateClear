@@ -1,0 +1,30 @@
+{
+  "visibility": {
+    "method": "Gaussian",
+    "value": 0.23606886492510729,
+    "basis": "edge SSIM",
+    "meaningful": false,
+    "text": "No meaningful gain: best is Gaussian, edge SSIM 0.236 vs 0.233 for the blurred input."
+  },
+  "low_light": {
+    "method": "Gaussian",
+    "value": 0.07219304259586679,
+    "basis": "PSNR change on low-light images (dB)",
+    "meaningful": false,
+    "text": "No gain: Gaussian +0.07 dB. HE, CLAHE, Hybrid lose 3 to 18 dB."
+  },
+  "deblur_clean": {
+    "method": "none",
+    "value": NaN,
+    "basis": "no method sharpened without extra noise",
+    "meaningful": false,
+    "text": "None: HE raises sharpness 7.2 -> 112.9 but noise 0.27 -> 0.93."
+  },
+  "edges": {
+    "method": "Gaussian",
+    "value": 0.23606886492510729,
+    "basis": "edge SSIM",
+    "meaningful": false,
+    "text": "CLAHE, Gamma, Unsharp, Wiener, Gaussian, Median stay near the baseline (0.233). HE 0.170, Hybrid 0.189 damage edges."
+  }
+}

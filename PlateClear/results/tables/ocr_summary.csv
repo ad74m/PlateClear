@@ -1,0 +1,19 @@
+engine,method,charAcc,exact,answered
+rapidocr,Blurred (no enhancement),0.209,0.042,0.533
+tesseract,Blurred (no enhancement),0.018,0.0,0.342
+rapidocr,HE,0.188,0.025,0.492
+tesseract,HE,0.014,0.0,0.383
+rapidocr,CLAHE,0.21,0.033,0.525
+tesseract,CLAHE,0.023,0.0,0.425
+rapidocr,Gamma,0.209,0.042,0.533
+tesseract,Gamma,0.018,0.0,0.342
+rapidocr,Unsharp,0.206,0.033,0.55
+tesseract,Unsharp,0.024,0.0,0.417
+rapidocr,Wiener,0.207,0.033,0.533
+tesseract,Wiener,0.018,0.0,0.35
+rapidocr,Gaussian,0.213,0.033,0.558
+tesseract,Gaussian,0.017,0.0,0.408
+rapidocr,Median,0.22,0.033,0.533
+tesseract,Median,0.016,0.0,0.433
+rapidocr,Hybrid,0.175,0.033,0.533
+tesseract,Hybrid,0.018,0.0,0.367

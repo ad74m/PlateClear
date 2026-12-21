@@ -1,0 +1,37 @@
+condition,engine,method,charAcc,exact
+normal,rapidocr,Blurred (no enhancement),0.212,0.048
+normal,tesseract,Blurred (no enhancement),0.013,0.0
+normal,rapidocr,HE,0.199,0.032
+normal,tesseract,HE,0.016,0.0
+normal,rapidocr,CLAHE,0.218,0.032
+normal,tesseract,CLAHE,0.029,0.0
+normal,rapidocr,Gamma,0.212,0.048
+normal,tesseract,Gamma,0.013,0.0
+normal,rapidocr,Unsharp,0.207,0.032
+normal,tesseract,Unsharp,0.029,0.0
+normal,rapidocr,Wiener,0.205,0.032
+normal,tesseract,Wiener,0.021,0.0
+normal,rapidocr,Gaussian,0.22,0.048
+normal,tesseract,Gaussian,0.018,0.0
+normal,rapidocr,Median,0.225,0.048
+normal,tesseract,Median,0.013,0.0
+normal,rapidocr,Hybrid,0.196,0.032
+normal,tesseract,Hybrid,0.018,0.0
+low_light,rapidocr,Blurred (no enhancement),0.206,0.034
+low_light,tesseract,Blurred (no enhancement),0.023,0.0
+low_light,rapidocr,HE,0.176,0.017
+low_light,tesseract,HE,0.011,0.0
+low_light,rapidocr,CLAHE,0.201,0.034
+low_light,tesseract,CLAHE,0.017,0.0
+low_light,rapidocr,Gamma,0.206,0.034
+low_light,tesseract,Gamma,0.023,0.0
+low_light,rapidocr,Unsharp,0.204,0.034
+low_light,tesseract,Unsharp,0.019,0.0
+low_light,rapidocr,Wiener,0.209,0.034
+low_light,tesseract,Wiener,0.014,0.0
+low_light,rapidocr,Gaussian,0.206,0.017
+low_light,tesseract,Gaussian,0.017,0.0
+low_light,rapidocr,Median,0.214,0.017
+low_light,tesseract,Median,0.02,0.0
+low_light,rapidocr,Hybrid,0.154,0.034
+low_light,tesseract,Hybrid,0.017,0.0

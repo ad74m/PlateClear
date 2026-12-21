@@ -1,0 +1,2161 @@
+id,condition,method,engine,truth,pred,conf,charAcc,exact,answered
+LPBlur/grab8025,normal,Blurred (no enhancement),rapidocr,E0E09V,9,0.1361789368093013,0.1666666666666666,0.0,1.0
+LPBlur/grab8025,normal,Blurred (no enhancement),tesseract,E0E09V,,0.0,0.0,0.0,0.0
+LPBlur/grab8025,normal,HE,rapidocr,E0E09V,EE2,0.3415032078822453,0.3333333333333333,0.0,1.0
+LPBlur/grab8025,normal,HE,tesseract,E0E09V,L,0.0,0.0,0.0,1.0
+LPBlur/grab8025,normal,CLAHE,rapidocr,E0E09V,EE,0.1183203632632891,0.3333333333333333,0.0,1.0
+LPBlur/grab8025,normal,CLAHE,tesseract,E0E09V,,0.0,0.0,0.0,0.0
+LPBlur/grab8025,normal,Gamma,rapidocr,E0E09V,9,0.1361789368093013,0.1666666666666666,0.0,1.0
+LPBlur/grab8025,normal,Gamma,tesseract,E0E09V,,0.0,0.0,0.0,0.0
+LPBlur/grab8025,normal,Unsharp,rapidocr,E0E09V,9,0.1711416915059089,0.1666666666666666,0.0,1.0
+LPBlur/grab8025,normal,Unsharp,tesseract,E0E09V,,0.0,0.0,0.0,0.0
+LPBlur/grab8025,normal,Wiener,rapidocr,E0E09V,9,0.1343173533678054,0.1666666666666666,0.0,1.0
+LPBlur/grab8025,normal,Wiener,tesseract,E0E09V,,0.0,0.0,0.0,0.0
+LPBlur/grab8025,normal,Gaussian,rapidocr,E0E09V,9,0.1193113798896471,0.1666666666666666,0.0,1.0
+LPBlur/grab8025,normal,Gaussian,tesseract,E0E09V,,0.0,0.0,0.0,0.0
+LPBlur/grab8025,normal,Median,rapidocr,E0E09V,9,0.1566949412226677,0.1666666666666666,0.0,1.0
+LPBlur/grab8025,normal,Median,tesseract,E0E09V,,0.0,0.0,0.0,0.0
+LPBlur/grab8025,normal,Hybrid,rapidocr,E0E09V,E,0.1932463273406028,0.1666666666666666,0.0,1.0
+LPBlur/grab8025,normal,Hybrid,tesseract,E0E09V,E,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab582,normal,Blurred (no enhancement),rapidocr,EC38X0,,0.0,0.0,0.0,0.0
+LPBlur/grab582,normal,Blurred (no enhancement),tesseract,EC38X0,S,0.0,0.0,0.0,1.0
+LPBlur/grab582,normal,HE,rapidocr,EC38X0,,0.0,0.0,0.0,0.0
+LPBlur/grab582,normal,HE,tesseract,EC38X0,S,0.0,0.0,0.0,1.0
+LPBlur/grab582,normal,CLAHE,rapidocr,EC38X0,8,0.1569025069475174,0.1666666666666666,0.0,1.0
+LPBlur/grab582,normal,CLAHE,tesseract,EC38X0,E4,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab582,normal,Gamma,rapidocr,EC38X0,,0.0,0.0,0.0,0.0
+LPBlur/grab582,normal,Gamma,tesseract,EC38X0,S,0.0,0.0,0.0,1.0
+LPBlur/grab582,normal,Unsharp,rapidocr,EC38X0,,0.0,0.0,0.0,0.0
+LPBlur/grab582,normal,Unsharp,tesseract,EC38X0,S,0.0,0.0,0.0,1.0
+LPBlur/grab582,normal,Wiener,rapidocr,EC38X0,,0.0,0.0,0.0,0.0
+LPBlur/grab582,normal,Wiener,tesseract,EC38X0,,0.0,0.0,0.0,0.0
+LPBlur/grab582,normal,Gaussian,rapidocr,EC38X0,,0.1248391233384609,0.0,0.0,0.0
+LPBlur/grab582,normal,Gaussian,tesseract,EC38X0,2,0.0,0.0,0.0,1.0
+LPBlur/grab582,normal,Median,rapidocr,EC38X0,,0.1202968992292881,0.0,0.0,0.0
+LPBlur/grab582,normal,Median,tesseract,EC38X0,20,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab582,normal,Hybrid,rapidocr,EC38X0,,0.0,0.0,0.0,0.0
+LPBlur/grab582,normal,Hybrid,tesseract,EC38X0,,0.0,0.0,0.0,0.0
+LPBlur/grab3219,normal,Blurred (no enhancement),rapidocr,EM19K1,EM9KL,0.5923636307319006,0.6666666666666667,0.0,1.0
+LPBlur/grab3219,normal,Blurred (no enhancement),tesseract,EM19K1,,0.0,0.0,0.0,0.0
+LPBlur/grab3219,normal,HE,rapidocr,EM19K1,EM19KI,0.6287144465105874,0.8333333333333334,0.0,1.0
+LPBlur/grab3219,normal,HE,tesseract,EM19K1,,0.0,0.0,0.0,0.0
+LPBlur/grab3219,normal,CLAHE,rapidocr,EM19K1,EMI9KL,0.5857177930218833,0.6666666666666667,0.0,1.0
+LPBlur/grab3219,normal,CLAHE,tesseract,EM19K1,4,0.0,0.0,0.0,1.0
+LPBlur/grab3219,normal,Gamma,rapidocr,EM19K1,EM9KL,0.5923636307319006,0.6666666666666667,0.0,1.0
+LPBlur/grab3219,normal,Gamma,tesseract,EM19K1,,0.0,0.0,0.0,0.0
+LPBlur/grab3219,normal,Unsharp,rapidocr,EM19K1,EM9KL,0.6229341377814611,0.6666666666666667,0.0,1.0
+LPBlur/grab3219,normal,Unsharp,tesseract,EM19K1,,0.0,0.0,0.0,0.0
+LPBlur/grab3219,normal,Wiener,rapidocr,EM19K1,EMI9KL,0.5768200669969831,0.6666666666666667,0.0,1.0
+LPBlur/grab3219,normal,Wiener,tesseract,EM19K1,,0.0,0.0,0.0,0.0
+LPBlur/grab3219,normal,Gaussian,rapidocr,EM19K1,EMISKL,0.5856454542704991,0.5,0.0,1.0
+LPBlur/grab3219,normal,Gaussian,tesseract,EM19K1,,0.0,0.0,0.0,0.0
+LPBlur/grab3219,normal,Median,rapidocr,EM19K1,EM9KL,0.543583964308103,0.6666666666666667,0.0,1.0
+LPBlur/grab3219,normal,Median,tesseract,EM19K1,,0.0,0.0,0.0,0.0
+LPBlur/grab3219,normal,Hybrid,rapidocr,EM19K1,MSKL,0.5143194019794464,0.3333333333333333,0.0,1.0
+LPBlur/grab3219,normal,Hybrid,tesseract,EM19K1,IE,0.0,0.0,0.0,1.0
+LPBlur/grab1807,low_light,Blurred (no enhancement),rapidocr,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Blurred (no enhancement),tesseract,EH89Z9,TE,0.0,0.0,0.0,1.0
+LPBlur/grab1807,low_light,HE,rapidocr,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,HE,tesseract,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,CLAHE,rapidocr,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,CLAHE,tesseract,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Gamma,rapidocr,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Gamma,tesseract,EH89Z9,TE,0.0,0.0,0.0,1.0
+LPBlur/grab1807,low_light,Unsharp,rapidocr,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Unsharp,tesseract,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Wiener,rapidocr,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Wiener,tesseract,EH89Z9,OO,0.0,0.0,0.0,1.0
+LPBlur/grab1807,low_light,Gaussian,rapidocr,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Gaussian,tesseract,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Median,rapidocr,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Median,tesseract,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Hybrid,rapidocr,EH89Z9,,0.0,0.0,0.0,0.0
+LPBlur/grab1807,low_light,Hybrid,tesseract,EH89Z9,IF,0.0,0.0,0.0,1.0
+LPBlur/grab5721,normal,Blurred (no enhancement),rapidocr,BDS5189,IS7,0.4663504287600517,0.1428571428571429,0.0,1.0
+LPBlur/grab5721,normal,Blurred (no enhancement),tesseract,BDS5189,TT,0.0,0.0,0.0,1.0
+LPBlur/grab5721,normal,HE,rapidocr,BDS5189,ISTE,0.3843391090631485,0.1428571428571429,0.0,1.0
+LPBlur/grab5721,normal,HE,tesseract,BDS5189,JSS,0.0,0.1428571428571429,0.0,1.0
+LPBlur/grab5721,normal,CLAHE,rapidocr,BDS5189,1S7,0.4765812680125236,0.1428571428571429,0.0,1.0
+LPBlur/grab5721,normal,CLAHE,tesseract,BDS5189,BS,0.0,0.2857142857142857,0.0,1.0
+LPBlur/grab5721,normal,Gamma,rapidocr,BDS5189,IS7,0.4663504287600517,0.1428571428571429,0.0,1.0
+LPBlur/grab5721,normal,Gamma,tesseract,BDS5189,TT,0.0,0.0,0.0,1.0
+LPBlur/grab5721,normal,Unsharp,rapidocr,BDS5189,1S7,0.4625956937670707,0.1428571428571429,0.0,1.0
+LPBlur/grab5721,normal,Unsharp,tesseract,BDS5189,BSS,0.0,0.2857142857142857,0.0,1.0
+LPBlur/grab5721,normal,Wiener,rapidocr,BDS5189,IS7,0.4258333705365658,0.1428571428571429,0.0,1.0
+LPBlur/grab5721,normal,Wiener,tesseract,BDS5189,BSS,0.0,0.2857142857142857,0.0,1.0
+LPBlur/grab5721,normal,Gaussian,rapidocr,BDS5189,1S78,0.3598305717110633,0.2857142857142857,0.0,1.0
+LPBlur/grab5721,normal,Gaussian,tesseract,BDS5189,BSS,0.0,0.2857142857142857,0.0,1.0
+LPBlur/grab5721,normal,Median,rapidocr,BDS5189,1S78,0.3600291848182678,0.2857142857142857,0.0,1.0
+LPBlur/grab5721,normal,Median,tesseract,BDS5189,SS,0.0,0.1428571428571429,0.0,1.0
+LPBlur/grab5721,normal,Hybrid,rapidocr,BDS5189,IS7E,0.3837086766958236,0.1428571428571429,0.0,1.0
+LPBlur/grab5721,normal,Hybrid,tesseract,BDS5189,ES,0.0,0.1428571428571429,0.0,1.0
+LPBlur/grab2762,low_light,Blurred (no enhancement),rapidocr,UT6X56,T6N56,0.8114766478538513,0.6666666666666667,0.0,1.0
+LPBlur/grab2762,low_light,Blurred (no enhancement),tesseract,UT6X56,,0.0,0.0,0.0,0.0
+LPBlur/grab2762,low_light,HE,rapidocr,UT6X56,T6K56,0.8798345029354095,0.6666666666666667,0.0,1.0
+LPBlur/grab2762,low_light,HE,tesseract,UT6X56,,0.0,0.0,0.0,0.0
+LPBlur/grab2762,low_light,CLAHE,rapidocr,UT6X56,T6N56,0.8314468065897623,0.6666666666666667,0.0,1.0
+LPBlur/grab2762,low_light,CLAHE,tesseract,UT6X56,7A,0.0,0.0,0.0,1.0
+LPBlur/grab2762,low_light,Gamma,rapidocr,UT6X56,T6N56,0.8114766478538513,0.6666666666666667,0.0,1.0
+LPBlur/grab2762,low_light,Gamma,tesseract,UT6X56,,0.0,0.0,0.0,0.0
+LPBlur/grab2762,low_light,Unsharp,rapidocr,UT6X56,T6N56,0.8048867459098498,0.6666666666666667,0.0,1.0
+LPBlur/grab2762,low_light,Unsharp,tesseract,UT6X56,4,0.0,0.0,0.0,1.0
+LPBlur/grab2762,low_light,Wiener,rapidocr,UT6X56,T6356,0.7539561515053114,0.6666666666666667,0.0,1.0
+LPBlur/grab2762,low_light,Wiener,tesseract,UT6X56,,0.0,0.0,0.0,0.0
+LPBlur/grab2762,low_light,Gaussian,rapidocr,UT6X56,T6N56,0.7562568833430608,0.6666666666666667,0.0,1.0
+LPBlur/grab2762,low_light,Gaussian,tesseract,UT6X56,,0.0,0.0,0.0,0.0
+LPBlur/grab2762,low_light,Median,rapidocr,UT6X56,T6N56,0.8250777820746104,0.6666666666666667,0.0,1.0
+LPBlur/grab2762,low_light,Median,tesseract,UT6X56,,0.0,0.0,0.0,0.0
+LPBlur/grab2762,low_light,Hybrid,rapidocr,UT6X56,T6K56,0.7798375636339188,0.6666666666666667,0.0,1.0
+LPBlur/grab2762,low_light,Hybrid,tesseract,UT6X56,BC3,0.0,0.0,0.0,1.0
+LPBlur/grab4778,normal,Blurred (no enhancement),rapidocr,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,Blurred (no enhancement),tesseract,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,HE,rapidocr,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,HE,tesseract,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,CLAHE,rapidocr,E9175E,P,0.0608904622495174,0.0,0.0,1.0
+LPBlur/grab4778,normal,CLAHE,tesseract,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,Gamma,rapidocr,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,Gamma,tesseract,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,Unsharp,rapidocr,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,Unsharp,tesseract,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,Wiener,rapidocr,E9175E,A,0.1004711091518402,0.0,0.0,1.0
+LPBlur/grab4778,normal,Wiener,tesseract,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,Gaussian,rapidocr,E9175E,A,0.0697631984949112,0.0,0.0,1.0
+LPBlur/grab4778,normal,Gaussian,tesseract,E9175E,J,0.0,0.0,0.0,1.0
+LPBlur/grab4778,normal,Median,rapidocr,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,Median,tesseract,E9175E,S,0.0,0.0,0.0,1.0
+LPBlur/grab4778,normal,Hybrid,rapidocr,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab4778,normal,Hybrid,tesseract,E9175E,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Blurred (no enhancement),rapidocr,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Blurred (no enhancement),tesseract,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,HE,rapidocr,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,HE,tesseract,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,CLAHE,rapidocr,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,CLAHE,tesseract,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Gamma,rapidocr,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Gamma,tesseract,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Unsharp,rapidocr,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Unsharp,tesseract,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Wiener,rapidocr,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Wiener,tesseract,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Gaussian,rapidocr,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Gaussian,tesseract,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Median,rapidocr,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Median,tesseract,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Hybrid,rapidocr,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab5253,low_light,Hybrid,tesseract,U9860D,,0.0,0.0,0.0,0.0
+LPBlur/grab2008,normal,Blurred (no enhancement),rapidocr,EE56P8,,0.174553632736206,0.0,0.0,0.0
+LPBlur/grab2008,normal,Blurred (no enhancement),tesseract,EE56P8,,0.0,0.0,0.0,0.0
+LPBlur/grab2008,normal,HE,rapidocr,EE56P8,,0.2695014476776123,0.0,0.0,0.0
+LPBlur/grab2008,normal,HE,tesseract,EE56P8,,0.0,0.0,0.0,0.0
+LPBlur/grab2008,normal,CLAHE,rapidocr,EE56P8,,0.1330698579549789,0.0,0.0,0.0
+LPBlur/grab2008,normal,CLAHE,tesseract,EE56P8,,0.0,0.0,0.0,0.0
+LPBlur/grab2008,normal,Gamma,rapidocr,EE56P8,,0.174553632736206,0.0,0.0,0.0
+LPBlur/grab2008,normal,Gamma,tesseract,EE56P8,,0.0,0.0,0.0,0.0
+LPBlur/grab2008,normal,Unsharp,rapidocr,EE56P8,,0.1711499094963073,0.0,0.0,0.0
+LPBlur/grab2008,normal,Unsharp,tesseract,EE56P8,,0.0,0.0,0.0,0.0
+LPBlur/grab2008,normal,Wiener,rapidocr,EE56P8,,0.1433237493038177,0.0,0.0,0.0
+LPBlur/grab2008,normal,Wiener,tesseract,EE56P8,,0.0,0.0,0.0,0.0
+LPBlur/grab2008,normal,Gaussian,rapidocr,EE56P8,,0.2094604521989822,0.0,0.0,0.0
+LPBlur/grab2008,normal,Gaussian,tesseract,EE56P8,,0.0,0.0,0.0,0.0
+LPBlur/grab2008,normal,Median,rapidocr,EE56P8,,0.1770652532577514,0.0,0.0,0.0
+LPBlur/grab2008,normal,Median,tesseract,EE56P8,,0.0,0.0,0.0,0.0
+LPBlur/grab2008,normal,Hybrid,rapidocr,EE56P8,R,0.0879430547356605,0.0,0.0,1.0
+LPBlur/grab2008,normal,Hybrid,tesseract,EE56P8,,0.0,0.0,0.0,0.0
+LPBlur/grab9163,low_light,Blurred (no enhancement),rapidocr,E7D83F,E,0.192299023270607,0.1666666666666666,0.0,1.0
+LPBlur/grab9163,low_light,Blurred (no enhancement),tesseract,E7D83F,,0.0,0.0,0.0,0.0
+LPBlur/grab9163,low_light,HE,rapidocr,E7D83F,E,0.4762943685054779,0.1666666666666666,0.0,1.0
+LPBlur/grab9163,low_light,HE,tesseract,E7D83F,,0.0,0.0,0.0,0.0
+LPBlur/grab9163,low_light,CLAHE,rapidocr,E7D83F,,0.1203953102231025,0.0,0.0,0.0
+LPBlur/grab9163,low_light,CLAHE,tesseract,E7D83F,EA,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab9163,low_light,Gamma,rapidocr,E7D83F,E,0.192299023270607,0.1666666666666666,0.0,1.0
+LPBlur/grab9163,low_light,Gamma,tesseract,E7D83F,,0.0,0.0,0.0,0.0
+LPBlur/grab9163,low_light,Unsharp,rapidocr,E7D83F,E,0.2965271770954132,0.1666666666666666,0.0,1.0
+LPBlur/grab9163,low_light,Unsharp,tesseract,E7D83F,,0.0,0.0,0.0,0.0
+LPBlur/grab9163,low_light,Wiener,rapidocr,E7D83F,,0.132932499051094,0.0,0.0,0.0
+LPBlur/grab9163,low_light,Wiener,tesseract,E7D83F,A,0.0,0.0,0.0,1.0
+LPBlur/grab9163,low_light,Gaussian,rapidocr,E7D83F,E,0.1601019501686096,0.1666666666666666,0.0,1.0
+LPBlur/grab9163,low_light,Gaussian,tesseract,E7D83F,,0.0,0.0,0.0,0.0
+LPBlur/grab9163,low_light,Median,rapidocr,E7D83F,,0.0,0.0,0.0,0.0
+LPBlur/grab9163,low_light,Median,tesseract,E7D83F,,0.0,0.0,0.0,0.0
+LPBlur/grab9163,low_light,Hybrid,rapidocr,E7D83F,,0.2143442183732986,0.0,0.0,0.0
+LPBlur/grab9163,low_light,Hybrid,tesseract,E7D83F,,0.0,0.0,0.0,0.0
+LPBlur/grab7214,normal,Blurred (no enhancement),rapidocr,EJT581,,0.2174150198698043,0.0,0.0,0.0
+LPBlur/grab7214,normal,Blurred (no enhancement),tesseract,EJT581,SE7,0.0,0.0,0.0,1.0
+LPBlur/grab7214,normal,HE,rapidocr,EJT581,,0.2829101979732513,0.0,0.0,0.0
+LPBlur/grab7214,normal,HE,tesseract,EJT581,,0.0,0.0,0.0,0.0
+LPBlur/grab7214,normal,CLAHE,rapidocr,EJT581,,0.1871170699596405,0.0,0.0,0.0
+LPBlur/grab7214,normal,CLAHE,tesseract,EJT581,SET,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab7214,normal,Gamma,rapidocr,EJT581,,0.2174150198698043,0.0,0.0,0.0
+LPBlur/grab7214,normal,Gamma,tesseract,EJT581,SE7,0.0,0.0,0.0,1.0
+LPBlur/grab7214,normal,Unsharp,rapidocr,EJT581,,0.1972778141498565,0.0,0.0,0.0
+LPBlur/grab7214,normal,Unsharp,tesseract,EJT581,EJ,0.0,0.3333333333333333,0.0,1.0
+LPBlur/grab7214,normal,Wiener,rapidocr,EJT581,,0.2842141389846802,0.0,0.0,0.0
+LPBlur/grab7214,normal,Wiener,tesseract,EJT581,7,0.0,0.0,0.0,1.0
+LPBlur/grab7214,normal,Gaussian,rapidocr,EJT581,,0.2927815318107605,0.0,0.0,0.0
+LPBlur/grab7214,normal,Gaussian,tesseract,EJT581,SE7,0.0,0.0,0.0,1.0
+LPBlur/grab7214,normal,Median,rapidocr,EJT581,,0.2593506872653961,0.0,0.0,0.0
+LPBlur/grab7214,normal,Median,tesseract,EJT581,SEI,0.0,0.0,0.0,1.0
+LPBlur/grab7214,normal,Hybrid,rapidocr,EJT581,,0.0,0.0,0.0,0.0
+LPBlur/grab7214,normal,Hybrid,tesseract,EJT581,,0.0,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Blurred (no enhancement),rapidocr,J1PP35,,0.1738563030958175,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Blurred (no enhancement),tesseract,J1PP35,3,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab9927,low_light,HE,rapidocr,J1PP35,,0.3284375667572021,0.0,0.0,0.0
+LPBlur/grab9927,low_light,HE,tesseract,J1PP35,,0.0,0.0,0.0,0.0
+LPBlur/grab9927,low_light,CLAHE,rapidocr,J1PP35,,0.0900646820664405,0.0,0.0,0.0
+LPBlur/grab9927,low_light,CLAHE,tesseract,J1PP35,,0.0,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Gamma,rapidocr,J1PP35,,0.1738563030958175,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Gamma,tesseract,J1PP35,3,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab9927,low_light,Unsharp,rapidocr,J1PP35,,0.1947658658027649,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Unsharp,tesseract,J1PP35,,0.0,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Wiener,rapidocr,J1PP35,,0.0,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Wiener,tesseract,J1PP35,,0.0,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Gaussian,rapidocr,J1PP35,,0.0,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Gaussian,tesseract,J1PP35,S,0.0,0.0,0.0,1.0
+LPBlur/grab9927,low_light,Median,rapidocr,J1PP35,,0.0,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Median,tesseract,J1PP35,3,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab9927,low_light,Hybrid,rapidocr,J1PP35,,0.1156620780626932,0.0,0.0,0.0
+LPBlur/grab9927,low_light,Hybrid,tesseract,J1PP35,,0.0,0.0,0.0,0.0
+LPBlur/grab3063,low_light,Blurred (no enhancement),rapidocr,EA9449,,0.1969026327133178,0.0,0.0,0.0
+LPBlur/grab3063,low_light,Blurred (no enhancement),tesseract,EA9449,,0.0,0.0,0.0,0.0
+LPBlur/grab3063,low_light,HE,rapidocr,EA9449,,0.0,0.0,0.0,0.0
+LPBlur/grab3063,low_light,HE,tesseract,EA9449,,0.0,0.0,0.0,0.0
+LPBlur/grab3063,low_light,CLAHE,rapidocr,EA9449,EL49,0.2976840659976005,0.5,0.0,1.0
+LPBlur/grab3063,low_light,CLAHE,tesseract,EA9449,FP,0.0,0.0,0.0,1.0
+LPBlur/grab3063,low_light,Gamma,rapidocr,EA9449,,0.1969026327133178,0.0,0.0,0.0
+LPBlur/grab3063,low_light,Gamma,tesseract,EA9449,,0.0,0.0,0.0,0.0
+LPBlur/grab3063,low_light,Unsharp,rapidocr,EA9449,E,0.2166042625904083,0.1666666666666666,0.0,1.0
+LPBlur/grab3063,low_light,Unsharp,tesseract,EA9449,,0.0,0.0,0.0,0.0
+LPBlur/grab3063,low_light,Wiener,rapidocr,EA9449,E,0.2329289317131042,0.1666666666666666,0.0,1.0
+LPBlur/grab3063,low_light,Wiener,tesseract,EA9449,,0.0,0.0,0.0,0.0
+LPBlur/grab3063,low_light,Gaussian,rapidocr,EA9449,,0.0,0.0,0.0,0.0
+LPBlur/grab3063,low_light,Gaussian,tesseract,EA9449,,0.0,0.0,0.0,0.0
+LPBlur/grab3063,low_light,Median,rapidocr,EA9449,,0.1582833379507064,0.0,0.0,0.0
+LPBlur/grab3063,low_light,Median,tesseract,EA9449,3,0.0,0.0,0.0,1.0
+LPBlur/grab3063,low_light,Hybrid,rapidocr,EA9449,EL6LS,0.3330770313739776,0.1666666666666666,0.0,1.0
+LPBlur/grab3063,low_light,Hybrid,tesseract,EA9449,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,Blurred (no enhancement),rapidocr,EF31798,3,0.0994724035263061,0.1428571428571429,0.0,1.0
+LPBlur/grab1400,normal,Blurred (no enhancement),tesseract,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,HE,rapidocr,EF31798,,0.0682712420821189,0.0,0.0,0.0
+LPBlur/grab1400,normal,HE,tesseract,EF31798,B,0.0,0.0,0.0,1.0
+LPBlur/grab1400,normal,CLAHE,rapidocr,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,CLAHE,tesseract,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,Gamma,rapidocr,EF31798,3,0.0994724035263061,0.1428571428571429,0.0,1.0
+LPBlur/grab1400,normal,Gamma,tesseract,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,Unsharp,rapidocr,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,Unsharp,tesseract,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,Wiener,rapidocr,EF31798,3,0.1165705869595209,0.1428571428571429,0.0,1.0
+LPBlur/grab1400,normal,Wiener,tesseract,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,Gaussian,rapidocr,EF31798,,0.1168954446911811,0.0,0.0,0.0
+LPBlur/grab1400,normal,Gaussian,tesseract,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,Median,rapidocr,EF31798,3,0.0987881608307361,0.1428571428571429,0.0,1.0
+LPBlur/grab1400,normal,Median,tesseract,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab1400,normal,Hybrid,rapidocr,EF31798,3,0.1574586033821106,0.1428571428571429,0.0,1.0
+LPBlur/grab1400,normal,Hybrid,tesseract,EF31798,,0.0,0.0,0.0,0.0
+LPBlur/grab4808,low_light,Blurred (no enhancement),rapidocr,EJ8K20,E,0.3095810711383819,0.1666666666666666,0.0,1.0
+LPBlur/grab4808,low_light,Blurred (no enhancement),tesseract,EJ8K20,,0.0,0.0,0.0,0.0
+LPBlur/grab4808,low_light,HE,rapidocr,EJ8K20,E,0.1451533287763595,0.1666666666666666,0.0,1.0
+LPBlur/grab4808,low_light,HE,tesseract,EJ8K20,,0.0,0.0,0.0,0.0
+LPBlur/grab4808,low_light,CLAHE,rapidocr,EJ8K20,,0.2527206689119339,0.0,0.0,0.0
+LPBlur/grab4808,low_light,CLAHE,tesseract,EJ8K20,,0.0,0.0,0.0,0.0
+LPBlur/grab4808,low_light,Gamma,rapidocr,EJ8K20,E,0.3095810711383819,0.1666666666666666,0.0,1.0
+LPBlur/grab4808,low_light,Gamma,tesseract,EJ8K20,,0.0,0.0,0.0,0.0
+LPBlur/grab4808,low_light,Unsharp,rapidocr,EJ8K20,E,0.2583916485309601,0.1666666666666666,0.0,1.0
+LPBlur/grab4808,low_light,Unsharp,tesseract,EJ8K20,,0.0,0.0,0.0,0.0
+LPBlur/grab4808,low_light,Wiener,rapidocr,EJ8K20,E,0.3098116815090179,0.1666666666666666,0.0,1.0
+LPBlur/grab4808,low_light,Wiener,tesseract,EJ8K20,,0.0,0.0,0.0,0.0
+LPBlur/grab4808,low_light,Gaussian,rapidocr,EJ8K20,E,0.3581553697586059,0.1666666666666666,0.0,1.0
+LPBlur/grab4808,low_light,Gaussian,tesseract,EJ8K20,,0.0,0.0,0.0,0.0
+LPBlur/grab4808,low_light,Median,rapidocr,EJ8K20,E,0.292124480009079,0.1666666666666666,0.0,1.0
+LPBlur/grab4808,low_light,Median,tesseract,EJ8K20,,0.0,0.0,0.0,0.0
+LPBlur/grab4808,low_light,Hybrid,rapidocr,EJ8K20,,0.2698324024677276,0.0,0.0,0.0
+LPBlur/grab4808,low_light,Hybrid,tesseract,EJ8K20,,0.0,0.0,0.0,0.0
+LPBlur/grab3176,low_light,Blurred (no enhancement),rapidocr,US2L06,SE,0.2408269743124644,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,Blurred (no enhancement),tesseract,US2L06,77,0.0,0.0,0.0,1.0
+LPBlur/grab3176,low_light,HE,rapidocr,US2L06,SE,0.5450915396213531,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,HE,tesseract,US2L06,SV,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,CLAHE,rapidocr,US2L06,S0E,0.3003810904920101,0.3333333333333333,0.0,1.0
+LPBlur/grab3176,low_light,CLAHE,tesseract,US2L06,,0.0,0.0,0.0,0.0
+LPBlur/grab3176,low_light,Gamma,rapidocr,US2L06,SE,0.2408269743124644,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,Gamma,tesseract,US2L06,77,0.0,0.0,0.0,1.0
+LPBlur/grab3176,low_light,Unsharp,rapidocr,US2L06,S,0.2285076826810836,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,Unsharp,tesseract,US2L06,STB7,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,Wiener,rapidocr,US2L06,SE,0.3891487270593643,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,Wiener,tesseract,US2L06,7F,0.0,0.0,0.0,1.0
+LPBlur/grab3176,low_light,Gaussian,rapidocr,US2L06,SE,0.2339691370725631,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,Gaussian,tesseract,US2L06,,0.0,0.0,0.0,0.0
+LPBlur/grab3176,low_light,Median,rapidocr,US2L06,S,0.2205945998430252,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,Median,tesseract,US2L06,,0.0,0.0,0.0,0.0
+LPBlur/grab3176,low_light,Hybrid,rapidocr,US2L06,SE,0.4629483819007873,0.1666666666666666,0.0,1.0
+LPBlur/grab3176,low_light,Hybrid,tesseract,US2L06,,0.0,0.0,0.0,0.0
+LPBlur/grab913,normal,Blurred (no enhancement),rapidocr,EJ986A,J6,0.4796108802159627,0.3333333333333333,0.0,1.0
+LPBlur/grab913,normal,Blurred (no enhancement),tesseract,EJ986A,,0.0,0.0,0.0,0.0
+LPBlur/grab913,normal,HE,rapidocr,EJ986A,,0.0,0.0,0.0,0.0
+LPBlur/grab913,normal,HE,tesseract,EJ986A,,0.0,0.0,0.0,0.0
+LPBlur/grab913,normal,CLAHE,rapidocr,EJ986A,EJ6,0.5281310379505157,0.5,0.0,1.0
+LPBlur/grab913,normal,CLAHE,tesseract,EJ986A,,0.0,0.0,0.0,0.0
+LPBlur/grab913,normal,Gamma,rapidocr,EJ986A,J6,0.4796108802159627,0.3333333333333333,0.0,1.0
+LPBlur/grab913,normal,Gamma,tesseract,EJ986A,,0.0,0.0,0.0,0.0
+LPBlur/grab913,normal,Unsharp,rapidocr,EJ986A,J6,0.5034020021557808,0.3333333333333333,0.0,1.0
+LPBlur/grab913,normal,Unsharp,tesseract,EJ986A,O,0.0,0.0,0.0,1.0
+LPBlur/grab913,normal,Wiener,rapidocr,EJ986A,J,0.449889987707138,0.1666666666666666,0.0,1.0
+LPBlur/grab913,normal,Wiener,tesseract,EJ986A,,0.0,0.0,0.0,0.0
+LPBlur/grab913,normal,Gaussian,rapidocr,EJ986A,,0.2966594696044922,0.0,0.0,0.0
+LPBlur/grab913,normal,Gaussian,tesseract,EJ986A,,0.0,0.0,0.0,0.0
+LPBlur/grab913,normal,Median,rapidocr,EJ986A,J,0.5376454740762711,0.1666666666666666,0.0,1.0
+LPBlur/grab913,normal,Median,tesseract,EJ986A,,0.0,0.0,0.0,0.0
+LPBlur/grab913,normal,Hybrid,rapidocr,EJ986A,E,0.288421094417572,0.1666666666666666,0.0,1.0
+LPBlur/grab913,normal,Hybrid,tesseract,EJ986A,,0.0,0.0,0.0,0.0
+LPBlur/grab3150,low_light,Blurred (no enhancement),rapidocr,B97GQ0,8976Q0,0.8521950244903564,0.6666666666666667,0.0,1.0
+LPBlur/grab3150,low_light,Blurred (no enhancement),tesseract,B97GQ0,,0.0,0.0,0.0,0.0
+LPBlur/grab3150,low_light,HE,rapidocr,B97GQ0,897GQ0,0.9197848066687584,0.8333333333333334,0.0,1.0
+LPBlur/grab3150,low_light,HE,tesseract,B97GQ0,,0.0,0.0,0.0,0.0
+LPBlur/grab3150,low_light,CLAHE,rapidocr,B97GQ0,8976Q0,0.7996899783611298,0.6666666666666667,0.0,1.0
+LPBlur/grab3150,low_light,CLAHE,tesseract,B97GQ0,RS,0.0,0.0,0.0,1.0
+LPBlur/grab3150,low_light,Gamma,rapidocr,B97GQ0,8976Q0,0.8521950244903564,0.6666666666666667,0.0,1.0
+LPBlur/grab3150,low_light,Gamma,tesseract,B97GQ0,,0.0,0.0,0.0,0.0
+LPBlur/grab3150,low_light,Unsharp,rapidocr,B97GQ0,8976Q0,0.8426267973014286,0.6666666666666667,0.0,1.0
+LPBlur/grab3150,low_light,Unsharp,tesseract,B97GQ0,,0.0,0.0,0.0,0.0
+LPBlur/grab3150,low_light,Wiener,rapidocr,B97GQ0,8976Q0,0.8696144563811166,0.6666666666666667,0.0,1.0
+LPBlur/grab3150,low_light,Wiener,tesseract,B97GQ0,ST,0.0,0.0,0.0,1.0
+LPBlur/grab3150,low_light,Gaussian,rapidocr,B97GQ0,897600,0.8622634197984423,0.5,0.0,1.0
+LPBlur/grab3150,low_light,Gaussian,tesseract,B97GQ0,,0.0,0.0,0.0,0.0
+LPBlur/grab3150,low_light,Median,rapidocr,B97GQ0,897600,0.8764242955616542,0.5,0.0,1.0
+LPBlur/grab3150,low_light,Median,tesseract,B97GQ0,BIS,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab3150,low_light,Hybrid,rapidocr,B97GQ0,B97GQ0,0.8226277232170105,1.0,1.0,1.0
+LPBlur/grab3150,low_light,Hybrid,tesseract,B97GQ0,PSS,0.0,0.0,0.0,1.0
+LPBlur/grab2829,low_light,Blurred (no enhancement),rapidocr,EL2E48,L2E48,0.7081198871135712,0.8333333333333334,0.0,1.0
+LPBlur/grab2829,low_light,Blurred (no enhancement),tesseract,EL2E48,,0.0,0.0,0.0,0.0
+LPBlur/grab2829,low_light,HE,rapidocr,EL2E48,L2E,0.6841086521744728,0.5,0.0,1.0
+LPBlur/grab2829,low_light,HE,tesseract,EL2E48,EI,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab2829,low_light,CLAHE,rapidocr,EL2E48,L2E4,0.7239207103848457,0.6666666666666667,0.0,1.0
+LPBlur/grab2829,low_light,CLAHE,tesseract,EL2E48,ELLER,0.0,0.5,0.0,1.0
+LPBlur/grab2829,low_light,Gamma,rapidocr,EL2E48,L2E48,0.7081198871135712,0.8333333333333334,0.0,1.0
+LPBlur/grab2829,low_light,Gamma,tesseract,EL2E48,,0.0,0.0,0.0,0.0
+LPBlur/grab2829,low_light,Unsharp,rapidocr,EL2E48,L2E48,0.6855380266904831,0.8333333333333334,0.0,1.0
+LPBlur/grab2829,low_light,Unsharp,tesseract,EL2E48,PI,0.0,0.0,0.0,1.0
+LPBlur/grab2829,low_light,Wiener,rapidocr,EL2E48,EL2E4,0.7571344017982483,0.8333333333333334,0.0,1.0
+LPBlur/grab2829,low_light,Wiener,tesseract,EL2E48,,0.0,0.0,0.0,0.0
+LPBlur/grab2829,low_light,Gaussian,rapidocr,EL2E48,L2E48,0.6776907861232757,0.8333333333333334,0.0,1.0
+LPBlur/grab2829,low_light,Gaussian,tesseract,EL2E48,2,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab2829,low_light,Median,rapidocr,EL2E48,L2E48,0.6866692304611206,0.8333333333333334,0.0,1.0
+LPBlur/grab2829,low_light,Median,tesseract,EL2E48,2,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab2829,low_light,Hybrid,rapidocr,EL2E48,L2E,0.78841100136439,0.5,0.0,1.0
+LPBlur/grab2829,low_light,Hybrid,tesseract,EL2E48,LES,0.0,0.3333333333333333,0.0,1.0
+LPBlur/grab3712,normal,Blurred (no enhancement),rapidocr,UNU256,6,0.2303813844919204,0.1666666666666666,0.0,1.0
+LPBlur/grab3712,normal,Blurred (no enhancement),tesseract,UNU256,SS,0.0,0.0,0.0,1.0
+LPBlur/grab3712,normal,HE,rapidocr,UNU256,256,0.4442622264226277,0.5,0.0,1.0
+LPBlur/grab3712,normal,HE,tesseract,UNU256,ST,0.0,0.0,0.0,1.0
+LPBlur/grab3712,normal,CLAHE,rapidocr,UNU256,S,0.375904381275177,0.0,0.0,1.0
+LPBlur/grab3712,normal,CLAHE,tesseract,UNU256,ST,0.0,0.0,0.0,1.0
+LPBlur/grab3712,normal,Gamma,rapidocr,UNU256,6,0.2303813844919204,0.1666666666666666,0.0,1.0
+LPBlur/grab3712,normal,Gamma,tesseract,UNU256,SS,0.0,0.0,0.0,1.0
+LPBlur/grab3712,normal,Unsharp,rapidocr,UNU256,WS,0.1919492930173874,0.0,0.0,1.0
+LPBlur/grab3712,normal,Unsharp,tesseract,UNU256,,0.0,0.0,0.0,0.0
+LPBlur/grab3712,normal,Wiener,rapidocr,UNU256,S6,0.2577788010239601,0.1666666666666666,0.0,1.0
+LPBlur/grab3712,normal,Wiener,tesseract,UNU256,E3,0.0,0.0,0.0,1.0
+LPBlur/grab3712,normal,Gaussian,rapidocr,UNU256,W56,0.3542111019293467,0.3333333333333333,0.0,1.0
+LPBlur/grab3712,normal,Gaussian,tesseract,UNU256,,0.0,0.0,0.0,0.0
+LPBlur/grab3712,normal,Median,rapidocr,UNU256,W6,0.1714396625757217,0.1666666666666666,0.0,1.0
+LPBlur/grab3712,normal,Median,tesseract,UNU256,,0.0,0.0,0.0,0.0
+LPBlur/grab3712,normal,Hybrid,rapidocr,UNU256,N5,0.2211866453289985,0.3333333333333333,0.0,1.0
+LPBlur/grab3712,normal,Hybrid,tesseract,UNU256,FRCT,0.0,0.0,0.0,1.0
+LPBlur/grab6918,normal,Blurred (no enhancement),rapidocr,EJ9K08,,0.2115072160959243,0.0,0.0,0.0
+LPBlur/grab6918,normal,Blurred (no enhancement),tesseract,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab6918,normal,HE,rapidocr,EJ9K08,,0.2847535908222198,0.0,0.0,0.0
+LPBlur/grab6918,normal,HE,tesseract,EJ9K08,3MN,0.0,0.0,0.0,1.0
+LPBlur/grab6918,normal,CLAHE,rapidocr,EJ9K08,EE,0.3053109049797058,0.1666666666666666,0.0,1.0
+LPBlur/grab6918,normal,CLAHE,tesseract,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab6918,normal,Gamma,rapidocr,EJ9K08,,0.2115072160959243,0.0,0.0,0.0
+LPBlur/grab6918,normal,Gamma,tesseract,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab6918,normal,Unsharp,rapidocr,EJ9K08,,0.2481123208999633,0.0,0.0,0.0
+LPBlur/grab6918,normal,Unsharp,tesseract,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab6918,normal,Wiener,rapidocr,EJ9K08,,0.2303145378828048,0.0,0.0,0.0
+LPBlur/grab6918,normal,Wiener,tesseract,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab6918,normal,Gaussian,rapidocr,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab6918,normal,Gaussian,tesseract,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab6918,normal,Median,rapidocr,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab6918,normal,Median,tesseract,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab6918,normal,Hybrid,rapidocr,EJ9K08,ERE,0.3608086109161377,0.1666666666666666,0.0,1.0
+LPBlur/grab6918,normal,Hybrid,tesseract,EJ9K08,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Blurred (no enhancement),rapidocr,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Blurred (no enhancement),tesseract,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,HE,rapidocr,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,HE,tesseract,CKC702,3,0.0,0.0,0.0,1.0
+LPBlur/grab10107,low_light,CLAHE,rapidocr,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,CLAHE,tesseract,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Gamma,rapidocr,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Gamma,tesseract,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Unsharp,rapidocr,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Unsharp,tesseract,CKC702,1,0.0,0.0,0.0,1.0
+LPBlur/grab10107,low_light,Wiener,rapidocr,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Wiener,tesseract,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Gaussian,rapidocr,CKC702,,0.2484010308980941,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Gaussian,tesseract,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Median,rapidocr,CKC702,,0.2354325801134109,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Median,tesseract,CKC702,9,0.0,0.0,0.0,1.0
+LPBlur/grab10107,low_light,Hybrid,rapidocr,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab10107,low_light,Hybrid,tesseract,CKC702,,0.0,0.0,0.0,0.0
+LPBlur/grab8284,normal,Blurred (no enhancement),rapidocr,EG12E7,E,0.5131270885467529,0.1666666666666666,0.0,1.0
+LPBlur/grab8284,normal,Blurred (no enhancement),tesseract,EG12E7,,0.0,0.0,0.0,0.0
+LPBlur/grab8284,normal,HE,rapidocr,EG12E7,E,0.6056683659553528,0.1666666666666666,0.0,1.0
+LPBlur/grab8284,normal,HE,tesseract,EG12E7,,0.0,0.0,0.0,0.0
+LPBlur/grab8284,normal,CLAHE,rapidocr,EG12E7,E,0.2236984521150589,0.1666666666666666,0.0,1.0
+LPBlur/grab8284,normal,CLAHE,tesseract,EG12E7,,0.0,0.0,0.0,0.0
+LPBlur/grab8284,normal,Gamma,rapidocr,EG12E7,E,0.5131270885467529,0.1666666666666666,0.0,1.0
+LPBlur/grab8284,normal,Gamma,tesseract,EG12E7,,0.0,0.0,0.0,0.0
+LPBlur/grab8284,normal,Unsharp,rapidocr,EG12E7,E,0.5893603563308716,0.1666666666666666,0.0,1.0
+LPBlur/grab8284,normal,Unsharp,tesseract,EG12E7,2,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab8284,normal,Wiener,rapidocr,EG12E7,E,0.4724916815757751,0.1666666666666666,0.0,1.0
+LPBlur/grab8284,normal,Wiener,tesseract,EG12E7,,0.0,0.0,0.0,0.0
+LPBlur/grab8284,normal,Gaussian,rapidocr,EG12E7,E,0.5537479519844055,0.1666666666666666,0.0,1.0
+LPBlur/grab8284,normal,Gaussian,tesseract,EG12E7,,0.0,0.0,0.0,0.0
+LPBlur/grab8284,normal,Median,rapidocr,EG12E7,E,0.6280392408370972,0.1666666666666666,0.0,1.0
+LPBlur/grab8284,normal,Median,tesseract,EG12E7,,0.0,0.0,0.0,0.0
+LPBlur/grab8284,normal,Hybrid,rapidocr,EG12E7,6,0.1649267375469207,0.0,0.0,1.0
+LPBlur/grab8284,normal,Hybrid,tesseract,EG12E7,3,0.0,0.0,0.0,1.0
+LPBlur/grab8985,normal,Blurred (no enhancement),rapidocr,B0D3C9,03,0.3329719007015228,0.3333333333333333,0.0,1.0
+LPBlur/grab8985,normal,Blurred (no enhancement),tesseract,B0D3C9,EP,0.0,0.0,0.0,1.0
+LPBlur/grab8985,normal,HE,rapidocr,B0D3C9,,0.2929462492465973,0.0,0.0,0.0
+LPBlur/grab8985,normal,HE,tesseract,B0D3C9,F,0.0,0.0,0.0,1.0
+LPBlur/grab8985,normal,CLAHE,rapidocr,B0D3C9,,0.1142094060778617,0.0,0.0,0.0
+LPBlur/grab8985,normal,CLAHE,tesseract,B0D3C9,N,0.0,0.0,0.0,1.0
+LPBlur/grab8985,normal,Gamma,rapidocr,B0D3C9,03,0.3329719007015228,0.3333333333333333,0.0,1.0
+LPBlur/grab8985,normal,Gamma,tesseract,B0D3C9,EP,0.0,0.0,0.0,1.0
+LPBlur/grab8985,normal,Unsharp,rapidocr,B0D3C9,03,0.3217898507912953,0.3333333333333333,0.0,1.0
+LPBlur/grab8985,normal,Unsharp,tesseract,B0D3C9,,0.0,0.0,0.0,0.0
+LPBlur/grab8985,normal,Wiener,rapidocr,B0D3C9,3,0.3592704683542251,0.1666666666666666,0.0,1.0
+LPBlur/grab8985,normal,Wiener,tesseract,B0D3C9,E,0.0,0.0,0.0,1.0
+LPBlur/grab8985,normal,Gaussian,rapidocr,B0D3C9,03,0.3531257460514704,0.3333333333333333,0.0,1.0
+LPBlur/grab8985,normal,Gaussian,tesseract,B0D3C9,T,0.0,0.0,0.0,1.0
+LPBlur/grab8985,normal,Median,rapidocr,B0D3C9,03,0.3170103033383687,0.3333333333333333,0.0,1.0
+LPBlur/grab8985,normal,Median,tesseract,B0D3C9,Z,0.0,0.0,0.0,1.0
+LPBlur/grab8985,normal,Hybrid,rapidocr,B0D3C9,,0.0535168796777725,0.0,0.0,0.0
+LPBlur/grab8985,normal,Hybrid,tesseract,B0D3C9,,0.0,0.0,0.0,0.0
+LPBlur/grab430,normal,Blurred (no enhancement),rapidocr,U305G7,30567,0.9059952894846598,0.6666666666666667,0.0,1.0
+LPBlur/grab430,normal,Blurred (no enhancement),tesseract,U305G7,,0.0,0.0,0.0,0.0
+LPBlur/grab430,normal,HE,rapidocr,U305G7,30567,0.7575568656126658,0.6666666666666667,0.0,1.0
+LPBlur/grab430,normal,HE,tesseract,U305G7,,0.0,0.0,0.0,0.0
+LPBlur/grab430,normal,CLAHE,rapidocr,U305G7,30567,0.8456290711959203,0.6666666666666667,0.0,1.0
+LPBlur/grab430,normal,CLAHE,tesseract,U305G7,E7,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab430,normal,Gamma,rapidocr,U305G7,30567,0.9059952894846598,0.6666666666666667,0.0,1.0
+LPBlur/grab430,normal,Gamma,tesseract,U305G7,,0.0,0.0,0.0,0.0
+LPBlur/grab430,normal,Unsharp,rapidocr,U305G7,30567,0.8219048167978015,0.6666666666666667,0.0,1.0
+LPBlur/grab430,normal,Unsharp,tesseract,U305G7,34,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab430,normal,Wiener,rapidocr,U305G7,30567,0.8253643810749054,0.6666666666666667,0.0,1.0
+LPBlur/grab430,normal,Wiener,tesseract,U305G7,34,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab430,normal,Gaussian,rapidocr,U305G7,30567,0.8244827176843371,0.6666666666666667,0.0,1.0
+LPBlur/grab430,normal,Gaussian,tesseract,U305G7,,0.0,0.0,0.0,0.0
+LPBlur/grab430,normal,Median,rapidocr,U305G7,30567,0.8752193323203495,0.6666666666666667,0.0,1.0
+LPBlur/grab430,normal,Median,tesseract,U305G7,,0.0,0.0,0.0,0.0
+LPBlur/grab430,normal,Hybrid,rapidocr,U305G7,30557,0.8102748274803162,0.6666666666666667,0.0,1.0
+LPBlur/grab430,normal,Hybrid,tesseract,U305G7,,0.0,0.0,0.0,0.0
+LPBlur/grab5892,normal,Blurred (no enhancement),rapidocr,UG8290,H,0.0917658284306526,0.0,0.0,1.0
+LPBlur/grab5892,normal,Blurred (no enhancement),tesseract,UG8290,,0.0,0.0,0.0,0.0
+LPBlur/grab5892,normal,HE,rapidocr,UG8290,,0.0,0.0,0.0,0.0
+LPBlur/grab5892,normal,HE,tesseract,UG8290,SS,0.0,0.0,0.0,1.0
+LPBlur/grab5892,normal,CLAHE,rapidocr,UG8290,H62L,0.2504881247878074,0.1666666666666666,0.0,1.0
+LPBlur/grab5892,normal,CLAHE,tesseract,UG8290,RI,0.0,0.0,0.0,1.0
+LPBlur/grab5892,normal,Gamma,rapidocr,UG8290,H,0.0917658284306526,0.0,0.0,1.0
+LPBlur/grab5892,normal,Gamma,tesseract,UG8290,,0.0,0.0,0.0,0.0
+LPBlur/grab5892,normal,Unsharp,rapidocr,UG8290,H,0.0718330889940261,0.0,0.0,1.0
+LPBlur/grab5892,normal,Unsharp,tesseract,UG8290,TTM,0.0,0.0,0.0,1.0
+LPBlur/grab5892,normal,Wiener,rapidocr,UG8290,H,0.0650742501020431,0.0,0.0,1.0
+LPBlur/grab5892,normal,Wiener,tesseract,UG8290,,0.0,0.0,0.0,0.0
+LPBlur/grab5892,normal,Gaussian,rapidocr,UG8290,H2,0.2336364835500717,0.1666666666666666,0.0,1.0
+LPBlur/grab5892,normal,Gaussian,tesseract,UG8290,2S,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab5892,normal,Median,rapidocr,UG8290,,0.0,0.0,0.0,0.0
+LPBlur/grab5892,normal,Median,tesseract,UG8290,SENT,0.0,0.0,0.0,1.0
+LPBlur/grab5892,normal,Hybrid,rapidocr,UG8290,,0.1081685945391655,0.0,0.0,0.0
+LPBlur/grab5892,normal,Hybrid,tesseract,UG8290,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Blurred (no enhancement),rapidocr,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Blurred (no enhancement),tesseract,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,HE,rapidocr,U1P080,,0.0971485003829002,0.0,0.0,0.0
+LPBlur/grab10087,low_light,HE,tesseract,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,CLAHE,rapidocr,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,CLAHE,tesseract,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Gamma,rapidocr,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Gamma,tesseract,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Unsharp,rapidocr,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Unsharp,tesseract,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Wiener,rapidocr,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Wiener,tesseract,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Gaussian,rapidocr,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Gaussian,tesseract,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Median,rapidocr,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Median,tesseract,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Hybrid,rapidocr,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab10087,low_light,Hybrid,tesseract,U1P080,,0.0,0.0,0.0,0.0
+LPBlur/grab5325,low_light,Blurred (no enhancement),rapidocr,U269H8,2638,0.6251204133033752,0.5,0.0,1.0
+LPBlur/grab5325,low_light,Blurred (no enhancement),tesseract,U269H8,,0.0,0.0,0.0,0.0
+LPBlur/grab5325,low_light,HE,rapidocr,U269H8,2698,0.5808676540851593,0.6666666666666667,0.0,1.0
+LPBlur/grab5325,low_light,HE,tesseract,U269H8,MMS,0.0,0.0,0.0,1.0
+LPBlur/grab5325,low_light,CLAHE,rapidocr,U269H8,268,0.6195600256323814,0.5,0.0,1.0
+LPBlur/grab5325,low_light,CLAHE,tesseract,U269H8,,0.0,0.0,0.0,0.0
+LPBlur/grab5325,low_light,Gamma,rapidocr,U269H8,2638,0.6251204133033752,0.5,0.0,1.0
+LPBlur/grab5325,low_light,Gamma,tesseract,U269H8,,0.0,0.0,0.0,0.0
+LPBlur/grab5325,low_light,Unsharp,rapidocr,U269H8,2638,0.5868144571781159,0.5,0.0,1.0
+LPBlur/grab5325,low_light,Unsharp,tesseract,U269H8,,0.0,0.0,0.0,0.0
+LPBlur/grab5325,low_light,Wiener,rapidocr,U269H8,268,0.6233904361724854,0.5,0.0,1.0
+LPBlur/grab5325,low_light,Wiener,tesseract,U269H8,,0.0,0.0,0.0,0.0
+LPBlur/grab5325,low_light,Gaussian,rapidocr,U269H8,2638,0.613977575302124,0.5,0.0,1.0
+LPBlur/grab5325,low_light,Gaussian,tesseract,U269H8,RAM,0.0,0.0,0.0,1.0
+LPBlur/grab5325,low_light,Median,rapidocr,U269H8,2638,0.5939625322818756,0.5,0.0,1.0
+LPBlur/grab5325,low_light,Median,tesseract,U269H8,PS,0.0,0.0,0.0,1.0
+LPBlur/grab5325,low_light,Hybrid,rapidocr,U269H8,2638,0.590420146783193,0.5,0.0,1.0
+LPBlur/grab5325,low_light,Hybrid,tesseract,U269H8,,0.0,0.0,0.0,0.0
+LPBlur/grab1657,normal,Blurred (no enhancement),rapidocr,EL232L,262,0.5240694165229798,0.3333333333333333,0.0,1.0
+LPBlur/grab1657,normal,Blurred (no enhancement),tesseract,EL232L,,0.0,0.0,0.0,0.0
+LPBlur/grab1657,normal,HE,rapidocr,EL232L,L22,0.3811221361160278,0.5,0.0,1.0
+LPBlur/grab1657,normal,HE,tesseract,EL232L,,0.0,0.0,0.0,0.0
+LPBlur/grab1657,normal,CLAHE,rapidocr,EL232L,6,0.3550994992256164,0.0,0.0,1.0
+LPBlur/grab1657,normal,CLAHE,tesseract,EL232L,,0.0,0.0,0.0,0.0
+LPBlur/grab1657,normal,Gamma,rapidocr,EL232L,262,0.5240694165229798,0.3333333333333333,0.0,1.0
+LPBlur/grab1657,normal,Gamma,tesseract,EL232L,,0.0,0.0,0.0,0.0
+LPBlur/grab1657,normal,Unsharp,rapidocr,EL232L,22,0.4835772216320038,0.3333333333333333,0.0,1.0
+LPBlur/grab1657,normal,Unsharp,tesseract,EL232L,S,0.0,0.0,0.0,1.0
+LPBlur/grab1657,normal,Wiener,rapidocr,EL232L,262,0.4725125551223755,0.3333333333333333,0.0,1.0
+LPBlur/grab1657,normal,Wiener,tesseract,EL232L,,0.0,0.0,0.0,0.0
+LPBlur/grab1657,normal,Gaussian,rapidocr,EL232L,262,0.5737025260925293,0.3333333333333333,0.0,1.0
+LPBlur/grab1657,normal,Gaussian,tesseract,EL232L,U,0.0,0.0,0.0,1.0
+LPBlur/grab1657,normal,Median,rapidocr,EL232L,262,0.5401791095733642,0.3333333333333333,0.0,1.0
+LPBlur/grab1657,normal,Median,tesseract,EL232L,ST,0.0,0.0,0.0,1.0
+LPBlur/grab1657,normal,Hybrid,rapidocr,EL232L,,0.3031203001737594,0.0,0.0,0.0
+LPBlur/grab1657,normal,Hybrid,tesseract,EL232L,FP,0.0,0.0,0.0,1.0
+LPBlur/grab7825,normal,Blurred (no enhancement),rapidocr,EUOHO0,UHPO,0.4392060339450836,0.3333333333333333,0.0,1.0
+LPBlur/grab7825,normal,Blurred (no enhancement),tesseract,EUOHO0,,0.0,0.0,0.0,0.0
+LPBlur/grab7825,normal,HE,rapidocr,EUOHO0,EUHO,0.6218090057373047,0.6666666666666667,0.0,1.0
+LPBlur/grab7825,normal,HE,tesseract,EUOHO0,,0.0,0.0,0.0,0.0
+LPBlur/grab7825,normal,CLAHE,rapidocr,EUOHO0,UH0O,0.4448213636875152,0.3333333333333333,0.0,1.0
+LPBlur/grab7825,normal,CLAHE,tesseract,EUOHO0,,0.0,0.0,0.0,0.0
+LPBlur/grab7825,normal,Gamma,rapidocr,EUOHO0,UHPO,0.4392060339450836,0.3333333333333333,0.0,1.0
+LPBlur/grab7825,normal,Gamma,tesseract,EUOHO0,,0.0,0.0,0.0,0.0
+LPBlur/grab7825,normal,Unsharp,rapidocr,EUOHO0,UHPO,0.4359600126743316,0.3333333333333333,0.0,1.0
+LPBlur/grab7825,normal,Unsharp,tesseract,EUOHO0,,0.0,0.0,0.0,0.0
+LPBlur/grab7825,normal,Wiener,rapidocr,EUOHO0,UHPO,0.4591559767723083,0.3333333333333333,0.0,1.0
+LPBlur/grab7825,normal,Wiener,tesseract,EUOHO0,,0.0,0.0,0.0,0.0
+LPBlur/grab7825,normal,Gaussian,rapidocr,EUOHO0,UHPO,0.4609177231788635,0.3333333333333333,0.0,1.0
+LPBlur/grab7825,normal,Gaussian,tesseract,EUOHO0,,0.0,0.0,0.0,0.0
+LPBlur/grab7825,normal,Median,rapidocr,EUOHO0,UHPO,0.4800989270210266,0.3333333333333333,0.0,1.0
+LPBlur/grab7825,normal,Median,tesseract,EUOHO0,,0.0,0.0,0.0,0.0
+LPBlur/grab7825,normal,Hybrid,rapidocr,EUOHO0,UHD,0.4297826588153839,0.3333333333333333,0.0,1.0
+LPBlur/grab7825,normal,Hybrid,tesseract,EUOHO0,,0.0,0.0,0.0,0.0
+LPBlur/grab9422,normal,Blurred (no enhancement),rapidocr,E269S7,A,0.0450879819691181,0.0,0.0,1.0
+LPBlur/grab9422,normal,Blurred (no enhancement),tesseract,E269S7,GC,0.0,0.0,0.0,1.0
+LPBlur/grab9422,normal,HE,rapidocr,E269S7,,0.0,0.0,0.0,0.0
+LPBlur/grab9422,normal,HE,tesseract,E269S7,,0.0,0.0,0.0,0.0
+LPBlur/grab9422,normal,CLAHE,rapidocr,E269S7,,0.0,0.0,0.0,0.0
+LPBlur/grab9422,normal,CLAHE,tesseract,E269S7,,0.0,0.0,0.0,0.0
+LPBlur/grab9422,normal,Gamma,rapidocr,E269S7,A,0.0450879819691181,0.0,0.0,1.0
+LPBlur/grab9422,normal,Gamma,tesseract,E269S7,GC,0.0,0.0,0.0,1.0
+LPBlur/grab9422,normal,Unsharp,rapidocr,E269S7,A,0.0531622320413589,0.0,0.0,1.0
+LPBlur/grab9422,normal,Unsharp,tesseract,E269S7,TE,0.0,0.0,0.0,1.0
+LPBlur/grab9422,normal,Wiener,rapidocr,E269S7,,0.0,0.0,0.0,0.0
+LPBlur/grab9422,normal,Wiener,tesseract,E269S7,GC,0.0,0.0,0.0,1.0
+LPBlur/grab9422,normal,Gaussian,rapidocr,E269S7,A,0.0515841543674469,0.0,0.0,1.0
+LPBlur/grab9422,normal,Gaussian,tesseract,E269S7,,0.0,0.0,0.0,0.0
+LPBlur/grab9422,normal,Median,rapidocr,E269S7,A,0.0423666387796402,0.0,0.0,1.0
+LPBlur/grab9422,normal,Median,tesseract,E269S7,C,0.0,0.0,0.0,1.0
+LPBlur/grab9422,normal,Hybrid,rapidocr,E269S7,,0.0,0.0,0.0,0.0
+LPBlur/grab9422,normal,Hybrid,tesseract,E269S7,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Blurred (no enhancement),rapidocr,E18ND0,,0.1598866581916809,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Blurred (no enhancement),tesseract,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,HE,rapidocr,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,HE,tesseract,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,CLAHE,rapidocr,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,CLAHE,tesseract,E18ND0,U,0.0,0.0,0.0,1.0
+LPBlur/grab1796,low_light,Gamma,rapidocr,E18ND0,,0.1598866581916809,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Gamma,tesseract,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Unsharp,rapidocr,E18ND0,,0.1616730540990829,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Unsharp,tesseract,E18ND0,U,0.0,0.0,0.0,1.0
+LPBlur/grab1796,low_light,Wiener,rapidocr,E18ND0,,0.1648713201284408,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Wiener,tesseract,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Gaussian,rapidocr,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Gaussian,tesseract,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Median,rapidocr,E18ND0,,0.1301322877407074,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Median,tesseract,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Hybrid,rapidocr,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1796,low_light,Hybrid,tesseract,E18ND0,,0.0,0.0,0.0,0.0
+LPBlur/grab1772,low_light,Blurred (no enhancement),rapidocr,U5555U,6,0.3018684188524882,0.0,0.0,1.0
+LPBlur/grab1772,low_light,Blurred (no enhancement),tesseract,U5555U,,0.0,0.0,0.0,0.0
+LPBlur/grab1772,low_light,HE,rapidocr,U5555U,85,0.4286759992440541,0.1666666666666666,0.0,1.0
+LPBlur/grab1772,low_light,HE,tesseract,U5555U,3,0.0,0.0,0.0,1.0
+LPBlur/grab1772,low_light,CLAHE,rapidocr,U5555U,,0.3732665479183197,0.0,0.0,0.0
+LPBlur/grab1772,low_light,CLAHE,tesseract,U5555U,,0.0,0.0,0.0,0.0
+LPBlur/grab1772,low_light,Gamma,rapidocr,U5555U,6,0.3018684188524882,0.0,0.0,1.0
+LPBlur/grab1772,low_light,Gamma,tesseract,U5555U,,0.0,0.0,0.0,0.0
+LPBlur/grab1772,low_light,Unsharp,rapidocr,U5555U,6,0.3124895592530568,0.0,0.0,1.0
+LPBlur/grab1772,low_light,Unsharp,tesseract,U5555U,,0.0,0.0,0.0,0.0
+LPBlur/grab1772,low_light,Wiener,rapidocr,U5555U,6,0.2718187719583511,0.0,0.0,1.0
+LPBlur/grab1772,low_light,Wiener,tesseract,U5555U,,0.0,0.0,0.0,0.0
+LPBlur/grab1772,low_light,Gaussian,rapidocr,U5555U,56,0.3348899881045024,0.1666666666666666,0.0,1.0
+LPBlur/grab1772,low_light,Gaussian,tesseract,U5555U,2,0.0,0.0,0.0,1.0
+LPBlur/grab1772,low_light,Median,rapidocr,U5555U,56,0.3431904216607411,0.1666666666666666,0.0,1.0
+LPBlur/grab1772,low_light,Median,tesseract,U5555U,2,0.0,0.0,0.0,1.0
+LPBlur/grab1772,low_light,Hybrid,rapidocr,U5555U,,0.0,0.0,0.0,0.0
+LPBlur/grab1772,low_light,Hybrid,tesseract,U5555U,,0.0,0.0,0.0,0.0
+LPBlur/grab299,normal,Blurred (no enhancement),rapidocr,E70J5M,70L5,0.615144262711207,0.5,0.0,1.0
+LPBlur/grab299,normal,Blurred (no enhancement),tesseract,E70J5M,7SF,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab299,normal,HE,rapidocr,E70J5M,E70L5,0.5682399521271387,0.6666666666666667,0.0,1.0
+LPBlur/grab299,normal,HE,tesseract,E70J5M,,0.0,0.0,0.0,0.0
+LPBlur/grab299,normal,CLAHE,rapidocr,E70J5M,70L5,0.6407249391078949,0.5,0.0,1.0
+LPBlur/grab299,normal,CLAHE,tesseract,E70J5M,,0.0,0.0,0.0,0.0
+LPBlur/grab299,normal,Gamma,rapidocr,E70J5M,70L5,0.615144262711207,0.5,0.0,1.0
+LPBlur/grab299,normal,Gamma,tesseract,E70J5M,7SF,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab299,normal,Unsharp,rapidocr,E70J5M,70L5,0.6038059890270233,0.5,0.0,1.0
+LPBlur/grab299,normal,Unsharp,tesseract,E70J5M,7SF,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab299,normal,Wiener,rapidocr,E70J5M,705,0.6846711099147796,0.5,0.0,1.0
+LPBlur/grab299,normal,Wiener,tesseract,E70J5M,R7LS,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab299,normal,Gaussian,rapidocr,E70J5M,705,0.772860336303711,0.5,0.0,1.0
+LPBlur/grab299,normal,Gaussian,tesseract,E70J5M,B7SF,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab299,normal,Median,rapidocr,E70J5M,705,0.7741074919700622,0.5,0.0,1.0
+LPBlur/grab299,normal,Median,tesseract,E70J5M,ST,0.0,0.0,0.0,1.0
+LPBlur/grab299,normal,Hybrid,rapidocr,E70J5M,E7L5,0.5928158015012741,0.5,0.0,1.0
+LPBlur/grab299,normal,Hybrid,tesseract,E70J5M,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Blurred (no enhancement),rapidocr,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Blurred (no enhancement),tesseract,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,HE,rapidocr,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,HE,tesseract,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,CLAHE,rapidocr,D981XN,C,0.2267794460058212,0.0,0.0,1.0
+LPBlur/grab6584,normal,CLAHE,tesseract,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Gamma,rapidocr,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Gamma,tesseract,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Unsharp,rapidocr,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Unsharp,tesseract,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Wiener,rapidocr,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Wiener,tesseract,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Gaussian,rapidocr,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Gaussian,tesseract,D981XN,C,0.0,0.0,0.0,1.0
+LPBlur/grab6584,normal,Median,rapidocr,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Median,tesseract,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab6584,normal,Hybrid,rapidocr,D981XN,L,0.3294314742088318,0.0,0.0,1.0
+LPBlur/grab6584,normal,Hybrid,tesseract,D981XN,,0.0,0.0,0.0,0.0
+LPBlur/grab4100,normal,Blurred (no enhancement),rapidocr,EET857,EET857,0.9083355835505894,1.0,1.0,1.0
+LPBlur/grab4100,normal,Blurred (no enhancement),tesseract,EET857,ETS,0.0,0.3333333333333333,0.0,1.0
+LPBlur/grab4100,normal,HE,rapidocr,EET857,EET857,0.8156012041228158,1.0,1.0,1.0
+LPBlur/grab4100,normal,HE,tesseract,EET857,P35,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab4100,normal,CLAHE,rapidocr,EET857,EET857,0.8657098338007927,1.0,1.0,1.0
+LPBlur/grab4100,normal,CLAHE,tesseract,EET857,32T,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab4100,normal,Gamma,rapidocr,EET857,EET857,0.9083355835505894,1.0,1.0,1.0
+LPBlur/grab4100,normal,Gamma,tesseract,EET857,ETS,0.0,0.3333333333333333,0.0,1.0
+LPBlur/grab4100,normal,Unsharp,rapidocr,EET857,EET857,0.8915464452334813,1.0,1.0,1.0
+LPBlur/grab4100,normal,Unsharp,tesseract,EET857,TS,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab4100,normal,Wiener,rapidocr,EET857,EET857,0.9085236532347544,1.0,1.0,1.0
+LPBlur/grab4100,normal,Wiener,tesseract,EET857,T,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab4100,normal,Gaussian,rapidocr,EET857,EET857,0.910484322479793,1.0,1.0,1.0
+LPBlur/grab4100,normal,Gaussian,tesseract,EET857,43,0.0,0.0,0.0,1.0
+LPBlur/grab4100,normal,Median,rapidocr,EET857,EET857,0.926323686327253,1.0,1.0,1.0
+LPBlur/grab4100,normal,Median,tesseract,EET857,T,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab4100,normal,Hybrid,rapidocr,EET857,EET857,0.8583036916596549,1.0,1.0,1.0
+LPBlur/grab4100,normal,Hybrid,tesseract,EET857,P3,0.0,0.0,0.0,1.0
+LPBlur/grab8510,low_light,Blurred (no enhancement),rapidocr,UU700Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8510,low_light,Blurred (no enhancement),tesseract,UU700Q,S,0.0,0.0,0.0,1.0
+LPBlur/grab8510,low_light,HE,rapidocr,UU700Q,,0.2001628875732422,0.0,0.0,0.0
+LPBlur/grab8510,low_light,HE,tesseract,UU700Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8510,low_light,CLAHE,rapidocr,UU700Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8510,low_light,CLAHE,tesseract,UU700Q,S,0.0,0.0,0.0,1.0
+LPBlur/grab8510,low_light,Gamma,rapidocr,UU700Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8510,low_light,Gamma,tesseract,UU700Q,S,0.0,0.0,0.0,1.0
+LPBlur/grab8510,low_light,Unsharp,rapidocr,UU700Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8510,low_light,Unsharp,tesseract,UU700Q,ST,0.0,0.0,0.0,1.0
+LPBlur/grab8510,low_light,Wiener,rapidocr,UU700Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8510,low_light,Wiener,tesseract,UU700Q,SS,0.0,0.0,0.0,1.0
+LPBlur/grab8510,low_light,Gaussian,rapidocr,UU700Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8510,low_light,Gaussian,tesseract,UU700Q,6,0.0,0.0,0.0,1.0
+LPBlur/grab8510,low_light,Median,rapidocr,UU700Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8510,low_light,Median,tesseract,UU700Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8510,low_light,Hybrid,rapidocr,UU700Q,Z,0.1556494832038879,0.0,0.0,1.0
+LPBlur/grab8510,low_light,Hybrid,tesseract,UU700Q,B,0.0,0.0,0.0,1.0
+LPBlur/grab6346,normal,Blurred (no enhancement),rapidocr,U92671,,0.4544686079025268,0.0,0.0,0.0
+LPBlur/grab6346,normal,Blurred (no enhancement),tesseract,U92671,,0.0,0.0,0.0,0.0
+LPBlur/grab6346,normal,HE,rapidocr,U92671,,0.3341879546642303,0.0,0.0,0.0
+LPBlur/grab6346,normal,HE,tesseract,U92671,,0.0,0.0,0.0,0.0
+LPBlur/grab6346,normal,CLAHE,rapidocr,U92671,,0.5799129605293274,0.0,0.0,0.0
+LPBlur/grab6346,normal,CLAHE,tesseract,U92671,SS,0.0,0.0,0.0,1.0
+LPBlur/grab6346,normal,Gamma,rapidocr,U92671,,0.4544686079025268,0.0,0.0,0.0
+LPBlur/grab6346,normal,Gamma,tesseract,U92671,,0.0,0.0,0.0,0.0
+LPBlur/grab6346,normal,Unsharp,rapidocr,U92671,,0.3685370683670044,0.0,0.0,0.0
+LPBlur/grab6346,normal,Unsharp,tesseract,U92671,TC,0.0,0.0,0.0,1.0
+LPBlur/grab6346,normal,Wiener,rapidocr,U92671,,0.5807930827140808,0.0,0.0,0.0
+LPBlur/grab6346,normal,Wiener,tesseract,U92671,1S,0.0,0.0,0.0,1.0
+LPBlur/grab6346,normal,Gaussian,rapidocr,U92671,,0.6684048771858215,0.0,0.0,0.0
+LPBlur/grab6346,normal,Gaussian,tesseract,U92671,,0.0,0.0,0.0,0.0
+LPBlur/grab6346,normal,Median,rapidocr,U92671,,0.5717564821243286,0.0,0.0,0.0
+LPBlur/grab6346,normal,Median,tesseract,U92671,4S,0.0,0.0,0.0,1.0
+LPBlur/grab6346,normal,Hybrid,rapidocr,U92671,,0.3444071114063263,0.0,0.0,0.0
+LPBlur/grab6346,normal,Hybrid,tesseract,U92671,,0.0,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Blurred (no enhancement),rapidocr,E6C18L,,0.1094487383961677,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Blurred (no enhancement),tesseract,E6C18L,,0.0,0.0,0.0,0.0
+LPBlur/grab1719,low_light,HE,rapidocr,E6C18L,,0.0758985131978988,0.0,0.0,0.0
+LPBlur/grab1719,low_light,HE,tesseract,E6C18L,4,0.0,0.0,0.0,1.0
+LPBlur/grab1719,low_light,CLAHE,rapidocr,E6C18L,,0.1381461210548877,0.0,0.0,0.0
+LPBlur/grab1719,low_light,CLAHE,tesseract,E6C18L,4Q,0.0,0.0,0.0,1.0
+LPBlur/grab1719,low_light,Gamma,rapidocr,E6C18L,,0.1094487383961677,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Gamma,tesseract,E6C18L,,0.0,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Unsharp,rapidocr,E6C18L,,0.0990543626248836,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Unsharp,tesseract,E6C18L,,0.0,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Wiener,rapidocr,E6C18L,,0.1852070093154907,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Wiener,tesseract,E6C18L,9,0.0,0.0,0.0,1.0
+LPBlur/grab1719,low_light,Gaussian,rapidocr,E6C18L,,0.1436219041546186,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Gaussian,tesseract,E6C18L,,0.0,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Median,rapidocr,E6C18L,,0.1162273486455281,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Median,tesseract,E6C18L,,0.0,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Hybrid,rapidocr,E6C18L,,0.12680442755421,0.0,0.0,0.0
+LPBlur/grab1719,low_light,Hybrid,tesseract,E6C18L,,0.0,0.0,0.0,0.0
+LPBlur/grab956,low_light,Blurred (no enhancement),rapidocr,E0C3N5,E0C3N5,0.848714313336781,1.0,1.0,1.0
+LPBlur/grab956,low_light,Blurred (no enhancement),tesseract,E0C3N5,,0.0,0.0,0.0,0.0
+LPBlur/grab956,low_light,HE,rapidocr,E0C3N5,E0C35,0.8305020232995352,0.8333333333333334,0.0,1.0
+LPBlur/grab956,low_light,HE,tesseract,E0C3N5,3,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab956,low_light,CLAHE,rapidocr,E0C3N5,E0C3N5,0.8143659489495414,1.0,1.0,1.0
+LPBlur/grab956,low_light,CLAHE,tesseract,E0C3N5,SL,0.0,0.0,0.0,1.0
+LPBlur/grab956,low_light,Gamma,rapidocr,E0C3N5,E0C3N5,0.848714313336781,1.0,1.0,1.0
+LPBlur/grab956,low_light,Gamma,tesseract,E0C3N5,,0.0,0.0,0.0,0.0
+LPBlur/grab956,low_light,Unsharp,rapidocr,E0C3N5,E0C3N5,0.8484333327838353,1.0,1.0,1.0
+LPBlur/grab956,low_light,Unsharp,tesseract,E0C3N5,,0.0,0.0,0.0,0.0
+LPBlur/grab956,low_light,Wiener,rapidocr,E0C3N5,E0C3N5,0.8102263680526188,1.0,1.0,1.0
+LPBlur/grab956,low_light,Wiener,tesseract,E0C3N5,,0.0,0.0,0.0,0.0
+LPBlur/grab956,low_light,Gaussian,rapidocr,E0C3N5,EOC3N5,0.8196149127823966,0.8333333333333334,0.0,1.0
+LPBlur/grab956,low_light,Gaussian,tesseract,E0C3N5,,0.0,0.0,0.0,0.0
+LPBlur/grab956,low_light,Median,rapidocr,E0C3N5,EOC3N5,0.829065339905875,0.8333333333333334,0.0,1.0
+LPBlur/grab956,low_light,Median,tesseract,E0C3N5,,0.0,0.0,0.0,0.0
+LPBlur/grab956,low_light,Hybrid,rapidocr,E0C3N5,E0C3A5,0.7353762558528355,0.8333333333333334,0.0,1.0
+LPBlur/grab956,low_light,Hybrid,tesseract,E0C3N5,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Blurred (no enhancement),rapidocr,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Blurred (no enhancement),tesseract,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,HE,rapidocr,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,HE,tesseract,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,CLAHE,rapidocr,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,CLAHE,tesseract,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Gamma,rapidocr,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Gamma,tesseract,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Unsharp,rapidocr,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Unsharp,tesseract,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Wiener,rapidocr,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Wiener,tesseract,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Gaussian,rapidocr,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Gaussian,tesseract,UV0G80,BR,0.0,0.0,0.0,1.0
+LPBlur/grab8179,normal,Median,rapidocr,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Median,tesseract,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Hybrid,rapidocr,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab8179,normal,Hybrid,tesseract,UV0G80,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Blurred (no enhancement),rapidocr,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Blurred (no enhancement),tesseract,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,HE,rapidocr,E88Z0U,,0.2517759799957275,0.0,0.0,0.0
+LPBlur/grab10443,low_light,HE,tesseract,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,CLAHE,rapidocr,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,CLAHE,tesseract,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Gamma,rapidocr,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Gamma,tesseract,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Unsharp,rapidocr,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Unsharp,tesseract,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Wiener,rapidocr,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Wiener,tesseract,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Gaussian,rapidocr,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Gaussian,tesseract,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Median,rapidocr,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Median,tesseract,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Hybrid,rapidocr,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab10443,low_light,Hybrid,tesseract,E88Z0U,,0.0,0.0,0.0,0.0
+LPBlur/grab2922,low_light,Blurred (no enhancement),rapidocr,E3A22E,E3422E,0.7705839659486499,0.8333333333333334,0.0,1.0
+LPBlur/grab2922,low_light,Blurred (no enhancement),tesseract,E3A22E,,0.0,0.0,0.0,0.0
+LPBlur/grab2922,low_light,HE,rapidocr,E3A22E,E3427E,0.7615405406270709,0.6666666666666667,0.0,1.0
+LPBlur/grab2922,low_light,HE,tesseract,E3A22E,,0.0,0.0,0.0,0.0
+LPBlur/grab2922,low_light,CLAHE,rapidocr,E3A22E,E3427E,0.777087254183633,0.6666666666666667,0.0,1.0
+LPBlur/grab2922,low_light,CLAHE,tesseract,E3A22E,ES,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab2922,low_light,Gamma,rapidocr,E3A22E,E3422E,0.7705839659486499,0.8333333333333334,0.0,1.0
+LPBlur/grab2922,low_light,Gamma,tesseract,E3A22E,,0.0,0.0,0.0,0.0
+LPBlur/grab2922,low_light,Unsharp,rapidocr,E3A22E,E3427E,0.7786770761013031,0.6666666666666667,0.0,1.0
+LPBlur/grab2922,low_light,Unsharp,tesseract,E3A22E,,0.0,0.0,0.0,0.0
+LPBlur/grab2922,low_light,Wiener,rapidocr,E3A22E,E3422E,0.8280069402285984,0.8333333333333334,0.0,1.0
+LPBlur/grab2922,low_light,Wiener,tesseract,E3A22E,225,0.0,0.3333333333333333,0.0,1.0
+LPBlur/grab2922,low_light,Gaussian,rapidocr,E3A22E,E3422E,0.7997799856322152,0.8333333333333334,0.0,1.0
+LPBlur/grab2922,low_light,Gaussian,tesseract,E3A22E,T,0.0,0.0,0.0,1.0
+LPBlur/grab2922,low_light,Median,rapidocr,E3A22E,E3422E,0.769838980266026,0.8333333333333334,0.0,1.0
+LPBlur/grab2922,low_light,Median,tesseract,E3A22E,T,0.0,0.0,0.0,1.0
+LPBlur/grab2922,low_light,Hybrid,rapidocr,E3A22E,E3427,0.8056975156068802,0.5,0.0,1.0
+LPBlur/grab2922,low_light,Hybrid,tesseract,E3A22E,ES,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab2559,normal,Blurred (no enhancement),rapidocr,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,Blurred (no enhancement),tesseract,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,HE,rapidocr,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,HE,tesseract,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,CLAHE,rapidocr,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,CLAHE,tesseract,EA1S55,L,0.0,0.0,0.0,1.0
+LPBlur/grab2559,normal,Gamma,rapidocr,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,Gamma,tesseract,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,Unsharp,rapidocr,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,Unsharp,tesseract,EA1S55,1,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab2559,normal,Wiener,rapidocr,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,Wiener,tesseract,EA1S55,SS,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab2559,normal,Gaussian,rapidocr,EA1S55,5,0.2549574673175812,0.1666666666666666,0.0,1.0
+LPBlur/grab2559,normal,Gaussian,tesseract,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,Median,rapidocr,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,Median,tesseract,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,Hybrid,rapidocr,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab2559,normal,Hybrid,tesseract,EA1S55,,0.0,0.0,0.0,0.0
+LPBlur/grab6303,normal,Blurred (no enhancement),rapidocr,FNT530,FIS,0.6611579358577728,0.1666666666666666,0.0,1.0
+LPBlur/grab6303,normal,Blurred (no enhancement),tesseract,FNT530,BB,0.0,0.0,0.0,1.0
+LPBlur/grab6303,normal,HE,rapidocr,FNT530,FS,0.5127818286418915,0.1666666666666666,0.0,1.0
+LPBlur/grab6303,normal,HE,tesseract,FNT530,,0.0,0.0,0.0,0.0
+LPBlur/grab6303,normal,CLAHE,rapidocr,FNT530,FIS,0.661441703637441,0.1666666666666666,0.0,1.0
+LPBlur/grab6303,normal,CLAHE,tesseract,FNT530,,0.0,0.0,0.0,0.0
+LPBlur/grab6303,normal,Gamma,rapidocr,FNT530,FIS,0.6611579358577728,0.1666666666666666,0.0,1.0
+LPBlur/grab6303,normal,Gamma,tesseract,FNT530,BB,0.0,0.0,0.0,1.0
+LPBlur/grab6303,normal,Unsharp,rapidocr,FNT530,FIS,0.673131008942922,0.1666666666666666,0.0,1.0
+LPBlur/grab6303,normal,Unsharp,tesseract,FNT530,SS,0.0,0.0,0.0,1.0
+LPBlur/grab6303,normal,Wiener,rapidocr,FNT530,FIS,0.6492060224215189,0.1666666666666666,0.0,1.0
+LPBlur/grab6303,normal,Wiener,tesseract,FNT530,SS,0.0,0.0,0.0,1.0
+LPBlur/grab6303,normal,Gaussian,rapidocr,FNT530,FISS,0.5574726089835167,0.1666666666666666,0.0,1.0
+LPBlur/grab6303,normal,Gaussian,tesseract,FNT530,BN,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab6303,normal,Median,rapidocr,FNT530,FIS,0.6400982042153677,0.1666666666666666,0.0,1.0
+LPBlur/grab6303,normal,Median,tesseract,FNT530,SS,0.0,0.0,0.0,1.0
+LPBlur/grab6303,normal,Hybrid,rapidocr,FNT530,S,0.4126403927803039,0.0,0.0,1.0
+LPBlur/grab6303,normal,Hybrid,tesseract,FNT530,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Blurred (no enhancement),rapidocr,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Blurred (no enhancement),tesseract,E52SB7,P,0.0,0.0,0.0,1.0
+LPBlur/grab8616,low_light,HE,rapidocr,E52SB7,,0.3882910944521427,0.0,0.0,0.0
+LPBlur/grab8616,low_light,HE,tesseract,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,CLAHE,rapidocr,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,CLAHE,tesseract,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Gamma,rapidocr,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Gamma,tesseract,E52SB7,P,0.0,0.0,0.0,1.0
+LPBlur/grab8616,low_light,Unsharp,rapidocr,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Unsharp,tesseract,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Wiener,rapidocr,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Wiener,tesseract,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Gaussian,rapidocr,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Gaussian,tesseract,E52SB7,F,0.0,0.0,0.0,1.0
+LPBlur/grab8616,low_light,Median,rapidocr,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Median,tesseract,E52SB7,PO4,0.0,0.0,0.0,1.0
+LPBlur/grab8616,low_light,Hybrid,rapidocr,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab8616,low_light,Hybrid,tesseract,E52SB7,,0.0,0.0,0.0,0.0
+LPBlur/grab4951,normal,Blurred (no enhancement),rapidocr,PM272K,PROZ,0.3267496302723884,0.1666666666666666,0.0,1.0
+LPBlur/grab4951,normal,Blurred (no enhancement),tesseract,PM272K,,0.0,0.0,0.0,0.0
+LPBlur/grab4951,normal,HE,rapidocr,PM272K,POZ,0.463333785533905,0.1666666666666666,0.0,1.0
+LPBlur/grab4951,normal,HE,tesseract,PM272K,Y,0.0,0.0,0.0,1.0
+LPBlur/grab4951,normal,CLAHE,rapidocr,PM272K,PRZ,0.3756388574838638,0.1666666666666666,0.0,1.0
+LPBlur/grab4951,normal,CLAHE,tesseract,PM272K,,0.0,0.0,0.0,0.0
+LPBlur/grab4951,normal,Gamma,rapidocr,PM272K,PROZ,0.3267496302723884,0.1666666666666666,0.0,1.0
+LPBlur/grab4951,normal,Gamma,tesseract,PM272K,,0.0,0.0,0.0,0.0
+LPBlur/grab4951,normal,Unsharp,rapidocr,PM272K,POZ,0.2677188764015833,0.1666666666666666,0.0,1.0
+LPBlur/grab4951,normal,Unsharp,tesseract,PM272K,S,0.0,0.0,0.0,1.0
+LPBlur/grab4951,normal,Wiener,rapidocr,PM272K,PZ,0.2629627808928489,0.1666666666666666,0.0,1.0
+LPBlur/grab4951,normal,Wiener,tesseract,PM272K,,0.0,0.0,0.0,0.0
+LPBlur/grab4951,normal,Gaussian,rapidocr,PM272K,POZ,0.3357928097248077,0.1666666666666666,0.0,1.0
+LPBlur/grab4951,normal,Gaussian,tesseract,PM272K,,0.0,0.0,0.0,0.0
+LPBlur/grab4951,normal,Median,rapidocr,PM272K,PROZH,0.3504816561937332,0.1666666666666666,0.0,1.0
+LPBlur/grab4951,normal,Median,tesseract,PM272K,,0.0,0.0,0.0,0.0
+LPBlur/grab4951,normal,Hybrid,rapidocr,PM272K,PROL,0.3825478702783584,0.1666666666666666,0.0,1.0
+LPBlur/grab4951,normal,Hybrid,tesseract,PM272K,,0.0,0.0,0.0,0.0
+LPBlur/grab166,normal,Blurred (no enhancement),rapidocr,E161KC,,0.291388675570488,0.0,0.0,0.0
+LPBlur/grab166,normal,Blurred (no enhancement),tesseract,E161KC,,0.0,0.0,0.0,0.0
+LPBlur/grab166,normal,HE,rapidocr,E161KC,,0.1401888579130172,0.0,0.0,0.0
+LPBlur/grab166,normal,HE,tesseract,E161KC,,0.0,0.0,0.0,0.0
+LPBlur/grab166,normal,CLAHE,rapidocr,E161KC,,0.2195793315768242,0.0,0.0,0.0
+LPBlur/grab166,normal,CLAHE,tesseract,E161KC,P,0.0,0.0,0.0,1.0
+LPBlur/grab166,normal,Gamma,rapidocr,E161KC,,0.291388675570488,0.0,0.0,0.0
+LPBlur/grab166,normal,Gamma,tesseract,E161KC,,0.0,0.0,0.0,0.0
+LPBlur/grab166,normal,Unsharp,rapidocr,E161KC,,0.2140530049800872,0.0,0.0,0.0
+LPBlur/grab166,normal,Unsharp,tesseract,E161KC,,0.0,0.0,0.0,0.0
+LPBlur/grab166,normal,Wiener,rapidocr,E161KC,,0.2171564400196075,0.0,0.0,0.0
+LPBlur/grab166,normal,Wiener,tesseract,E161KC,,0.0,0.0,0.0,0.0
+LPBlur/grab166,normal,Gaussian,rapidocr,E161KC,,0.2507045492529869,0.0,0.0,0.0
+LPBlur/grab166,normal,Gaussian,tesseract,E161KC,E,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab166,normal,Median,rapidocr,E161KC,,0.2074019834399223,0.0,0.0,0.0
+LPBlur/grab166,normal,Median,tesseract,E161KC,E,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab166,normal,Hybrid,rapidocr,E161KC,,0.3530276467402776,0.0,0.0,0.0
+LPBlur/grab166,normal,Hybrid,tesseract,E161KC,,0.0,0.0,0.0,0.0
+LPBlur/grab10539,low_light,Blurred (no enhancement),rapidocr,U75Y16,S1E,0.3521130457520485,0.1666666666666666,0.0,1.0
+LPBlur/grab10539,low_light,Blurred (no enhancement),tesseract,U75Y16,33,0.0,0.0,0.0,1.0
+LPBlur/grab10539,low_light,HE,rapidocr,U75Y16,516,0.5827486664056778,0.5,0.0,1.0
+LPBlur/grab10539,low_light,HE,tesseract,U75Y16,,0.0,0.0,0.0,0.0
+LPBlur/grab10539,low_light,CLAHE,rapidocr,U75Y16,RSG,0.4427022685607274,0.0,0.0,1.0
+LPBlur/grab10539,low_light,CLAHE,tesseract,U75Y16,,0.0,0.0,0.0,0.0
+LPBlur/grab10539,low_light,Gamma,rapidocr,U75Y16,S1E,0.3521130457520485,0.1666666666666666,0.0,1.0
+LPBlur/grab10539,low_light,Gamma,tesseract,U75Y16,33,0.0,0.0,0.0,1.0
+LPBlur/grab10539,low_light,Unsharp,rapidocr,U75Y16,S1E,0.3720608316361904,0.1666666666666666,0.0,1.0
+LPBlur/grab10539,low_light,Unsharp,tesseract,U75Y16,0,0.0,0.0,0.0,1.0
+LPBlur/grab10539,low_light,Wiener,rapidocr,U75Y16,S1E,0.3797245640307665,0.1666666666666666,0.0,1.0
+LPBlur/grab10539,low_light,Wiener,tesseract,U75Y16,,0.0,0.0,0.0,0.0
+LPBlur/grab10539,low_light,Gaussian,rapidocr,U75Y16,S16,0.3771130517125129,0.3333333333333333,0.0,1.0
+LPBlur/grab10539,low_light,Gaussian,tesseract,U75Y16,,0.0,0.0,0.0,0.0
+LPBlur/grab10539,low_light,Median,rapidocr,U75Y16,S16,0.3364593498408794,0.3333333333333333,0.0,1.0
+LPBlur/grab10539,low_light,Median,tesseract,U75Y16,,0.0,0.0,0.0,0.0
+LPBlur/grab10539,low_light,Hybrid,rapidocr,U75Y16,SG,0.430523211757342,0.0,0.0,1.0
+LPBlur/grab10539,low_light,Hybrid,tesseract,U75Y16,,0.0,0.0,0.0,0.0
+LPBlur/grab1831,low_light,Blurred (no enhancement),rapidocr,AD7728,AD28,0.4007913112640381,0.6666666666666667,0.0,1.0
+LPBlur/grab1831,low_light,Blurred (no enhancement),tesseract,AD7728,,0.0,0.0,0.0,0.0
+LPBlur/grab1831,low_light,HE,rapidocr,AD7728,,0.0,0.0,0.0,0.0
+LPBlur/grab1831,low_light,HE,tesseract,AD7728,,0.0,0.0,0.0,0.0
+LPBlur/grab1831,low_light,CLAHE,rapidocr,AD7728,ED,0.2338888943195343,0.1666666666666666,0.0,1.0
+LPBlur/grab1831,low_light,CLAHE,tesseract,AD7728,,0.0,0.0,0.0,0.0
+LPBlur/grab1831,low_light,Gamma,rapidocr,AD7728,AD28,0.4007913112640381,0.6666666666666667,0.0,1.0
+LPBlur/grab1831,low_light,Gamma,tesseract,AD7728,,0.0,0.0,0.0,0.0
+LPBlur/grab1831,low_light,Unsharp,rapidocr,AD7728,AD8,0.3776426278054714,0.5,0.0,1.0
+LPBlur/grab1831,low_light,Unsharp,tesseract,AD7728,I,0.0,0.0,0.0,1.0
+LPBlur/grab1831,low_light,Wiener,rapidocr,AD7728,AD8,0.3923116326332092,0.5,0.0,1.0
+LPBlur/grab1831,low_light,Wiener,tesseract,AD7728,,0.0,0.0,0.0,0.0
+LPBlur/grab1831,low_light,Gaussian,rapidocr,AD7728,SAD28,0.3021799027919769,0.5,0.0,1.0
+LPBlur/grab1831,low_light,Gaussian,tesseract,AD7728,,0.0,0.0,0.0,0.0
+LPBlur/grab1831,low_light,Median,rapidocr,AD7728,SADW28,0.3079093545675277,0.5,0.0,1.0
+LPBlur/grab1831,low_light,Median,tesseract,AD7728,,0.0,0.0,0.0,0.0
+LPBlur/grab1831,low_light,Hybrid,rapidocr,AD7728,EA,0.1832075268030166,0.0,0.0,1.0
+LPBlur/grab1831,low_light,Hybrid,tesseract,AD7728,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Blurred (no enhancement),rapidocr,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Blurred (no enhancement),tesseract,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,HE,rapidocr,UM969P,,0.1386658251285553,0.0,0.0,0.0
+LPBlur/grab1640,low_light,HE,tesseract,UM969P,REF,0.0,0.0,0.0,1.0
+LPBlur/grab1640,low_light,CLAHE,rapidocr,UM969P,,0.3783002495765686,0.0,0.0,0.0
+LPBlur/grab1640,low_light,CLAHE,tesseract,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Gamma,rapidocr,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Gamma,tesseract,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Unsharp,rapidocr,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Unsharp,tesseract,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Wiener,rapidocr,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Wiener,tesseract,UM969P,ROR,0.0,0.0,0.0,1.0
+LPBlur/grab1640,low_light,Gaussian,rapidocr,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Gaussian,tesseract,UM969P,FOR,0.0,0.0,0.0,1.0
+LPBlur/grab1640,low_light,Median,rapidocr,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Median,tesseract,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Hybrid,rapidocr,UM969P,,0.0,0.0,0.0,0.0
+LPBlur/grab1640,low_light,Hybrid,tesseract,UM969P,S,0.0,0.0,0.0,1.0
+LPBlur/grab1003,normal,Blurred (no enhancement),rapidocr,E379GX,E3796X,0.9609037382262092,0.8333333333333334,0.0,1.0
+LPBlur/grab1003,normal,Blurred (no enhancement),tesseract,E379GX,,0.0,0.0,0.0,0.0
+LPBlur/grab1003,normal,HE,rapidocr,E379GX,E3796X,0.9932592936924526,0.8333333333333334,0.0,1.0
+LPBlur/grab1003,normal,HE,tesseract,E379GX,,0.0,0.0,0.0,0.0
+LPBlur/grab1003,normal,CLAHE,rapidocr,E379GX,E3796X,0.967893694128309,0.8333333333333334,0.0,1.0
+LPBlur/grab1003,normal,CLAHE,tesseract,E379GX,A,0.0,0.0,0.0,1.0
+LPBlur/grab1003,normal,Gamma,rapidocr,E379GX,E3796X,0.9609037382262092,0.8333333333333334,0.0,1.0
+LPBlur/grab1003,normal,Gamma,tesseract,E379GX,,0.0,0.0,0.0,0.0
+LPBlur/grab1003,normal,Unsharp,rapidocr,E379GX,E3796X,0.9638580679893494,0.8333333333333334,0.0,1.0
+LPBlur/grab1003,normal,Unsharp,tesseract,E379GX,A,0.0,0.0,0.0,1.0
+LPBlur/grab1003,normal,Wiener,rapidocr,E379GX,E3796X,0.9558025002479552,0.8333333333333334,0.0,1.0
+LPBlur/grab1003,normal,Wiener,tesseract,E379GX,E,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab1003,normal,Gaussian,rapidocr,E379GX,E379GX,0.9311391711235046,1.0,1.0,1.0
+LPBlur/grab1003,normal,Gaussian,tesseract,E379GX,,0.0,0.0,0.0,0.0
+LPBlur/grab1003,normal,Median,rapidocr,E379GX,E3796X,0.9491693377494812,0.8333333333333334,0.0,1.0
+LPBlur/grab1003,normal,Median,tesseract,E379GX,,0.0,0.0,0.0,0.0
+LPBlur/grab1003,normal,Hybrid,rapidocr,E379GX,E3796X,0.9895358681678772,0.8333333333333334,0.0,1.0
+LPBlur/grab1003,normal,Hybrid,tesseract,E379GX,P,0.0,0.0,0.0,1.0
+LPBlur/grab9942,low_light,Blurred (no enhancement),rapidocr,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Blurred (no enhancement),tesseract,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,HE,rapidocr,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,HE,tesseract,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,CLAHE,rapidocr,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,CLAHE,tesseract,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Gamma,rapidocr,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Gamma,tesseract,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Unsharp,rapidocr,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Unsharp,tesseract,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Wiener,rapidocr,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Wiener,tesseract,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Gaussian,rapidocr,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Gaussian,tesseract,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Median,rapidocr,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Median,tesseract,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Hybrid,rapidocr,E7QQ05,,0.0,0.0,0.0,0.0
+LPBlur/grab9942,low_light,Hybrid,tesseract,E7QQ05,S,0.0,0.0,0.0,1.0
+LPBlur/grab4062,low_light,Blurred (no enhancement),rapidocr,E8K3A1,,0.143598586320877,0.0,0.0,0.0
+LPBlur/grab4062,low_light,Blurred (no enhancement),tesseract,E8K3A1,TT,0.0,0.0,0.0,1.0
+LPBlur/grab4062,low_light,HE,rapidocr,E8K3A1,,0.0,0.0,0.0,0.0
+LPBlur/grab4062,low_light,HE,tesseract,E8K3A1,,0.0,0.0,0.0,0.0
+LPBlur/grab4062,low_light,CLAHE,rapidocr,E8K3A1,,0.1992993131279945,0.0,0.0,0.0
+LPBlur/grab4062,low_light,CLAHE,tesseract,E8K3A1,SI,0.0,0.0,0.0,1.0
+LPBlur/grab4062,low_light,Gamma,rapidocr,E8K3A1,,0.143598586320877,0.0,0.0,0.0
+LPBlur/grab4062,low_light,Gamma,tesseract,E8K3A1,TT,0.0,0.0,0.0,1.0
+LPBlur/grab4062,low_light,Unsharp,rapidocr,E8K3A1,,0.1646329462528228,0.0,0.0,0.0
+LPBlur/grab4062,low_light,Unsharp,tesseract,E8K3A1,TO,0.0,0.0,0.0,1.0
+LPBlur/grab4062,low_light,Wiener,rapidocr,E8K3A1,,0.1050184145569801,0.0,0.0,0.0
+LPBlur/grab4062,low_light,Wiener,tesseract,E8K3A1,A,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab4062,low_light,Gaussian,rapidocr,E8K3A1,,0.1172031760215759,0.0,0.0,0.0
+LPBlur/grab4062,low_light,Gaussian,tesseract,E8K3A1,,0.0,0.0,0.0,0.0
+LPBlur/grab4062,low_light,Median,rapidocr,E8K3A1,,0.1901225745677948,0.0,0.0,0.0
+LPBlur/grab4062,low_light,Median,tesseract,E8K3A1,CR,0.0,0.0,0.0,1.0
+LPBlur/grab4062,low_light,Hybrid,rapidocr,E8K3A1,,0.2923707365989685,0.0,0.0,0.0
+LPBlur/grab4062,low_light,Hybrid,tesseract,E8K3A1,,0.0,0.0,0.0,0.0
+LPBlur/grab3441,normal,Blurred (no enhancement),rapidocr,ELP670,PEUNIO,0.5445932025710741,0.0,0.0,1.0
+LPBlur/grab3441,normal,Blurred (no enhancement),tesseract,ELP670,NO,0.0,0.0,0.0,1.0
+LPBlur/grab3441,normal,HE,rapidocr,ELP670,PEUPO,0.6229790866374969,0.1666666666666666,0.0,1.0
+LPBlur/grab3441,normal,HE,tesseract,ELP670,F,0.0,0.0,0.0,1.0
+LPBlur/grab3441,normal,CLAHE,rapidocr,ELP670,RELNO,0.5195991575717926,0.1666666666666666,0.0,1.0
+LPBlur/grab3441,normal,CLAHE,tesseract,ELP670,,0.0,0.0,0.0,0.0
+LPBlur/grab3441,normal,Gamma,rapidocr,ELP670,PEUNIO,0.5445932025710741,0.0,0.0,1.0
+LPBlur/grab3441,normal,Gamma,tesseract,ELP670,NO,0.0,0.0,0.0,1.0
+LPBlur/grab3441,normal,Unsharp,rapidocr,ELP670,PEUNJO,0.5489726116259893,0.0,0.0,1.0
+LPBlur/grab3441,normal,Unsharp,tesseract,ELP670,3,0.0,0.0,0.0,1.0
+LPBlur/grab3441,normal,Wiener,rapidocr,ELP670,PELNO,0.5713899731636047,0.1666666666666666,0.0,1.0
+LPBlur/grab3441,normal,Wiener,tesseract,ELP670,B,0.0,0.0,0.0,1.0
+LPBlur/grab3441,normal,Gaussian,rapidocr,ELP670,PEUNO,0.6684040904045105,0.0,0.0,1.0
+LPBlur/grab3441,normal,Gaussian,tesseract,ELP670,B,0.0,0.0,0.0,1.0
+LPBlur/grab3441,normal,Median,rapidocr,ELP670,EUNO,0.6416271179914474,0.1666666666666666,0.0,1.0
+LPBlur/grab3441,normal,Median,tesseract,ELP670,B,0.0,0.0,0.0,1.0
+LPBlur/grab3441,normal,Hybrid,rapidocr,ELP670,REUNO,0.5397536933422089,0.0,0.0,1.0
+LPBlur/grab3441,normal,Hybrid,tesseract,ELP670,,0.0,0.0,0.0,0.0
+LPBlur/grab3116,low_light,Blurred (no enhancement),rapidocr,E7V331,E,0.4679194986820221,0.1666666666666666,0.0,1.0
+LPBlur/grab3116,low_light,Blurred (no enhancement),tesseract,E7V331,,0.0,0.0,0.0,0.0
+LPBlur/grab3116,low_light,HE,rapidocr,E7V331,E,0.3161067366600036,0.1666666666666666,0.0,1.0
+LPBlur/grab3116,low_light,HE,tesseract,E7V331,,0.0,0.0,0.0,0.0
+LPBlur/grab3116,low_light,CLAHE,rapidocr,E7V331,E,0.3127138614654541,0.1666666666666666,0.0,1.0
+LPBlur/grab3116,low_light,CLAHE,tesseract,E7V331,,0.0,0.0,0.0,0.0
+LPBlur/grab3116,low_light,Gamma,rapidocr,E7V331,E,0.4679194986820221,0.1666666666666666,0.0,1.0
+LPBlur/grab3116,low_light,Gamma,tesseract,E7V331,,0.0,0.0,0.0,0.0
+LPBlur/grab3116,low_light,Unsharp,rapidocr,E7V331,E,0.4485554695129394,0.1666666666666666,0.0,1.0
+LPBlur/grab3116,low_light,Unsharp,tesseract,E7V331,,0.0,0.0,0.0,0.0
+LPBlur/grab3116,low_light,Wiener,rapidocr,E7V331,E,0.5166244506835938,0.1666666666666666,0.0,1.0
+LPBlur/grab3116,low_light,Wiener,tesseract,E7V331,SS,0.0,0.0,0.0,1.0
+LPBlur/grab3116,low_light,Gaussian,rapidocr,E7V331,E,0.5132434964179993,0.1666666666666666,0.0,1.0
+LPBlur/grab3116,low_light,Gaussian,tesseract,E7V331,SL,0.0,0.0,0.0,1.0
+LPBlur/grab3116,low_light,Median,rapidocr,E7V331,E,0.4640158712863922,0.1666666666666666,0.0,1.0
+LPBlur/grab3116,low_light,Median,tesseract,E7V331,SU,0.0,0.0,0.0,1.0
+LPBlur/grab3116,low_light,Hybrid,rapidocr,E7V331,E,0.2262015342712402,0.1666666666666666,0.0,1.0
+LPBlur/grab3116,low_light,Hybrid,tesseract,E7V331,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Blurred (no enhancement),rapidocr,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Blurred (no enhancement),tesseract,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,HE,rapidocr,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,HE,tesseract,UG339Q,B3,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab9941,low_light,CLAHE,rapidocr,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,CLAHE,tesseract,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Gamma,rapidocr,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Gamma,tesseract,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Unsharp,rapidocr,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Unsharp,tesseract,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Wiener,rapidocr,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Wiener,tesseract,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Gaussian,rapidocr,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Gaussian,tesseract,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Median,rapidocr,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Median,tesseract,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Hybrid,rapidocr,UG339Q,,0.0,0.0,0.0,0.0
+LPBlur/grab9941,low_light,Hybrid,tesseract,UG339Q,DS,0.0,0.0,0.0,1.0
+LPBlur/grab1736,low_light,Blurred (no enhancement),rapidocr,E3B2B0,,0.1455680727958679,0.0,0.0,0.0
+LPBlur/grab1736,low_light,Blurred (no enhancement),tesseract,E3B2B0,L,0.0,0.0,0.0,1.0
+LPBlur/grab1736,low_light,HE,rapidocr,E3B2B0,,0.3192825391888618,0.0,0.0,0.0
+LPBlur/grab1736,low_light,HE,tesseract,E3B2B0,,0.0,0.0,0.0,0.0
+LPBlur/grab1736,low_light,CLAHE,rapidocr,E3B2B0,,0.1814949661493301,0.0,0.0,0.0
+LPBlur/grab1736,low_light,CLAHE,tesseract,E3B2B0,,0.0,0.0,0.0,0.0
+LPBlur/grab1736,low_light,Gamma,rapidocr,E3B2B0,,0.1455680727958679,0.0,0.0,0.0
+LPBlur/grab1736,low_light,Gamma,tesseract,E3B2B0,L,0.0,0.0,0.0,1.0
+LPBlur/grab1736,low_light,Unsharp,rapidocr,E3B2B0,,0.0,0.0,0.0,0.0
+LPBlur/grab1736,low_light,Unsharp,tesseract,E3B2B0,4,0.0,0.0,0.0,1.0
+LPBlur/grab1736,low_light,Wiener,rapidocr,E3B2B0,,0.1436382755637169,0.0,0.0,0.0
+LPBlur/grab1736,low_light,Wiener,tesseract,E3B2B0,,0.0,0.0,0.0,0.0
+LPBlur/grab1736,low_light,Gaussian,rapidocr,E3B2B0,,0.1647709757089615,0.0,0.0,0.0
+LPBlur/grab1736,low_light,Gaussian,tesseract,E3B2B0,LO,0.0,0.0,0.0,1.0
+LPBlur/grab1736,low_light,Median,rapidocr,E3B2B0,,0.0,0.0,0.0,0.0
+LPBlur/grab1736,low_light,Median,tesseract,E3B2B0,CC,0.0,0.0,0.0,1.0
+LPBlur/grab1736,low_light,Hybrid,rapidocr,E3B2B0,,0.3759909048676491,0.0,0.0,0.0
+LPBlur/grab1736,low_light,Hybrid,tesseract,E3B2B0,4,0.0,0.0,0.0,1.0
+LPBlur/grab6399,normal,Blurred (no enhancement),rapidocr,E626LW,E62T,0.4149149134755134,0.5,0.0,1.0
+LPBlur/grab6399,normal,Blurred (no enhancement),tesseract,E626LW,,0.0,0.0,0.0,0.0
+LPBlur/grab6399,normal,HE,rapidocr,E626LW,F,0.2256519347429275,0.0,0.0,1.0
+LPBlur/grab6399,normal,HE,tesseract,E626LW,PT,0.0,0.0,0.0,1.0
+LPBlur/grab6399,normal,CLAHE,rapidocr,E626LW,E62AT,0.6285330712795257,0.5,0.0,1.0
+LPBlur/grab6399,normal,CLAHE,tesseract,E626LW,,0.0,0.0,0.0,0.0
+LPBlur/grab6399,normal,Gamma,rapidocr,E626LW,E62T,0.4149149134755134,0.5,0.0,1.0
+LPBlur/grab6399,normal,Gamma,tesseract,E626LW,,0.0,0.0,0.0,0.0
+LPBlur/grab6399,normal,Unsharp,rapidocr,E626LW,E62T,0.4446257054805755,0.5,0.0,1.0
+LPBlur/grab6399,normal,Unsharp,tesseract,E626LW,,0.0,0.0,0.0,0.0
+LPBlur/grab6399,normal,Wiener,rapidocr,E626LW,E62T,0.4288429394364357,0.5,0.0,1.0
+LPBlur/grab6399,normal,Wiener,tesseract,E626LW,,0.0,0.0,0.0,0.0
+LPBlur/grab6399,normal,Gaussian,rapidocr,E626LW,E62T,0.4175874814391136,0.5,0.0,1.0
+LPBlur/grab6399,normal,Gaussian,tesseract,E626LW,F,0.0,0.0,0.0,1.0
+LPBlur/grab6399,normal,Median,rapidocr,E626LW,E62T,0.4084433987736702,0.5,0.0,1.0
+LPBlur/grab6399,normal,Median,tesseract,E626LW,F,0.0,0.0,0.0,1.0
+LPBlur/grab6399,normal,Hybrid,rapidocr,E626LW,62T,0.4554958939552307,0.3333333333333333,0.0,1.0
+LPBlur/grab6399,normal,Hybrid,tesseract,E626LW,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Blurred (no enhancement),rapidocr,EDB2210,5,0.3197838962078094,0.0,0.0,1.0
+LPBlur/grab9202,low_light,Blurred (no enhancement),tesseract,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,HE,rapidocr,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,HE,tesseract,EDB2210,8,0.0,0.0,0.0,1.0
+LPBlur/grab9202,low_light,CLAHE,rapidocr,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,CLAHE,tesseract,EDB2210,4,0.0,0.0,0.0,1.0
+LPBlur/grab9202,low_light,Gamma,rapidocr,EDB2210,5,0.3197838962078094,0.0,0.0,1.0
+LPBlur/grab9202,low_light,Gamma,tesseract,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Unsharp,rapidocr,EDB2210,5,0.3307951092720032,0.0,0.0,1.0
+LPBlur/grab9202,low_light,Unsharp,tesseract,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Wiener,rapidocr,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Wiener,tesseract,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Gaussian,rapidocr,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Gaussian,tesseract,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Median,rapidocr,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Median,tesseract,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Hybrid,rapidocr,EDB2210,,0.0,0.0,0.0,0.0
+LPBlur/grab9202,low_light,Hybrid,tesseract,EDB2210,7Z,0.0,0.0,0.0,1.0
+LPBlur/grab8015,normal,Blurred (no enhancement),rapidocr,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Blurred (no enhancement),tesseract,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,HE,rapidocr,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,HE,tesseract,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,CLAHE,rapidocr,UH5352,,0.1964163035154342,0.0,0.0,0.0
+LPBlur/grab8015,normal,CLAHE,tesseract,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Gamma,rapidocr,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Gamma,tesseract,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Unsharp,rapidocr,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Unsharp,tesseract,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Wiener,rapidocr,UH5352,,0.2024516612291336,0.0,0.0,0.0
+LPBlur/grab8015,normal,Wiener,tesseract,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Gaussian,rapidocr,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Gaussian,tesseract,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Median,rapidocr,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Median,tesseract,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Hybrid,rapidocr,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8015,normal,Hybrid,tesseract,UH5352,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Blurred (no enhancement),rapidocr,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Blurred (no enhancement),tesseract,E029FW,4,0.0,0.0,0.0,1.0
+LPBlur/grab8867,normal,HE,rapidocr,E029FW,,0.1696315705776214,0.0,0.0,0.0
+LPBlur/grab8867,normal,HE,tesseract,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,CLAHE,rapidocr,E029FW,,0.1961958557367324,0.0,0.0,0.0
+LPBlur/grab8867,normal,CLAHE,tesseract,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Gamma,rapidocr,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Gamma,tesseract,E029FW,4,0.0,0.0,0.0,1.0
+LPBlur/grab8867,normal,Unsharp,rapidocr,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Unsharp,tesseract,E029FW,34,0.0,0.0,0.0,1.0
+LPBlur/grab8867,normal,Wiener,rapidocr,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Wiener,tesseract,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Gaussian,rapidocr,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Gaussian,tesseract,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Median,rapidocr,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Median,tesseract,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab8867,normal,Hybrid,rapidocr,E029FW,,0.1515730619430542,0.0,0.0,0.0
+LPBlur/grab8867,normal,Hybrid,tesseract,E029FW,,0.0,0.0,0.0,0.0
+LPBlur/grab4068,low_light,Blurred (no enhancement),rapidocr,E956KA,E956,0.8006068840622902,0.6666666666666667,0.0,1.0
+LPBlur/grab4068,low_light,Blurred (no enhancement),tesseract,E956KA,ES,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab4068,low_light,HE,rapidocr,E956KA,E95,0.7918622195720673,0.5,0.0,1.0
+LPBlur/grab4068,low_light,HE,tesseract,E956KA,PS,0.0,0.0,0.0,1.0
+LPBlur/grab4068,low_light,CLAHE,rapidocr,E956KA,E95A,0.8059403598308563,0.6666666666666667,0.0,1.0
+LPBlur/grab4068,low_light,CLAHE,tesseract,E956KA,SS,0.0,0.0,0.0,1.0
+LPBlur/grab4068,low_light,Gamma,rapidocr,E956KA,E956,0.8006068840622902,0.6666666666666667,0.0,1.0
+LPBlur/grab4068,low_light,Gamma,tesseract,E956KA,ES,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab4068,low_light,Unsharp,rapidocr,E956KA,E956,0.6838031709194183,0.6666666666666667,0.0,1.0
+LPBlur/grab4068,low_light,Unsharp,tesseract,E956KA,,0.0,0.0,0.0,0.0
+LPBlur/grab4068,low_light,Wiener,rapidocr,E956KA,E95,0.9444728891054788,0.5,0.0,1.0
+LPBlur/grab4068,low_light,Wiener,tesseract,E956KA,,0.0,0.0,0.0,0.0
+LPBlur/grab4068,low_light,Gaussian,rapidocr,E956KA,E956,0.803295411169529,0.6666666666666667,0.0,1.0
+LPBlur/grab4068,low_light,Gaussian,tesseract,E956KA,P,0.0,0.0,0.0,1.0
+LPBlur/grab4068,low_light,Median,rapidocr,E956KA,E956,0.653682678937912,0.6666666666666667,0.0,1.0
+LPBlur/grab4068,low_light,Median,tesseract,E956KA,,0.0,0.0,0.0,0.0
+LPBlur/grab4068,low_light,Hybrid,rapidocr,E956KA,E956,0.6304869602123896,0.6666666666666667,0.0,1.0
+LPBlur/grab4068,low_light,Hybrid,tesseract,E956KA,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Blurred (no enhancement),rapidocr,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Blurred (no enhancement),tesseract,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,HE,rapidocr,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,HE,tesseract,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,CLAHE,rapidocr,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,CLAHE,tesseract,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Gamma,rapidocr,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Gamma,tesseract,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Unsharp,rapidocr,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Unsharp,tesseract,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Wiener,rapidocr,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Wiener,tesseract,F66X3,S,0.0,0.0,0.0,1.0
+LPBlur/grab5596,low_light,Gaussian,rapidocr,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Gaussian,tesseract,F66X3,SS,0.0,0.0,0.0,1.0
+LPBlur/grab5596,low_light,Median,rapidocr,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Median,tesseract,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab5596,low_light,Hybrid,rapidocr,F66X3,S,0.541155993938446,0.0,0.0,1.0
+LPBlur/grab5596,low_light,Hybrid,tesseract,F66X3,,0.0,0.0,0.0,0.0
+LPBlur/grab8646,normal,Blurred (no enhancement),rapidocr,HM9272,MR,0.4366526529192924,0.1666666666666666,0.0,1.0
+LPBlur/grab8646,normal,Blurred (no enhancement),tesseract,HM9272,,0.0,0.0,0.0,0.0
+LPBlur/grab8646,normal,HE,rapidocr,HM9272,M,0.4559028148651123,0.1666666666666666,0.0,1.0
+LPBlur/grab8646,normal,HE,tesseract,HM9272,5,0.0,0.0,0.0,1.0
+LPBlur/grab8646,normal,CLAHE,rapidocr,HM9272,MR,0.4452834576368332,0.1666666666666666,0.0,1.0
+LPBlur/grab8646,normal,CLAHE,tesseract,HM9272,F,0.0,0.0,0.0,1.0
+LPBlur/grab8646,normal,Gamma,rapidocr,HM9272,MR,0.4366526529192924,0.1666666666666666,0.0,1.0
+LPBlur/grab8646,normal,Gamma,tesseract,HM9272,,0.0,0.0,0.0,0.0
+LPBlur/grab8646,normal,Unsharp,rapidocr,HM9272,MR,0.3939161598682403,0.1666666666666666,0.0,1.0
+LPBlur/grab8646,normal,Unsharp,tesseract,HM9272,,0.0,0.0,0.0,0.0
+LPBlur/grab8646,normal,Wiener,rapidocr,HM9272,MRT,0.4838729500770569,0.1666666666666666,0.0,1.0
+LPBlur/grab8646,normal,Wiener,tesseract,HM9272,,0.0,0.0,0.0,0.0
+LPBlur/grab8646,normal,Gaussian,rapidocr,HM9272,ME,0.3878710716962814,0.1666666666666666,0.0,1.0
+LPBlur/grab8646,normal,Gaussian,tesseract,HM9272,,0.0,0.0,0.0,0.0
+LPBlur/grab8646,normal,Median,rapidocr,HM9272,MR,0.4145398959517479,0.1666666666666666,0.0,1.0
+LPBlur/grab8646,normal,Median,tesseract,HM9272,,0.0,0.0,0.0,0.0
+LPBlur/grab8646,normal,Hybrid,rapidocr,HM9272,HR,0.2981749922037124,0.1666666666666666,0.0,1.0
+LPBlur/grab8646,normal,Hybrid,tesseract,HM9272,0,0.0,0.0,0.0,1.0
+LPBlur/grab5190,low_light,Blurred (no enhancement),rapidocr,SF8P28,SF8P28,0.986056499183178,1.0,1.0,1.0
+LPBlur/grab5190,low_light,Blurred (no enhancement),tesseract,SF8P28,FS28,0.0,0.5,0.0,1.0
+LPBlur/grab5190,low_light,HE,rapidocr,SF8P28,SF8P28,0.981108084321022,1.0,1.0,1.0
+LPBlur/grab5190,low_light,HE,tesseract,SF8P28,L,0.0,0.0,0.0,1.0
+LPBlur/grab5190,low_light,CLAHE,rapidocr,SF8P28,SF8P28,0.9847582206130028,1.0,1.0,1.0
+LPBlur/grab5190,low_light,CLAHE,tesseract,SF8P28,PS,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab5190,low_light,Gamma,rapidocr,SF8P28,SF8P28,0.986056499183178,1.0,1.0,1.0
+LPBlur/grab5190,low_light,Gamma,tesseract,SF8P28,FS28,0.0,0.5,0.0,1.0
+LPBlur/grab5190,low_light,Unsharp,rapidocr,SF8P28,SF8P28,0.9836273714900016,1.0,1.0,1.0
+LPBlur/grab5190,low_light,Unsharp,tesseract,SF8P28,,0.0,0.0,0.0,0.0
+LPBlur/grab5190,low_light,Wiener,rapidocr,SF8P28,SF8P28,0.9890290424227716,1.0,1.0,1.0
+LPBlur/grab5190,low_light,Wiener,tesseract,SF8P28,G,0.0,0.0,0.0,1.0
+LPBlur/grab5190,low_light,Gaussian,rapidocr,SF8P28,SF8P28,0.9871285408735276,1.0,1.0,1.0
+LPBlur/grab5190,low_light,Gaussian,tesseract,SF8P28,N,0.0,0.0,0.0,1.0
+LPBlur/grab5190,low_light,Median,rapidocr,SF8P28,SF8P28,0.984640158712864,1.0,1.0,1.0
+LPBlur/grab5190,low_light,Median,tesseract,SF8P28,,0.0,0.0,0.0,0.0
+LPBlur/grab5190,low_light,Hybrid,rapidocr,SF8P28,SF8P28,0.9910860434174538,1.0,1.0,1.0
+LPBlur/grab5190,low_light,Hybrid,tesseract,SF8P28,S,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab5352,low_light,Blurred (no enhancement),rapidocr,UR872Y,,0.3250323385000229,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Blurred (no enhancement),tesseract,UR872Y,,0.0,0.0,0.0,0.0
+LPBlur/grab5352,low_light,HE,rapidocr,UR872Y,,0.3009412214159965,0.0,0.0,0.0
+LPBlur/grab5352,low_light,HE,tesseract,UR872Y,2FS,0.0,0.0,0.0,1.0
+LPBlur/grab5352,low_light,CLAHE,rapidocr,UR872Y,7,0.3821079432964325,0.1666666666666666,0.0,1.0
+LPBlur/grab5352,low_light,CLAHE,tesseract,UR872Y,,0.0,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Gamma,rapidocr,UR872Y,,0.3250323385000229,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Gamma,tesseract,UR872Y,,0.0,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Unsharp,rapidocr,UR872Y,,0.3315125107765198,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Unsharp,tesseract,UR872Y,,0.0,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Wiener,rapidocr,UR872Y,,0.4295916706323623,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Wiener,tesseract,UR872Y,,0.0,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Gaussian,rapidocr,UR872Y,,0.2018745392560959,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Gaussian,tesseract,UR872Y,2,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab5352,low_light,Median,rapidocr,UR872Y,,0.3188110589981079,0.0,0.0,0.0
+LPBlur/grab5352,low_light,Median,tesseract,UR872Y,2,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab5352,low_light,Hybrid,rapidocr,UR872Y,8Z,0.4281328544020653,0.1666666666666666,0.0,1.0
+LPBlur/grab5352,low_light,Hybrid,tesseract,UR872Y,3,0.0,0.0,0.0,1.0
+LPBlur/grab1788,low_light,Blurred (no enhancement),rapidocr,EB57U8,8,0.3325765281915664,0.1666666666666666,0.0,1.0
+LPBlur/grab1788,low_light,Blurred (no enhancement),tesseract,EB57U8,EEU,0.0,0.3333333333333333,0.0,1.0
+LPBlur/grab1788,low_light,HE,rapidocr,EB57U8,718,0.7489758282899857,0.3333333333333333,0.0,1.0
+LPBlur/grab1788,low_light,HE,tesseract,EB57U8,FP,0.0,0.0,0.0,1.0
+LPBlur/grab1788,low_light,CLAHE,rapidocr,EB57U8,578,0.5192849114537239,0.5,0.0,1.0
+LPBlur/grab1788,low_light,CLAHE,tesseract,EB57U8,P,0.0,0.0,0.0,1.0
+LPBlur/grab1788,low_light,Gamma,rapidocr,EB57U8,8,0.3325765281915664,0.1666666666666666,0.0,1.0
+LPBlur/grab1788,low_light,Gamma,tesseract,EB57U8,EEU,0.0,0.3333333333333333,0.0,1.0
+LPBlur/grab1788,low_light,Unsharp,rapidocr,EB57U8,8,0.3295204490423202,0.1666666666666666,0.0,1.0
+LPBlur/grab1788,low_light,Unsharp,tesseract,EB57U8,SEU,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab1788,low_light,Wiener,rapidocr,EB57U8,18,0.368769903977712,0.1666666666666666,0.0,1.0
+LPBlur/grab1788,low_light,Wiener,tesseract,EB57U8,FP,0.0,0.0,0.0,1.0
+LPBlur/grab1788,low_light,Gaussian,rapidocr,EB57U8,8,0.2760089859366417,0.1666666666666666,0.0,1.0
+LPBlur/grab1788,low_light,Gaussian,tesseract,EB57U8,EP,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab1788,low_light,Median,rapidocr,EB57U8,18,0.3425059268871943,0.1666666666666666,0.0,1.0
+LPBlur/grab1788,low_light,Median,tesseract,EB57U8,EE,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab1788,low_light,Hybrid,rapidocr,EB57U8,578,0.4959471821784973,0.5,0.0,1.0
+LPBlur/grab1788,low_light,Hybrid,tesseract,EB57U8,,0.0,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Blurred (no enhancement),rapidocr,ES20U0,,0.1784135848283767,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Blurred (no enhancement),tesseract,ES20U0,,0.0,0.0,0.0,0.0
+LPBlur/grab6065,low_light,HE,rapidocr,ES20U0,,0.2108161002397537,0.0,0.0,0.0
+LPBlur/grab6065,low_light,HE,tesseract,ES20U0,,0.0,0.0,0.0,0.0
+LPBlur/grab6065,low_light,CLAHE,rapidocr,ES20U0,,0.2085961997509002,0.0,0.0,0.0
+LPBlur/grab6065,low_light,CLAHE,tesseract,ES20U0,,0.0,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Gamma,rapidocr,ES20U0,,0.1784135848283767,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Gamma,tesseract,ES20U0,,0.0,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Unsharp,rapidocr,ES20U0,,0.1585193760693073,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Unsharp,tesseract,ES20U0,,0.0,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Wiener,rapidocr,ES20U0,,0.1412808448076248,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Wiener,tesseract,ES20U0,SS,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab6065,low_light,Gaussian,rapidocr,ES20U0,,0.1595250219106674,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Gaussian,tesseract,ES20U0,,0.0,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Median,rapidocr,ES20U0,,0.1942359507083892,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Median,tesseract,ES20U0,,0.0,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Hybrid,rapidocr,ES20U0,,0.2587512731552124,0.0,0.0,0.0
+LPBlur/grab6065,low_light,Hybrid,tesseract,ES20U0,,0.0,0.0,0.0,0.0
+LPBlur/grab1681,normal,Blurred (no enhancement),rapidocr,JST075,USTOTS,0.5423108850206647,0.3333333333333333,0.0,1.0
+LPBlur/grab1681,normal,Blurred (no enhancement),tesseract,JST075,,0.0,0.0,0.0,0.0
+LPBlur/grab1681,normal,HE,rapidocr,JST075,USM,0.6483703643083573,0.1666666666666666,0.0,1.0
+LPBlur/grab1681,normal,HE,tesseract,JST075,,0.0,0.0,0.0,0.0
+LPBlur/grab1681,normal,CLAHE,rapidocr,JST075,JSDTS,0.5769663572311401,0.3333333333333333,0.0,1.0
+LPBlur/grab1681,normal,CLAHE,tesseract,JST075,T,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab1681,normal,Gamma,rapidocr,JST075,USTOTS,0.5423108850206647,0.3333333333333333,0.0,1.0
+LPBlur/grab1681,normal,Gamma,tesseract,JST075,,0.0,0.0,0.0,0.0
+LPBlur/grab1681,normal,Unsharp,rapidocr,JST075,USTOTS,0.4966471578393663,0.3333333333333333,0.0,1.0
+LPBlur/grab1681,normal,Unsharp,tesseract,JST075,,0.0,0.0,0.0,0.0
+LPBlur/grab1681,normal,Wiener,rapidocr,JST075,USTOTE,0.55643744128091,0.3333333333333333,0.0,1.0
+LPBlur/grab1681,normal,Wiener,tesseract,JST075,BY,0.0,0.0,0.0,1.0
+LPBlur/grab1681,normal,Gaussian,rapidocr,JST075,USTOTS,0.6529683811323983,0.3333333333333333,0.0,1.0
+LPBlur/grab1681,normal,Gaussian,tesseract,JST075,BRJ,0.0,0.0,0.0,1.0
+LPBlur/grab1681,normal,Median,rapidocr,JST075,USTOTS,0.6140341801302773,0.3333333333333333,0.0,1.0
+LPBlur/grab1681,normal,Median,tesseract,JST075,B,0.0,0.0,0.0,1.0
+LPBlur/grab1681,normal,Hybrid,rapidocr,JST075,JSTTE,0.6675791501998901,0.5,0.0,1.0
+LPBlur/grab1681,normal,Hybrid,tesseract,JST075,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Blurred (no enhancement),rapidocr,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Blurred (no enhancement),tesseract,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,HE,rapidocr,AGX3030,,0.1992036898930867,0.0,0.0,0.0
+LPBlur/grab3793,normal,HE,tesseract,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,CLAHE,rapidocr,AGX3030,,0.1103138737380504,0.0,0.0,0.0
+LPBlur/grab3793,normal,CLAHE,tesseract,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Gamma,rapidocr,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Gamma,tesseract,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Unsharp,rapidocr,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Unsharp,tesseract,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Wiener,rapidocr,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Wiener,tesseract,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Gaussian,rapidocr,AGX3030,1,0.1205767728388309,0.0,0.0,1.0
+LPBlur/grab3793,normal,Gaussian,tesseract,AGX3030,D,0.0,0.0,0.0,1.0
+LPBlur/grab3793,normal,Median,rapidocr,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Median,tesseract,AGX3030,S,0.0,0.0,0.0,1.0
+LPBlur/grab3793,normal,Hybrid,rapidocr,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab3793,normal,Hybrid,tesseract,AGX3030,,0.0,0.0,0.0,0.0
+LPBlur/grab2556,normal,Blurred (no enhancement),rapidocr,U80516,0057,0.559824526309967,0.3333333333333333,0.0,1.0
+LPBlur/grab2556,normal,Blurred (no enhancement),tesseract,U80516,,0.0,0.0,0.0,0.0
+LPBlur/grab2556,normal,HE,rapidocr,U80516,805,0.5531936585903168,0.5,0.0,1.0
+LPBlur/grab2556,normal,HE,tesseract,U80516,,0.0,0.0,0.0,0.0
+LPBlur/grab2556,normal,CLAHE,rapidocr,U80516,F0805,0.5505599409341813,0.3333333333333333,0.0,1.0
+LPBlur/grab2556,normal,CLAHE,tesseract,U80516,WA,0.0,0.0,0.0,1.0
+LPBlur/grab2556,normal,Gamma,rapidocr,U80516,0057,0.559824526309967,0.3333333333333333,0.0,1.0
+LPBlur/grab2556,normal,Gamma,tesseract,U80516,,0.0,0.0,0.0,0.0
+LPBlur/grab2556,normal,Unsharp,rapidocr,U80516,0057,0.5532024532556534,0.3333333333333333,0.0,1.0
+LPBlur/grab2556,normal,Unsharp,tesseract,U80516,,0.0,0.0,0.0,0.0
+LPBlur/grab2556,normal,Wiener,rapidocr,U80516,000570,0.4935530771811803,0.3333333333333333,0.0,1.0
+LPBlur/grab2556,normal,Wiener,tesseract,U80516,,0.0,0.0,0.0,0.0
+LPBlur/grab2556,normal,Gaussian,rapidocr,U80516,000570,0.5092553248008093,0.3333333333333333,0.0,1.0
+LPBlur/grab2556,normal,Gaussian,tesseract,U80516,2,0.0,0.0,0.0,1.0
+LPBlur/grab2556,normal,Median,rapidocr,U80516,00057,0.5349127590656281,0.3333333333333333,0.0,1.0
+LPBlur/grab2556,normal,Median,tesseract,U80516,2,0.0,0.0,0.0,1.0
+LPBlur/grab2556,normal,Hybrid,rapidocr,U80516,F0805,0.5809476554393769,0.3333333333333333,0.0,1.0
+LPBlur/grab2556,normal,Hybrid,tesseract,U80516,OS,0.0,0.0,0.0,1.0
+LPBlur/grab3562,normal,Blurred (no enhancement),rapidocr,UFQ832,,0.0829049795866012,0.0,0.0,0.0
+LPBlur/grab3562,normal,Blurred (no enhancement),tesseract,UFQ832,OO,0.0,0.0,0.0,1.0
+LPBlur/grab3562,normal,HE,rapidocr,UFQ832,,0.0,0.0,0.0,0.0
+LPBlur/grab3562,normal,HE,tesseract,UFQ832,,0.0,0.0,0.0,0.0
+LPBlur/grab3562,normal,CLAHE,rapidocr,UFQ832,,0.0,0.0,0.0,0.0
+LPBlur/grab3562,normal,CLAHE,tesseract,UFQ832,,0.0,0.0,0.0,0.0
+LPBlur/grab3562,normal,Gamma,rapidocr,UFQ832,,0.0829049795866012,0.0,0.0,0.0
+LPBlur/grab3562,normal,Gamma,tesseract,UFQ832,OO,0.0,0.0,0.0,1.0
+LPBlur/grab3562,normal,Unsharp,rapidocr,UFQ832,,0.0,0.0,0.0,0.0
+LPBlur/grab3562,normal,Unsharp,tesseract,UFQ832,OO,0.0,0.0,0.0,1.0
+LPBlur/grab3562,normal,Wiener,rapidocr,UFQ832,,0.1509885638952255,0.0,0.0,0.0
+LPBlur/grab3562,normal,Wiener,tesseract,UFQ832,OO,0.0,0.0,0.0,1.0
+LPBlur/grab3562,normal,Gaussian,rapidocr,UFQ832,S,0.265650175511837,0.0,0.0,1.0
+LPBlur/grab3562,normal,Gaussian,tesseract,UFQ832,,0.0,0.0,0.0,0.0
+LPBlur/grab3562,normal,Median,rapidocr,UFQ832,S,0.2445840053260326,0.0,0.0,1.0
+LPBlur/grab3562,normal,Median,tesseract,UFQ832,O,0.0,0.0,0.0,1.0
+LPBlur/grab3562,normal,Hybrid,rapidocr,UFQ832,,0.0,0.0,0.0,0.0
+LPBlur/grab3562,normal,Hybrid,tesseract,UFQ832,B,0.0,0.0,0.0,1.0
+LPBlur/grab461,normal,Blurred (no enhancement),rapidocr,E069L2,,0.1516804099082946,0.0,0.0,0.0
+LPBlur/grab461,normal,Blurred (no enhancement),tesseract,E069L2,,0.0,0.0,0.0,0.0
+LPBlur/grab461,normal,HE,rapidocr,E069L2,E,0.342926025390625,0.1666666666666666,0.0,1.0
+LPBlur/grab461,normal,HE,tesseract,E069L2,,0.0,0.0,0.0,0.0
+LPBlur/grab461,normal,CLAHE,rapidocr,E069L2,,0.2214250043034553,0.0,0.0,0.0
+LPBlur/grab461,normal,CLAHE,tesseract,E069L2,333,0.0,0.0,0.0,1.0
+LPBlur/grab461,normal,Gamma,rapidocr,E069L2,,0.1516804099082946,0.0,0.0,0.0
+LPBlur/grab461,normal,Gamma,tesseract,E069L2,,0.0,0.0,0.0,0.0
+LPBlur/grab461,normal,Unsharp,rapidocr,E069L2,,0.1536722406744957,0.0,0.0,0.0
+LPBlur/grab461,normal,Unsharp,tesseract,E069L2,3,0.0,0.0,0.0,1.0
+LPBlur/grab461,normal,Wiener,rapidocr,E069L2,,0.1634005010128021,0.0,0.0,0.0
+LPBlur/grab461,normal,Wiener,tesseract,E069L2,,0.0,0.0,0.0,0.0
+LPBlur/grab461,normal,Gaussian,rapidocr,E069L2,,0.1927053406834602,0.0,0.0,0.0
+LPBlur/grab461,normal,Gaussian,tesseract,E069L2,,0.0,0.0,0.0,0.0
+LPBlur/grab461,normal,Median,rapidocr,E069L2,,0.2026821225881576,0.0,0.0,0.0
+LPBlur/grab461,normal,Median,tesseract,E069L2,,0.0,0.0,0.0,0.0
+LPBlur/grab461,normal,Hybrid,rapidocr,E069L2,,0.2543661544720332,0.0,0.0,0.0
+LPBlur/grab461,normal,Hybrid,tesseract,E069L2,,0.0,0.0,0.0,0.0
+LPBlur/grab6551,normal,Blurred (no enhancement),rapidocr,UA2Y25,M,0.2982938140630722,0.0,0.0,1.0
+LPBlur/grab6551,normal,Blurred (no enhancement),tesseract,UA2Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab6551,normal,HE,rapidocr,UA2Y25,,0.1557377744466066,0.0,0.0,0.0
+LPBlur/grab6551,normal,HE,tesseract,UA2Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab6551,normal,CLAHE,rapidocr,UA2Y25,,0.2292060479521751,0.0,0.0,0.0
+LPBlur/grab6551,normal,CLAHE,tesseract,UA2Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab6551,normal,Gamma,rapidocr,UA2Y25,M,0.2982938140630722,0.0,0.0,1.0
+LPBlur/grab6551,normal,Gamma,tesseract,UA2Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab6551,normal,Unsharp,rapidocr,UA2Y25,M,0.300991702824831,0.0,0.0,1.0
+LPBlur/grab6551,normal,Unsharp,tesseract,UA2Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab6551,normal,Wiener,rapidocr,UA2Y25,M,0.2117232531309127,0.0,0.0,1.0
+LPBlur/grab6551,normal,Wiener,tesseract,UA2Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab6551,normal,Gaussian,rapidocr,UA2Y25,M,0.3060002364218235,0.0,0.0,1.0
+LPBlur/grab6551,normal,Gaussian,tesseract,UA2Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab6551,normal,Median,rapidocr,UA2Y25,M,0.1511291675269603,0.0,0.0,1.0
+LPBlur/grab6551,normal,Median,tesseract,UA2Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab6551,normal,Hybrid,rapidocr,UA2Y25,O,0.1989242484172185,0.0,0.0,1.0
+LPBlur/grab6551,normal,Hybrid,tesseract,UA2Y25,P,0.0,0.0,0.0,1.0
+LPBlur/grab8553,low_light,Blurred (no enhancement),rapidocr,UQ095Q,L9,0.2300879011551539,0.1666666666666666,0.0,1.0
+LPBlur/grab8553,low_light,Blurred (no enhancement),tesseract,UQ095Q,Z,0.0,0.0,0.0,1.0
+LPBlur/grab8553,low_light,HE,rapidocr,UQ095Q,L,0.2960925474762916,0.0,0.0,1.0
+LPBlur/grab8553,low_light,HE,tesseract,UQ095Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8553,low_light,CLAHE,rapidocr,UQ095Q,,0.1192595362663269,0.0,0.0,0.0
+LPBlur/grab8553,low_light,CLAHE,tesseract,UQ095Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8553,low_light,Gamma,rapidocr,UQ095Q,L9,0.2300879011551539,0.1666666666666666,0.0,1.0
+LPBlur/grab8553,low_light,Gamma,tesseract,UQ095Q,Z,0.0,0.0,0.0,1.0
+LPBlur/grab8553,low_light,Unsharp,rapidocr,UQ095Q,L9,0.2315517316261927,0.1666666666666666,0.0,1.0
+LPBlur/grab8553,low_light,Unsharp,tesseract,UQ095Q,ES,0.0,0.0,0.0,1.0
+LPBlur/grab8553,low_light,Wiener,rapidocr,UQ095Q,,0.1112094148993492,0.0,0.0,0.0
+LPBlur/grab8553,low_light,Wiener,tesseract,UQ095Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8553,low_light,Gaussian,rapidocr,UQ095Q,9,0.2086087390780449,0.1666666666666666,0.0,1.0
+LPBlur/grab8553,low_light,Gaussian,tesseract,UQ095Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8553,low_light,Median,rapidocr,UQ095Q,9,0.1660287678241729,0.1666666666666666,0.0,1.0
+LPBlur/grab8553,low_light,Median,tesseract,UQ095Q,,0.0,0.0,0.0,0.0
+LPBlur/grab8553,low_light,Hybrid,rapidocr,UQ095Q,,0.1634890337785085,0.0,0.0,0.0
+LPBlur/grab8553,low_light,Hybrid,tesseract,UQ095Q,BA,0.0,0.0,0.0,1.0
+LPBlur/grab180,normal,Blurred (no enhancement),rapidocr,E18XZ0,E1820,0.9044721722602844,0.6666666666666667,0.0,1.0
+LPBlur/grab180,normal,Blurred (no enhancement),tesseract,E18XZ0,1,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab180,normal,HE,rapidocr,E18XZ0,E1820,0.9387894372145336,0.6666666666666667,0.0,1.0
+LPBlur/grab180,normal,HE,tesseract,E18XZ0,P2,0.0,0.0,0.0,1.0
+LPBlur/grab180,normal,CLAHE,rapidocr,E18XZ0,E1820,0.9222997426986694,0.6666666666666667,0.0,1.0
+LPBlur/grab180,normal,CLAHE,tesseract,E18XZ0,H1,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab180,normal,Gamma,rapidocr,E18XZ0,E1820,0.9044721722602844,0.6666666666666667,0.0,1.0
+LPBlur/grab180,normal,Gamma,tesseract,E18XZ0,1,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab180,normal,Unsharp,rapidocr,E18XZ0,E1820,0.9102725783983866,0.6666666666666667,0.0,1.0
+LPBlur/grab180,normal,Unsharp,tesseract,E18XZ0,1,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab180,normal,Wiener,rapidocr,E18XZ0,E1820,0.8729069431622823,0.6666666666666667,0.0,1.0
+LPBlur/grab180,normal,Wiener,tesseract,E18XZ0,P,0.0,0.0,0.0,1.0
+LPBlur/grab180,normal,Gaussian,rapidocr,E18XZ0,E1820,0.8574265241622925,0.6666666666666667,0.0,1.0
+LPBlur/grab180,normal,Gaussian,tesseract,E18XZ0,P2,0.0,0.0,0.0,1.0
+LPBlur/grab180,normal,Median,rapidocr,E18XZ0,E1820,0.917570928732554,0.6666666666666667,0.0,1.0
+LPBlur/grab180,normal,Median,tesseract,E18XZ0,1,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab180,normal,Hybrid,rapidocr,E18XZ0,E1820,0.8407628876822335,0.6666666666666667,0.0,1.0
+LPBlur/grab180,normal,Hybrid,tesseract,E18XZ0,,0.0,0.0,0.0,0.0
+LPBlur/grab10098,low_light,Blurred (no enhancement),rapidocr,UF184N,,0.1702083051204681,0.0,0.0,0.0
+LPBlur/grab10098,low_light,Blurred (no enhancement),tesseract,UF184N,7L,0.0,0.0,0.0,1.0
+LPBlur/grab10098,low_light,HE,rapidocr,UF184N,F,0.3410891816020012,0.1666666666666666,0.0,1.0
+LPBlur/grab10098,low_light,HE,tesseract,UF184N,,0.0,0.0,0.0,0.0
+LPBlur/grab10098,low_light,CLAHE,rapidocr,UF184N,,0.1482982337474823,0.0,0.0,0.0
+LPBlur/grab10098,low_light,CLAHE,tesseract,UF184N,,0.0,0.0,0.0,0.0
+LPBlur/grab10098,low_light,Gamma,rapidocr,UF184N,,0.1702083051204681,0.0,0.0,0.0
+LPBlur/grab10098,low_light,Gamma,tesseract,UF184N,7L,0.0,0.0,0.0,1.0
+LPBlur/grab10098,low_light,Unsharp,rapidocr,UF184N,F,0.1345018893480301,0.1666666666666666,0.0,1.0
+LPBlur/grab10098,low_light,Unsharp,tesseract,UF184N,7,0.0,0.0,0.0,1.0
+LPBlur/grab10098,low_light,Wiener,rapidocr,UF184N,3,0.1672324811418851,0.0,0.0,1.0
+LPBlur/grab10098,low_light,Wiener,tesseract,UF184N,7,0.0,0.0,0.0,1.0
+LPBlur/grab10098,low_light,Gaussian,rapidocr,UF184N,3,0.1787582288185755,0.0,0.0,1.0
+LPBlur/grab10098,low_light,Gaussian,tesseract,UF184N,7,0.0,0.0,0.0,1.0
+LPBlur/grab10098,low_light,Median,rapidocr,UF184N,F3,0.1517073089877764,0.1666666666666666,0.0,1.0
+LPBlur/grab10098,low_light,Median,tesseract,UF184N,7,0.0,0.0,0.0,1.0
+LPBlur/grab10098,low_light,Hybrid,rapidocr,UF184N,,0.2360158711671829,0.0,0.0,0.0
+LPBlur/grab10098,low_light,Hybrid,tesseract,UF184N,T,0.0,0.0,0.0,1.0
+LPBlur/grab2349,low_light,Blurred (no enhancement),rapidocr,J23826,,0.4946567863225937,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Blurred (no enhancement),tesseract,J23826,L,0.0,0.0,0.0,1.0
+LPBlur/grab2349,low_light,HE,rapidocr,J23826,,0.4706447223822276,0.0,0.0,0.0
+LPBlur/grab2349,low_light,HE,tesseract,J23826,,0.0,0.0,0.0,0.0
+LPBlur/grab2349,low_light,CLAHE,rapidocr,J23826,,0.4161845644315083,0.0,0.0,0.0
+LPBlur/grab2349,low_light,CLAHE,tesseract,J23826,,0.0,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Gamma,rapidocr,J23826,,0.4946567863225937,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Gamma,tesseract,J23826,L,0.0,0.0,0.0,1.0
+LPBlur/grab2349,low_light,Unsharp,rapidocr,J23826,,0.5121343036492666,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Unsharp,tesseract,J23826,,0.0,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Wiener,rapidocr,J23826,,0.5604695479075114,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Wiener,tesseract,J23826,,0.0,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Gaussian,rapidocr,J23826,,0.5092461804548899,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Gaussian,tesseract,J23826,,0.0,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Median,rapidocr,J23826,,0.5462764402230581,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Median,tesseract,J23826,,0.0,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Hybrid,rapidocr,J23826,,0.0,0.0,0.0,0.0
+LPBlur/grab2349,low_light,Hybrid,tesseract,J23826,,0.0,0.0,0.0,0.0
+LPBlur/grab8741,normal,Blurred (no enhancement),rapidocr,F5EZ21,2,0.4161289532979329,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,Blurred (no enhancement),tesseract,F5EZ21,,0.0,0.0,0.0,0.0
+LPBlur/grab8741,normal,HE,rapidocr,F5EZ21,2,0.5403368920087814,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,HE,tesseract,F5EZ21,E74,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,CLAHE,rapidocr,F5EZ21,2,0.6828277111053467,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,CLAHE,tesseract,F5EZ21,Z4,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,Gamma,rapidocr,F5EZ21,2,0.4161289532979329,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,Gamma,tesseract,F5EZ21,,0.0,0.0,0.0,0.0
+LPBlur/grab8741,normal,Unsharp,rapidocr,F5EZ21,2,0.3882910311222076,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,Unsharp,tesseract,F5EZ21,,0.0,0.0,0.0,0.0
+LPBlur/grab8741,normal,Wiener,rapidocr,F5EZ21,2,0.4429277330636978,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,Wiener,tesseract,F5EZ21,,0.0,0.0,0.0,0.0
+LPBlur/grab8741,normal,Gaussian,rapidocr,F5EZ21,32,0.4177022079626719,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,Gaussian,tesseract,F5EZ21,,0.0,0.0,0.0,0.0
+LPBlur/grab8741,normal,Median,rapidocr,F5EZ21,2,0.3592217862606048,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,Median,tesseract,F5EZ21,,0.0,0.0,0.0,0.0
+LPBlur/grab8741,normal,Hybrid,rapidocr,F5EZ21,2,0.4213622510433197,0.1666666666666666,0.0,1.0
+LPBlur/grab8741,normal,Hybrid,tesseract,F5EZ21,EZR,0.0,0.3333333333333333,0.0,1.0
+LPBlur/grab5572,low_light,Blurred (no enhancement),rapidocr,ASK008,SICO,0.4023014903068542,0.1666666666666666,0.0,1.0
+LPBlur/grab5572,low_light,Blurred (no enhancement),tesseract,ASK008,PEE,0.0,0.0,0.0,1.0
+LPBlur/grab5572,low_light,HE,rapidocr,ASK008,SC,0.4684107005596161,0.1666666666666666,0.0,1.0
+LPBlur/grab5572,low_light,HE,tesseract,ASK008,7I,0.0,0.0,0.0,1.0
+LPBlur/grab5572,low_light,CLAHE,rapidocr,ASK008,S2O8,0.3308092802762985,0.3333333333333333,0.0,1.0
+LPBlur/grab5572,low_light,CLAHE,tesseract,ASK008,3,0.0,0.0,0.0,1.0
+LPBlur/grab5572,low_light,Gamma,rapidocr,ASK008,SICO,0.4023014903068542,0.1666666666666666,0.0,1.0
+LPBlur/grab5572,low_light,Gamma,tesseract,ASK008,PEE,0.0,0.0,0.0,1.0
+LPBlur/grab5572,low_light,Unsharp,rapidocr,ASK008,SICO,0.3890450969338417,0.1666666666666666,0.0,1.0
+LPBlur/grab5572,low_light,Unsharp,tesseract,ASK008,,0.0,0.0,0.0,0.0
+LPBlur/grab5572,low_light,Wiener,rapidocr,ASK008,SI208,0.3175032188495,0.5,0.0,1.0
+LPBlur/grab5572,low_light,Wiener,tesseract,ASK008,77A,0.0,0.0,0.0,1.0
+LPBlur/grab5572,low_light,Gaussian,rapidocr,ASK008,SIO8,0.451625682413578,0.3333333333333333,0.0,1.0
+LPBlur/grab5572,low_light,Gaussian,tesseract,ASK008,,0.0,0.0,0.0,0.0
+LPBlur/grab5572,low_light,Median,rapidocr,ASK008,SI2O8,0.3802066504955291,0.3333333333333333,0.0,1.0
+LPBlur/grab5572,low_light,Median,tesseract,ASK008,,0.0,0.0,0.0,0.0
+LPBlur/grab5572,low_light,Hybrid,rapidocr,ASK008,SL,0.2900387644767761,0.1666666666666666,0.0,1.0
+LPBlur/grab5572,low_light,Hybrid,tesseract,ASK008,AI,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab5156,low_light,Blurred (no enhancement),rapidocr,EJ0X58,EJONE,0.6365566253662109,0.3333333333333333,0.0,1.0
+LPBlur/grab5156,low_light,Blurred (no enhancement),tesseract,EJ0X58,PJ,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab5156,low_light,HE,rapidocr,EJ0X58,OE,0.3614298502604167,0.0,0.0,1.0
+LPBlur/grab5156,low_light,HE,tesseract,EJ0X58,,0.0,0.0,0.0,0.0
+LPBlur/grab5156,low_light,CLAHE,rapidocr,EJ0X58,EJOE,0.5445548623800278,0.3333333333333333,0.0,1.0
+LPBlur/grab5156,low_light,CLAHE,tesseract,EJ0X58,,0.0,0.0,0.0,0.0
+LPBlur/grab5156,low_light,Gamma,rapidocr,EJ0X58,EJONE,0.6365566253662109,0.3333333333333333,0.0,1.0
+LPBlur/grab5156,low_light,Gamma,tesseract,EJ0X58,PJ,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab5156,low_light,Unsharp,rapidocr,EJ0X58,EJONE,0.5812421143054962,0.3333333333333333,0.0,1.0
+LPBlur/grab5156,low_light,Unsharp,tesseract,EJ0X58,,0.0,0.0,0.0,0.0
+LPBlur/grab5156,low_light,Wiener,rapidocr,EJ0X58,JONE,0.5789765298366547,0.1666666666666666,0.0,1.0
+LPBlur/grab5156,low_light,Wiener,tesseract,EJ0X58,,0.0,0.0,0.0,0.0
+LPBlur/grab5156,low_light,Gaussian,rapidocr,EJ0X58,EJONE,0.6556417072812716,0.3333333333333333,0.0,1.0
+LPBlur/grab5156,low_light,Gaussian,tesseract,EJ0X58,4,0.0,0.0,0.0,1.0
+LPBlur/grab5156,low_light,Median,rapidocr,EJ0X58,EJONE,0.6098469964095524,0.3333333333333333,0.0,1.0
+LPBlur/grab5156,low_light,Median,tesseract,EJ0X58,SS,0.0,0.0,0.0,1.0
+LPBlur/grab5156,low_light,Hybrid,rapidocr,EJ0X58,EOE,0.4726107150316238,0.1666666666666666,0.0,1.0
+LPBlur/grab5156,low_light,Hybrid,tesseract,EJ0X58,,0.0,0.0,0.0,0.0
+LPBlur/grab2679,normal,Blurred (no enhancement),rapidocr,AGT228,2ASIZ2,0.517808680733045,0.1666666666666666,0.0,1.0
+LPBlur/grab2679,normal,Blurred (no enhancement),tesseract,AGT228,,0.0,0.0,0.0,0.0
+LPBlur/grab2679,normal,HE,rapidocr,AGT228,2AS122,0.6227910816669464,0.3333333333333333,0.0,1.0
+LPBlur/grab2679,normal,HE,tesseract,AGT228,BS,0.0,0.0,0.0,1.0
+LPBlur/grab2679,normal,CLAHE,rapidocr,AGT228,2ASI2,0.5029253125190735,0.1666666666666666,0.0,1.0
+LPBlur/grab2679,normal,CLAHE,tesseract,AGT228,F,0.0,0.0,0.0,1.0
+LPBlur/grab2679,normal,Gamma,rapidocr,AGT228,2ASIZ2,0.517808680733045,0.1666666666666666,0.0,1.0
+LPBlur/grab2679,normal,Gamma,tesseract,AGT228,,0.0,0.0,0.0,0.0
+LPBlur/grab2679,normal,Unsharp,rapidocr,AGT228,2ASI22,0.5099557364980379,0.3333333333333333,0.0,1.0
+LPBlur/grab2679,normal,Unsharp,tesseract,AGT228,,0.0,0.0,0.0,0.0
+LPBlur/grab2679,normal,Wiener,rapidocr,AGT228,2ASIZ2,0.5066964626312256,0.1666666666666666,0.0,1.0
+LPBlur/grab2679,normal,Wiener,tesseract,AGT228,,0.0,0.0,0.0,0.0
+LPBlur/grab2679,normal,Gaussian,rapidocr,AGT228,2ASIZZ,0.5253048489491144,0.0,0.0,1.0
+LPBlur/grab2679,normal,Gaussian,tesseract,AGT228,PEP,0.0,0.0,0.0,1.0
+LPBlur/grab2679,normal,Median,rapidocr,AGT228,2ASI2,0.5774896323680878,0.1666666666666666,0.0,1.0
+LPBlur/grab2679,normal,Median,tesseract,AGT228,P,0.0,0.0,0.0,1.0
+LPBlur/grab2679,normal,Hybrid,rapidocr,AGT228,2ST2,0.5105533972382545,0.3333333333333333,0.0,1.0
+LPBlur/grab2679,normal,Hybrid,tesseract,AGT228,SPS,0.0,0.0,0.0,1.0
+LPBlur/grab221,normal,Blurred (no enhancement),rapidocr,E7H00H,E740,0.6854054570198059,0.5,0.0,1.0
+LPBlur/grab221,normal,Blurred (no enhancement),tesseract,E7H00H,,0.0,0.0,0.0,0.0
+LPBlur/grab221,normal,HE,rapidocr,E7H00H,E74H0,0.6186728825171789,0.5,0.0,1.0
+LPBlur/grab221,normal,HE,tesseract,E7H00H,EW,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab221,normal,CLAHE,rapidocr,E7H00H,E74H0H,0.6277386971882412,0.6666666666666667,0.0,1.0
+LPBlur/grab221,normal,CLAHE,tesseract,E7H00H,E,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab221,normal,Gamma,rapidocr,E7H00H,E740,0.6854054570198059,0.5,0.0,1.0
+LPBlur/grab221,normal,Gamma,tesseract,E7H00H,,0.0,0.0,0.0,0.0
+LPBlur/grab221,normal,Unsharp,rapidocr,E7H00H,E740,0.6931725978851319,0.5,0.0,1.0
+LPBlur/grab221,normal,Unsharp,tesseract,E7H00H,,0.0,0.0,0.0,0.0
+LPBlur/grab221,normal,Wiener,rapidocr,E7H00H,E740,0.7684202075004578,0.5,0.0,1.0
+LPBlur/grab221,normal,Wiener,tesseract,E7H00H,,0.0,0.0,0.0,0.0
+LPBlur/grab221,normal,Gaussian,rapidocr,E7H00H,E7400,0.7134802093108495,0.6666666666666667,0.0,1.0
+LPBlur/grab221,normal,Gaussian,tesseract,E7H00H,MO,0.0,0.0,0.0,1.0
+LPBlur/grab221,normal,Median,rapidocr,E7H00H,E7400,0.6925143053134283,0.6666666666666667,0.0,1.0
+LPBlur/grab221,normal,Median,tesseract,E7H00H,MO,0.0,0.0,0.0,1.0
+LPBlur/grab221,normal,Hybrid,rapidocr,E7H00H,EZ4H0H,0.4496860802173614,0.5,0.0,1.0
+LPBlur/grab221,normal,Hybrid,tesseract,E7H00H,FHH,0.0,0.3333333333333333,0.0,1.0
+LPBlur/grab988,normal,Blurred (no enhancement),rapidocr,U2069X,,0.3631272912025451,0.0,0.0,0.0
+LPBlur/grab988,normal,Blurred (no enhancement),tesseract,U2069X,,0.0,0.0,0.0,0.0
+LPBlur/grab988,normal,HE,rapidocr,U2069X,,0.0,0.0,0.0,0.0
+LPBlur/grab988,normal,HE,tesseract,U2069X,R78,0.0,0.0,0.0,1.0
+LPBlur/grab988,normal,CLAHE,rapidocr,U2069X,,0.3519677370786667,0.0,0.0,0.0
+LPBlur/grab988,normal,CLAHE,tesseract,U2069X,,0.0,0.0,0.0,0.0
+LPBlur/grab988,normal,Gamma,rapidocr,U2069X,,0.3631272912025451,0.0,0.0,0.0
+LPBlur/grab988,normal,Gamma,tesseract,U2069X,,0.0,0.0,0.0,0.0
+LPBlur/grab988,normal,Unsharp,rapidocr,U2069X,,0.390040785074234,0.0,0.0,0.0
+LPBlur/grab988,normal,Unsharp,tesseract,U2069X,,0.0,0.0,0.0,0.0
+LPBlur/grab988,normal,Wiener,rapidocr,U2069X,,0.3793505281209945,0.0,0.0,0.0
+LPBlur/grab988,normal,Wiener,tesseract,U2069X,R78,0.0,0.0,0.0,1.0
+LPBlur/grab988,normal,Gaussian,rapidocr,U2069X,3,0.2701707035303116,0.0,0.0,1.0
+LPBlur/grab988,normal,Gaussian,tesseract,U2069X,PR,0.0,0.0,0.0,1.0
+LPBlur/grab988,normal,Median,rapidocr,U2069X,3,0.3073561936616897,0.0,0.0,1.0
+LPBlur/grab988,normal,Median,tesseract,U2069X,R8,0.0,0.0,0.0,1.0
+LPBlur/grab988,normal,Hybrid,rapidocr,U2069X,,0.0,0.0,0.0,0.0
+LPBlur/grab988,normal,Hybrid,tesseract,U2069X,R,0.0,0.0,0.0,1.0
+LPBlur/grab2351,low_light,Blurred (no enhancement),rapidocr,EL392U,L320,0.3687104135751724,0.5,0.0,1.0
+LPBlur/grab2351,low_light,Blurred (no enhancement),tesseract,EL392U,,0.0,0.0,0.0,0.0
+LPBlur/grab2351,low_light,HE,rapidocr,EL392U,,0.1749137341976165,0.0,0.0,0.0
+LPBlur/grab2351,low_light,HE,tesseract,EL392U,,0.0,0.0,0.0,0.0
+LPBlur/grab2351,low_light,CLAHE,rapidocr,EL392U,32,0.1639712353547414,0.3333333333333333,0.0,1.0
+LPBlur/grab2351,low_light,CLAHE,tesseract,EL392U,,0.0,0.0,0.0,0.0
+LPBlur/grab2351,low_light,Gamma,rapidocr,EL392U,L320,0.3687104135751724,0.5,0.0,1.0
+LPBlur/grab2351,low_light,Gamma,tesseract,EL392U,,0.0,0.0,0.0,0.0
+LPBlur/grab2351,low_light,Unsharp,rapidocr,EL392U,L30,0.2907629236578941,0.3333333333333333,0.0,1.0
+LPBlur/grab2351,low_light,Unsharp,tesseract,EL392U,,0.0,0.0,0.0,0.0
+LPBlur/grab2351,low_light,Wiener,rapidocr,EL392U,L32,0.378836378455162,0.5,0.0,1.0
+LPBlur/grab2351,low_light,Wiener,tesseract,EL392U,,0.0,0.0,0.0,0.0
+LPBlur/grab2351,low_light,Gaussian,rapidocr,EL392U,L32,0.4226706922054291,0.5,0.0,1.0
+LPBlur/grab2351,low_light,Gaussian,tesseract,EL392U,,0.0,0.0,0.0,0.0
+LPBlur/grab2351,low_light,Median,rapidocr,EL392U,L320,0.3977198660373687,0.5,0.0,1.0
+LPBlur/grab2351,low_light,Median,tesseract,EL392U,U8,0.0,0.0,0.0,1.0
+LPBlur/grab2351,low_light,Hybrid,rapidocr,EL392U,,0.2203838601708412,0.0,0.0,0.0
+LPBlur/grab2351,low_light,Hybrid,tesseract,EL392U,,0.0,0.0,0.0,0.0
+LPBlur/grab5449,low_light,Blurred (no enhancement),rapidocr,EDK3085,EDKG05,0.6813613971074423,0.7142857142857143,0.0,1.0
+LPBlur/grab5449,low_light,Blurred (no enhancement),tesseract,EDK3085,J,0.0,0.0,0.0,1.0
+LPBlur/grab5449,low_light,HE,rapidocr,EDK3085,EDG3IB,0.5905110786358515,0.4285714285714286,0.0,1.0
+LPBlur/grab5449,low_light,HE,tesseract,EDK3085,AIRY,0.0,0.0,0.0,1.0
+LPBlur/grab5449,low_light,CLAHE,rapidocr,EDK3085,EDKGO,0.6702860653400421,0.4285714285714286,0.0,1.0
+LPBlur/grab5449,low_light,CLAHE,tesseract,EDK3085,,0.0,0.0,0.0,0.0
+LPBlur/grab5449,low_light,Gamma,rapidocr,EDK3085,EDKG05,0.6813613971074423,0.7142857142857143,0.0,1.0
+LPBlur/grab5449,low_light,Gamma,tesseract,EDK3085,J,0.0,0.0,0.0,1.0
+LPBlur/grab5449,low_light,Unsharp,rapidocr,EDK3085,EDKG0B5,0.5933636384350913,0.7142857142857143,0.0,1.0
+LPBlur/grab5449,low_light,Unsharp,tesseract,EDK3085,,0.0,0.0,0.0,0.0
+LPBlur/grab5449,low_light,Wiener,rapidocr,EDK3085,EDKG05,0.6291163315375646,0.7142857142857143,0.0,1.0
+LPBlur/grab5449,low_light,Wiener,tesseract,EDK3085,,0.0,0.0,0.0,0.0
+LPBlur/grab5449,low_light,Gaussian,rapidocr,EDK3085,EDKG305,0.6584600125040326,0.7142857142857143,0.0,1.0
+LPBlur/grab5449,low_light,Gaussian,tesseract,EDK3085,,0.0,0.0,0.0,0.0
+LPBlur/grab5449,low_light,Median,rapidocr,EDK3085,EDKG305,0.6015727035701275,0.7142857142857143,0.0,1.0
+LPBlur/grab5449,low_light,Median,tesseract,EDK3085,,0.0,0.0,0.0,0.0
+LPBlur/grab5449,low_light,Hybrid,rapidocr,EDK3085,EDKGI6,0.6209700107574463,0.4285714285714286,0.0,1.0
+LPBlur/grab5449,low_light,Hybrid,tesseract,EDK3085,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Blurred (no enhancement),rapidocr,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Blurred (no enhancement),tesseract,EJ9W91,Z,0.0,0.0,0.0,1.0
+LPBlur/grab984,normal,HE,rapidocr,EJ9W91,E,0.1834096610546112,0.1666666666666666,0.0,1.0
+LPBlur/grab984,normal,HE,tesseract,EJ9W91,5,0.0,0.0,0.0,1.0
+LPBlur/grab984,normal,CLAHE,rapidocr,EJ9W91,E,0.1567659042775631,0.1666666666666666,0.0,1.0
+LPBlur/grab984,normal,CLAHE,tesseract,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Gamma,rapidocr,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Gamma,tesseract,EJ9W91,Z,0.0,0.0,0.0,1.0
+LPBlur/grab984,normal,Unsharp,rapidocr,EJ9W91,E,0.117861308157444,0.1666666666666666,0.0,1.0
+LPBlur/grab984,normal,Unsharp,tesseract,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Wiener,rapidocr,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Wiener,tesseract,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Gaussian,rapidocr,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Gaussian,tesseract,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Median,rapidocr,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Median,tesseract,EJ9W91,,0.0,0.0,0.0,0.0
+LPBlur/grab984,normal,Hybrid,rapidocr,EJ9W91,,0.1385234296321869,0.0,0.0,0.0
+LPBlur/grab984,normal,Hybrid,tesseract,EJ9W91,ZSS,0.0,0.0,0.0,1.0
+LPBlur/grab17,low_light,Blurred (no enhancement),rapidocr,URJ615,L6S,0.3257666975259781,0.1666666666666666,0.0,1.0
+LPBlur/grab17,low_light,Blurred (no enhancement),tesseract,URJ615,,0.0,0.0,0.0,0.0
+LPBlur/grab17,low_light,HE,rapidocr,URJ615,R6S,0.3016105033457279,0.3333333333333333,0.0,1.0
+LPBlur/grab17,low_light,HE,tesseract,URJ615,,0.0,0.0,0.0,0.0
+LPBlur/grab17,low_light,CLAHE,rapidocr,URJ615,URL6S,0.3823982824881871,0.5,0.0,1.0
+LPBlur/grab17,low_light,CLAHE,tesseract,URJ615,FS,0.0,0.0,0.0,1.0
+LPBlur/grab17,low_light,Gamma,rapidocr,URJ615,L6S,0.3257666975259781,0.1666666666666666,0.0,1.0
+LPBlur/grab17,low_light,Gamma,tesseract,URJ615,,0.0,0.0,0.0,0.0
+LPBlur/grab17,low_light,Unsharp,rapidocr,URJ615,L6S,0.3675239533185959,0.1666666666666666,0.0,1.0
+LPBlur/grab17,low_light,Unsharp,tesseract,URJ615,P,0.0,0.0,0.0,1.0
+LPBlur/grab17,low_light,Wiener,rapidocr,URJ615,6S,0.2728982220093409,0.1666666666666666,0.0,1.0
+LPBlur/grab17,low_light,Wiener,tesseract,URJ615,,0.0,0.0,0.0,0.0
+LPBlur/grab17,low_light,Gaussian,rapidocr,URJ615,S,0.2407578378915786,0.0,0.0,1.0
+LPBlur/grab17,low_light,Gaussian,tesseract,URJ615,S,0.0,0.0,0.0,1.0
+LPBlur/grab17,low_light,Median,rapidocr,URJ615,RL6S,0.3262006491422653,0.3333333333333333,0.0,1.0
+LPBlur/grab17,low_light,Median,tesseract,URJ615,S,0.0,0.0,0.0,1.0
+LPBlur/grab17,low_light,Hybrid,rapidocr,URJ615,R5S,0.3685554206371307,0.1666666666666666,0.0,1.0
+LPBlur/grab17,low_light,Hybrid,tesseract,URJ615,,0.0,0.0,0.0,0.0
+LPBlur/grab6917,normal,Blurred (no enhancement),rapidocr,EJ1F67,EJIF67,0.9265962157930646,0.8333333333333334,0.0,1.0
+LPBlur/grab6917,normal,Blurred (no enhancement),tesseract,EJ1F67,PU,0.0,0.0,0.0,1.0
+LPBlur/grab6917,normal,HE,rapidocr,EJ1F67,EJIF67,0.935588368347713,0.8333333333333334,0.0,1.0
+LPBlur/grab6917,normal,HE,tesseract,EJ1F67,PG,0.0,0.0,0.0,1.0
+LPBlur/grab6917,normal,CLAHE,rapidocr,EJ1F67,EJIF67,0.8877633469445365,0.8333333333333334,0.0,1.0
+LPBlur/grab6917,normal,CLAHE,tesseract,EJ1F67,PG,0.0,0.0,0.0,1.0
+LPBlur/grab6917,normal,Gamma,rapidocr,EJ1F67,EJIF67,0.9265962157930646,0.8333333333333334,0.0,1.0
+LPBlur/grab6917,normal,Gamma,tesseract,EJ1F67,PU,0.0,0.0,0.0,1.0
+LPBlur/grab6917,normal,Unsharp,rapidocr,EJ1F67,EJIF67,0.9330036129270282,0.8333333333333334,0.0,1.0
+LPBlur/grab6917,normal,Unsharp,tesseract,EJ1F67,PG,0.0,0.0,0.0,1.0
+LPBlur/grab6917,normal,Wiener,rapidocr,EJ1F67,EJIF67,0.920954874583653,0.8333333333333334,0.0,1.0
+LPBlur/grab6917,normal,Wiener,tesseract,EJ1F67,PG,0.0,0.0,0.0,1.0
+LPBlur/grab6917,normal,Gaussian,rapidocr,EJ1F67,EJIF67,0.914370596408844,0.8333333333333334,0.0,1.0
+LPBlur/grab6917,normal,Gaussian,tesseract,EJ1F67,PG,0.0,0.0,0.0,1.0
+LPBlur/grab6917,normal,Median,rapidocr,EJ1F67,EJIF67,0.9340979371752056,0.8333333333333334,0.0,1.0
+LPBlur/grab6917,normal,Median,tesseract,EJ1F67,PU,0.0,0.0,0.0,1.0
+LPBlur/grab6917,normal,Hybrid,rapidocr,EJ1F67,JIF67,0.7295457188572202,0.6666666666666667,0.0,1.0
+LPBlur/grab6917,normal,Hybrid,tesseract,EJ1F67,RH,0.0,0.0,0.0,1.0
+LPBlur/grab3631,normal,Blurred (no enhancement),rapidocr,U82Y25,,0.272579662501812,0.0,0.0,0.0
+LPBlur/grab3631,normal,Blurred (no enhancement),tesseract,U82Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab3631,normal,HE,rapidocr,U82Y25,E,0.2094130739569664,0.0,0.0,1.0
+LPBlur/grab3631,normal,HE,tesseract,U82Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab3631,normal,CLAHE,rapidocr,U82Y25,,0.2712537447611491,0.0,0.0,0.0
+LPBlur/grab3631,normal,CLAHE,tesseract,U82Y25,P7,0.0,0.0,0.0,1.0
+LPBlur/grab3631,normal,Gamma,rapidocr,U82Y25,,0.272579662501812,0.0,0.0,0.0
+LPBlur/grab3631,normal,Gamma,tesseract,U82Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab3631,normal,Unsharp,rapidocr,U82Y25,,0.2625919543206692,0.0,0.0,0.0
+LPBlur/grab3631,normal,Unsharp,tesseract,U82Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab3631,normal,Wiener,rapidocr,U82Y25,,0.2397770211100578,0.0,0.0,0.0
+LPBlur/grab3631,normal,Wiener,tesseract,U82Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab3631,normal,Gaussian,rapidocr,U82Y25,,0.3080613166093826,0.0,0.0,0.0
+LPBlur/grab3631,normal,Gaussian,tesseract,U82Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab3631,normal,Median,rapidocr,U82Y25,,0.2738764956593513,0.0,0.0,0.0
+LPBlur/grab3631,normal,Median,tesseract,U82Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab3631,normal,Hybrid,rapidocr,U82Y25,REVE,0.2684688828885555,0.0,0.0,1.0
+LPBlur/grab3631,normal,Hybrid,tesseract,U82Y25,,0.0,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Blurred (no enhancement),rapidocr,UD6339,,0.0378655567765235,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Blurred (no enhancement),tesseract,UD6339,,0.0,0.0,0.0,0.0
+LPBlur/grab3082,low_light,HE,rapidocr,UD6339,,0.0371428057551384,0.0,0.0,0.0
+LPBlur/grab3082,low_light,HE,tesseract,UD6339,,0.0,0.0,0.0,0.0
+LPBlur/grab3082,low_light,CLAHE,rapidocr,UD6339,,0.1734481304883957,0.0,0.0,0.0
+LPBlur/grab3082,low_light,CLAHE,tesseract,UD6339,C4,0.0,0.0,0.0,1.0
+LPBlur/grab3082,low_light,Gamma,rapidocr,UD6339,,0.0378655567765235,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Gamma,tesseract,UD6339,,0.0,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Unsharp,rapidocr,UD6339,,0.0401687771081924,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Unsharp,tesseract,UD6339,,0.0,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Wiener,rapidocr,UD6339,,0.0465112440288066,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Wiener,tesseract,UD6339,,0.0,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Gaussian,rapidocr,UD6339,,0.0287376455962657,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Gaussian,tesseract,UD6339,,0.0,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Median,rapidocr,UD6339,,0.0315257161855697,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Median,tesseract,UD6339,,0.0,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Hybrid,rapidocr,UD6339,,0.1686877906322479,0.0,0.0,0.0
+LPBlur/grab3082,low_light,Hybrid,tesseract,UD6339,E,0.0,0.0,0.0,1.0
+LPBlur/grab3789,normal,Blurred (no enhancement),rapidocr,E2N6F5,E25,0.6068700750668844,0.5,0.0,1.0
+LPBlur/grab3789,normal,Blurred (no enhancement),tesseract,E2N6F5,,0.0,0.0,0.0,0.0
+LPBlur/grab3789,normal,HE,rapidocr,E2N6F5,,0.0,0.0,0.0,0.0
+LPBlur/grab3789,normal,HE,tesseract,E2N6F5,,0.0,0.0,0.0,0.0
+LPBlur/grab3789,normal,CLAHE,rapidocr,E2N6F5,25,0.6380348205566406,0.3333333333333333,0.0,1.0
+LPBlur/grab3789,normal,CLAHE,tesseract,E2N6F5,,0.0,0.0,0.0,0.0
+LPBlur/grab3789,normal,Gamma,rapidocr,E2N6F5,E25,0.6068700750668844,0.5,0.0,1.0
+LPBlur/grab3789,normal,Gamma,tesseract,E2N6F5,,0.0,0.0,0.0,0.0
+LPBlur/grab3789,normal,Unsharp,rapidocr,E2N6F5,25,0.5816892981529236,0.3333333333333333,0.0,1.0
+LPBlur/grab3789,normal,Unsharp,tesseract,E2N6F5,,0.0,0.0,0.0,0.0
+LPBlur/grab3789,normal,Wiener,rapidocr,E2N6F5,E25,0.5901629030704498,0.5,0.0,1.0
+LPBlur/grab3789,normal,Wiener,tesseract,E2N6F5,ES,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab3789,normal,Gaussian,rapidocr,E2N6F5,E2F5,0.5718956738710403,0.6666666666666667,0.0,1.0
+LPBlur/grab3789,normal,Gaussian,tesseract,E2N6F5,,0.0,0.0,0.0,0.0
+LPBlur/grab3789,normal,Median,rapidocr,E2N6F5,E2F5,0.6037160158157349,0.6666666666666667,0.0,1.0
+LPBlur/grab3789,normal,Median,tesseract,E2N6F5,,0.0,0.0,0.0,0.0
+LPBlur/grab3789,normal,Hybrid,rapidocr,E2N6F5,2FS,0.5355065365632375,0.3333333333333333,0.0,1.0
+LPBlur/grab3789,normal,Hybrid,tesseract,E2N6F5,,0.0,0.0,0.0,0.0
+LPBlur/grab2074,low_light,Blurred (no enhancement),rapidocr,EJC012,EL,0.6239730616410574,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,Blurred (no enhancement),tesseract,EJC012,,0.0,0.0,0.0,0.0
+LPBlur/grab2074,low_light,HE,rapidocr,EJC012,EL,0.5276454190413157,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,HE,tesseract,EJC012,,0.0,0.0,0.0,0.0
+LPBlur/grab2074,low_light,CLAHE,rapidocr,EJC012,EL,0.5141175799071789,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,CLAHE,tesseract,EJC012,,0.0,0.0,0.0,0.0
+LPBlur/grab2074,low_light,Gamma,rapidocr,EJC012,EL,0.6239730616410574,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,Gamma,tesseract,EJC012,,0.0,0.0,0.0,0.0
+LPBlur/grab2074,low_light,Unsharp,rapidocr,EJC012,EL,0.616791307926178,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,Unsharp,tesseract,EJC012,,0.0,0.0,0.0,0.0
+LPBlur/grab2074,low_light,Wiener,rapidocr,EJC012,EL,0.6262195309003195,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,Wiener,tesseract,EJC012,,0.0,0.0,0.0,0.0
+LPBlur/grab2074,low_light,Gaussian,rapidocr,EJC012,EL,0.6247329960266749,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,Gaussian,tesseract,EJC012,2,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,Median,rapidocr,EJC012,EL,0.5815326372782389,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,Median,tesseract,EJC012,E,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,Hybrid,rapidocr,EJC012,E,0.364553431669871,0.1666666666666666,0.0,1.0
+LPBlur/grab2074,low_light,Hybrid,tesseract,EJC012,,0.0,0.0,0.0,0.0
+LPBlur/grab4367,normal,Blurred (no enhancement),rapidocr,EDR9580,DR9580,0.6960947182443407,0.8571428571428572,0.0,1.0
+LPBlur/grab4367,normal,Blurred (no enhancement),tesseract,EDR9580,,0.0,0.0,0.0,0.0
+LPBlur/grab4367,normal,HE,rapidocr,EDR9580,KA,0.4484870433807373,0.0,0.0,1.0
+LPBlur/grab4367,normal,HE,tesseract,EDR9580,,0.0,0.0,0.0,0.0
+LPBlur/grab4367,normal,CLAHE,rapidocr,EDR9580,EDR9580,0.6753009706735611,1.0,1.0,1.0
+LPBlur/grab4367,normal,CLAHE,tesseract,EDR9580,,0.0,0.0,0.0,0.0
+LPBlur/grab4367,normal,Gamma,rapidocr,EDR9580,DR9580,0.6960947182443407,0.8571428571428572,0.0,1.0
+LPBlur/grab4367,normal,Gamma,tesseract,EDR9580,,0.0,0.0,0.0,0.0
+LPBlur/grab4367,normal,Unsharp,rapidocr,EDR9580,DR9580,0.7286477126181126,0.8571428571428572,0.0,1.0
+LPBlur/grab4367,normal,Unsharp,tesseract,EDR9580,S,0.0,0.0,0.0,1.0
+LPBlur/grab4367,normal,Wiener,rapidocr,EDR9580,DR9580,0.7222416996955872,0.8571428571428572,0.0,1.0
+LPBlur/grab4367,normal,Wiener,tesseract,EDR9580,SS,0.0,0.0,0.0,1.0
+LPBlur/grab4367,normal,Gaussian,rapidocr,EDR9580,DR9580,0.7207097344928317,0.8571428571428572,0.0,1.0
+LPBlur/grab4367,normal,Gaussian,tesseract,EDR9580,DS,0.0,0.1428571428571429,0.0,1.0
+LPBlur/grab4367,normal,Median,rapidocr,EDR9580,DR9580,0.6892416179180145,0.8571428571428572,0.0,1.0
+LPBlur/grab4367,normal,Median,tesseract,EDR9580,,0.0,0.0,0.0,0.0
+LPBlur/grab4367,normal,Hybrid,rapidocr,EDR9580,EDR9580,0.6424181386828423,1.0,1.0,1.0
+LPBlur/grab4367,normal,Hybrid,tesseract,EDR9580,BB,0.0,0.0,0.0,1.0
+LPBlur/grab1678,low_light,Blurred (no enhancement),rapidocr,EL116Z,EL,0.7844154636065165,0.3333333333333333,0.0,1.0
+LPBlur/grab1678,low_light,Blurred (no enhancement),tesseract,EL116Z,,0.0,0.0,0.0,0.0
+LPBlur/grab1678,low_light,HE,rapidocr,EL116Z,EL,0.6196946998437246,0.3333333333333333,0.0,1.0
+LPBlur/grab1678,low_light,HE,tesseract,EL116Z,,0.0,0.0,0.0,0.0
+LPBlur/grab1678,low_light,CLAHE,rapidocr,EL116Z,ELA,0.6735688894987106,0.3333333333333333,0.0,1.0
+LPBlur/grab1678,low_light,CLAHE,tesseract,EL116Z,,0.0,0.0,0.0,0.0
+LPBlur/grab1678,low_light,Gamma,rapidocr,EL116Z,EL,0.7844154636065165,0.3333333333333333,0.0,1.0
+LPBlur/grab1678,low_light,Gamma,tesseract,EL116Z,,0.0,0.0,0.0,0.0
+LPBlur/grab1678,low_light,Unsharp,rapidocr,EL116Z,EL,0.7895411451657613,0.3333333333333333,0.0,1.0
+LPBlur/grab1678,low_light,Unsharp,tesseract,EL116Z,E,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab1678,low_light,Wiener,rapidocr,EL116Z,EL,0.7817426721254984,0.3333333333333333,0.0,1.0
+LPBlur/grab1678,low_light,Wiener,tesseract,EL116Z,,0.0,0.0,0.0,0.0
+LPBlur/grab1678,low_light,Gaussian,rapidocr,EL116Z,EL,0.7765354911486307,0.3333333333333333,0.0,1.0
+LPBlur/grab1678,low_light,Gaussian,tesseract,EL116Z,,0.0,0.0,0.0,0.0
+LPBlur/grab1678,low_light,Median,rapidocr,EL116Z,EL,0.7572514613469442,0.3333333333333333,0.0,1.0
+LPBlur/grab1678,low_light,Median,tesseract,EL116Z,,0.0,0.0,0.0,0.0
+LPBlur/grab1678,low_light,Hybrid,rapidocr,EL116Z,EL,0.6156336565812429,0.3333333333333333,0.0,1.0
+LPBlur/grab1678,low_light,Hybrid,tesseract,EL116Z,,0.0,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Blurred (no enhancement),rapidocr,U95529,,0.2115415781736374,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Blurred (no enhancement),tesseract,U95529,,0.0,0.0,0.0,0.0
+LPBlur/grab8644,low_light,HE,rapidocr,U95529,,0.2348721176385879,0.0,0.0,0.0
+LPBlur/grab8644,low_light,HE,tesseract,U95529,A,0.0,0.0,0.0,1.0
+LPBlur/grab8644,low_light,CLAHE,rapidocr,U95529,,0.2713470607995987,0.0,0.0,0.0
+LPBlur/grab8644,low_light,CLAHE,tesseract,U95529,LE,0.0,0.0,0.0,1.0
+LPBlur/grab8644,low_light,Gamma,rapidocr,U95529,,0.2115415781736374,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Gamma,tesseract,U95529,,0.0,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Unsharp,rapidocr,U95529,,0.2074010173479716,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Unsharp,tesseract,U95529,,0.0,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Wiener,rapidocr,U95529,,0.2095150252183278,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Wiener,tesseract,U95529,,0.0,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Gaussian,rapidocr,U95529,,0.187587151924769,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Gaussian,tesseract,U95529,7J,0.0,0.0,0.0,1.0
+LPBlur/grab8644,low_light,Median,rapidocr,U95529,,0.2202919572591781,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Median,tesseract,U95529,3M,0.0,0.0,0.0,1.0
+LPBlur/grab8644,low_light,Hybrid,rapidocr,U95529,,0.2999246418476105,0.0,0.0,0.0
+LPBlur/grab8644,low_light,Hybrid,tesseract,U95529,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Blurred (no enhancement),rapidocr,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Blurred (no enhancement),tesseract,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,HE,rapidocr,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,HE,tesseract,EJ889A,FE,0.0,0.0,0.0,1.0
+LPBlur/grab5621,low_light,CLAHE,rapidocr,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,CLAHE,tesseract,EJ889A,3Q,0.0,0.0,0.0,1.0
+LPBlur/grab5621,low_light,Gamma,rapidocr,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Gamma,tesseract,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Unsharp,rapidocr,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Unsharp,tesseract,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Wiener,rapidocr,EJ889A,E,0.6381837129592896,0.1666666666666666,0.0,1.0
+LPBlur/grab5621,low_light,Wiener,tesseract,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Gaussian,rapidocr,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Gaussian,tesseract,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Median,rapidocr,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Median,tesseract,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Hybrid,rapidocr,EJ889A,,0.0,0.0,0.0,0.0
+LPBlur/grab5621,low_light,Hybrid,tesseract,EJ889A,3S,0.0,0.0,0.0,1.0
+LPBlur/grab7416,normal,Blurred (no enhancement),rapidocr,E527XW,,0.2757015824317932,0.0,0.0,0.0
+LPBlur/grab7416,normal,Blurred (no enhancement),tesseract,E527XW,,0.0,0.0,0.0,0.0
+LPBlur/grab7416,normal,HE,rapidocr,E527XW,,0.5046555995941162,0.0,0.0,0.0
+LPBlur/grab7416,normal,HE,tesseract,E527XW,,0.0,0.0,0.0,0.0
+LPBlur/grab7416,normal,CLAHE,rapidocr,E527XW,,0.1671056002378463,0.0,0.0,0.0
+LPBlur/grab7416,normal,CLAHE,tesseract,E527XW,,0.0,0.0,0.0,0.0
+LPBlur/grab7416,normal,Gamma,rapidocr,E527XW,,0.2757015824317932,0.0,0.0,0.0
+LPBlur/grab7416,normal,Gamma,tesseract,E527XW,,0.0,0.0,0.0,0.0
+LPBlur/grab7416,normal,Unsharp,rapidocr,E527XW,,0.2831691950559616,0.0,0.0,0.0
+LPBlur/grab7416,normal,Unsharp,tesseract,E527XW,4,0.0,0.0,0.0,1.0
+LPBlur/grab7416,normal,Wiener,rapidocr,E527XW,,0.2645178735256195,0.0,0.0,0.0
+LPBlur/grab7416,normal,Wiener,tesseract,E527XW,,0.0,0.0,0.0,0.0
+LPBlur/grab7416,normal,Gaussian,rapidocr,E527XW,,0.2429302558302879,0.0,0.0,0.0
+LPBlur/grab7416,normal,Gaussian,tesseract,E527XW,,0.0,0.0,0.0,0.0
+LPBlur/grab7416,normal,Median,rapidocr,E527XW,,0.257411278784275,0.0,0.0,0.0
+LPBlur/grab7416,normal,Median,tesseract,E527XW,,0.0,0.0,0.0,0.0
+LPBlur/grab7416,normal,Hybrid,rapidocr,E527XW,,0.1270612515509128,0.0,0.0,0.0
+LPBlur/grab7416,normal,Hybrid,tesseract,E527XW,SB,0.0,0.0,0.0,1.0
+LPBlur/grab1566,low_light,Blurred (no enhancement),rapidocr,EL8P03,ELPTS,0.6366475075483322,0.5,0.0,1.0
+LPBlur/grab1566,low_light,Blurred (no enhancement),tesseract,EL8P03,,0.0,0.0,0.0,0.0
+LPBlur/grab1566,low_light,HE,rapidocr,EL8P03,ELPIG,0.6999106581012408,0.5,0.0,1.0
+LPBlur/grab1566,low_light,HE,tesseract,EL8P03,,0.0,0.0,0.0,0.0
+LPBlur/grab1566,low_light,CLAHE,rapidocr,EL8P03,ELPTE,0.6233632465203603,0.5,0.0,1.0
+LPBlur/grab1566,low_light,CLAHE,tesseract,EL8P03,,0.0,0.0,0.0,0.0
+LPBlur/grab1566,low_light,Gamma,rapidocr,EL8P03,ELPTS,0.6366475075483322,0.5,0.0,1.0
+LPBlur/grab1566,low_light,Gamma,tesseract,EL8P03,,0.0,0.0,0.0,0.0
+LPBlur/grab1566,low_light,Unsharp,rapidocr,EL8P03,ELPIS,0.6425993964076042,0.5,0.0,1.0
+LPBlur/grab1566,low_light,Unsharp,tesseract,EL8P03,,0.0,0.0,0.0,0.0
+LPBlur/grab1566,low_light,Wiener,rapidocr,EL8P03,ELPTS,0.6373333136240641,0.5,0.0,1.0
+LPBlur/grab1566,low_light,Wiener,tesseract,EL8P03,,0.0,0.0,0.0,0.0
+LPBlur/grab1566,low_light,Gaussian,rapidocr,EL8P03,ELBPTS,0.6087827256747654,0.5,0.0,1.0
+LPBlur/grab1566,low_light,Gaussian,tesseract,EL8P03,A,0.0,0.0,0.0,1.0
+LPBlur/grab1566,low_light,Median,rapidocr,EL8P03,ELPT,0.7179845154285431,0.5,0.0,1.0
+LPBlur/grab1566,low_light,Median,tesseract,EL8P03,,0.0,0.0,0.0,0.0
+LPBlur/grab1566,low_light,Hybrid,rapidocr,EL8P03,FELPIE,0.7187034289042155,0.3333333333333333,0.0,1.0
+LPBlur/grab1566,low_light,Hybrid,tesseract,EL8P03,,0.0,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Blurred (no enhancement),rapidocr,U2229U,,0.0466908402740955,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Blurred (no enhancement),tesseract,U2229U,7,0.0,0.0,0.0,1.0
+LPBlur/grab9714,low_light,HE,rapidocr,U2229U,,0.0,0.0,0.0,0.0
+LPBlur/grab9714,low_light,HE,tesseract,U2229U,STF,0.0,0.0,0.0,1.0
+LPBlur/grab9714,low_light,CLAHE,rapidocr,U2229U,,0.0,0.0,0.0,0.0
+LPBlur/grab9714,low_light,CLAHE,tesseract,U2229U,,0.0,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Gamma,rapidocr,U2229U,,0.0466908402740955,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Gamma,tesseract,U2229U,7,0.0,0.0,0.0,1.0
+LPBlur/grab9714,low_light,Unsharp,rapidocr,U2229U,,0.0,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Unsharp,tesseract,U2229U,7,0.0,0.0,0.0,1.0
+LPBlur/grab9714,low_light,Wiener,rapidocr,U2229U,,0.0568157471716403,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Wiener,tesseract,U2229U,27SP,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab9714,low_light,Gaussian,rapidocr,U2229U,,0.0453504361212253,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Gaussian,tesseract,U2229U,2,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab9714,low_light,Median,rapidocr,U2229U,,0.0661332160234451,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Median,tesseract,U2229U,,0.0,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Hybrid,rapidocr,U2229U,,0.0,0.0,0.0,0.0
+LPBlur/grab9714,low_light,Hybrid,tesseract,U2229U,7E,0.0,0.0,0.0,1.0
+LPBlur/grab1481,normal,Blurred (no enhancement),rapidocr,PS3538,PS3538,0.7051314363876978,1.0,1.0,1.0
+LPBlur/grab1481,normal,Blurred (no enhancement),tesseract,PS3538,,0.0,0.0,0.0,0.0
+LPBlur/grab1481,normal,HE,rapidocr,PS3538,PS3538,0.7332684993743896,1.0,1.0,1.0
+LPBlur/grab1481,normal,HE,tesseract,PS3538,PAI,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab1481,normal,CLAHE,rapidocr,PS3538,P53538,0.7072565811020988,0.8333333333333334,0.0,1.0
+LPBlur/grab1481,normal,CLAHE,tesseract,PS3538,,0.0,0.0,0.0,0.0
+LPBlur/grab1481,normal,Gamma,rapidocr,PS3538,PS3538,0.7051314363876978,1.0,1.0,1.0
+LPBlur/grab1481,normal,Gamma,tesseract,PS3538,,0.0,0.0,0.0,0.0
+LPBlur/grab1481,normal,Unsharp,rapidocr,PS3538,PS3538,0.691665937503179,1.0,1.0,1.0
+LPBlur/grab1481,normal,Unsharp,tesseract,PS3538,KS,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab1481,normal,Wiener,rapidocr,PS3538,PS3538,0.6687940188816616,1.0,1.0,1.0
+LPBlur/grab1481,normal,Wiener,tesseract,PS3538,,0.0,0.0,0.0,0.0
+LPBlur/grab1481,normal,Gaussian,rapidocr,PS3538,PS3538,0.7175449047769819,1.0,1.0,1.0
+LPBlur/grab1481,normal,Gaussian,tesseract,PS3538,,0.0,0.0,0.0,0.0
+LPBlur/grab1481,normal,Median,rapidocr,PS3538,PS3538,0.724082405368487,1.0,1.0,1.0
+LPBlur/grab1481,normal,Median,tesseract,PS3538,,0.0,0.0,0.0,0.0
+LPBlur/grab1481,normal,Hybrid,rapidocr,PS3538,P5358,0.7170379559199015,0.6666666666666667,0.0,1.0
+LPBlur/grab1481,normal,Hybrid,tesseract,PS3538,,0.0,0.0,0.0,0.0
+LPBlur/grab3160,low_light,Blurred (no enhancement),rapidocr,EAK0867,A87,0.4390819420417149,0.4285714285714286,0.0,1.0
+LPBlur/grab3160,low_light,Blurred (no enhancement),tesseract,EAK0867,S,0.0,0.0,0.0,1.0
+LPBlur/grab3160,low_light,HE,rapidocr,EAK0867,A67,0.5060804337263107,0.4285714285714286,0.0,1.0
+LPBlur/grab3160,low_light,HE,tesseract,EAK0867,,0.0,0.0,0.0,0.0
+LPBlur/grab3160,low_light,CLAHE,rapidocr,EAK0867,A067,0.5648791839679083,0.5714285714285714,0.0,1.0
+LPBlur/grab3160,low_light,CLAHE,tesseract,EAK0867,,0.0,0.0,0.0,0.0
+LPBlur/grab3160,low_light,Gamma,rapidocr,EAK0867,A87,0.4390819420417149,0.4285714285714286,0.0,1.0
+LPBlur/grab3160,low_light,Gamma,tesseract,EAK0867,S,0.0,0.0,0.0,1.0
+LPBlur/grab3160,low_light,Unsharp,rapidocr,EAK0867,A87,0.4298502802848816,0.4285714285714286,0.0,1.0
+LPBlur/grab3160,low_light,Unsharp,tesseract,EAK0867,AMUSI,0.0,0.1428571428571429,0.0,1.0
+LPBlur/grab3160,low_light,Wiener,rapidocr,EAK0867,EA087,0.4100460732976596,0.7142857142857143,0.0,1.0
+LPBlur/grab3160,low_light,Wiener,tesseract,EAK0867,MSI,0.0,0.0,0.0,1.0
+LPBlur/grab3160,low_light,Gaussian,rapidocr,EAK0867,EA07,0.5318757921457291,0.5714285714285714,0.0,1.0
+LPBlur/grab3160,low_light,Gaussian,tesseract,EAK0867,,0.0,0.0,0.0,0.0
+LPBlur/grab3160,low_light,Median,rapidocr,EAK0867,EA087,0.5229811867078146,0.7142857142857143,0.0,1.0
+LPBlur/grab3160,low_light,Median,tesseract,EAK0867,,0.0,0.0,0.0,0.0
+LPBlur/grab3160,low_light,Hybrid,rapidocr,EAK0867,A,0.5692425568898519,0.1428571428571429,0.0,1.0
+LPBlur/grab3160,low_light,Hybrid,tesseract,EAK0867,,0.0,0.0,0.0,0.0
+LPBlur/grab6958,normal,Blurred (no enhancement),rapidocr,E30P7Q,,0.0576660260558128,0.0,0.0,0.0
+LPBlur/grab6958,normal,Blurred (no enhancement),tesseract,E30P7Q,AS,0.0,0.0,0.0,1.0
+LPBlur/grab6958,normal,HE,rapidocr,E30P7Q,T,0.2583504021167755,0.0,0.0,1.0
+LPBlur/grab6958,normal,HE,tesseract,E30P7Q,7E,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab6958,normal,CLAHE,rapidocr,E30P7Q,,0.1089091921846071,0.0,0.0,0.0
+LPBlur/grab6958,normal,CLAHE,tesseract,E30P7Q,4J,0.0,0.0,0.0,1.0
+LPBlur/grab6958,normal,Gamma,rapidocr,E30P7Q,,0.0576660260558128,0.0,0.0,0.0
+LPBlur/grab6958,normal,Gamma,tesseract,E30P7Q,AS,0.0,0.0,0.0,1.0
+LPBlur/grab6958,normal,Unsharp,rapidocr,E30P7Q,,0.0,0.0,0.0,0.0
+LPBlur/grab6958,normal,Unsharp,tesseract,E30P7Q,AS,0.0,0.0,0.0,1.0
+LPBlur/grab6958,normal,Wiener,rapidocr,E30P7Q,,0.0665196161717176,0.0,0.0,0.0
+LPBlur/grab6958,normal,Wiener,tesseract,E30P7Q,AS,0.0,0.0,0.0,1.0
+LPBlur/grab6958,normal,Gaussian,rapidocr,E30P7Q,,0.0626244526356458,0.0,0.0,0.0
+LPBlur/grab6958,normal,Gaussian,tesseract,E30P7Q,BS,0.0,0.0,0.0,1.0
+LPBlur/grab6958,normal,Median,rapidocr,E30P7Q,,0.0847659483551979,0.0,0.0,0.0
+LPBlur/grab6958,normal,Median,tesseract,E30P7Q,AS,0.0,0.0,0.0,1.0
+LPBlur/grab6958,normal,Hybrid,rapidocr,E30P7Q,,0.166209543744723,0.0,0.0,0.0
+LPBlur/grab6958,normal,Hybrid,tesseract,E30P7Q,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Blurred (no enhancement),rapidocr,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Blurred (no enhancement),tesseract,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,HE,rapidocr,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,HE,tesseract,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,CLAHE,rapidocr,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,CLAHE,tesseract,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Gamma,rapidocr,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Gamma,tesseract,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Unsharp,rapidocr,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Unsharp,tesseract,PEWA380,0,0.0,0.1428571428571429,0.0,1.0
+LPBlur/grab10236,low_light,Wiener,rapidocr,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Wiener,tesseract,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Gaussian,rapidocr,PEWA380,,0.1173896268010139,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Gaussian,tesseract,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Median,rapidocr,PEWA380,,0.1041175723075866,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Median,tesseract,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Hybrid,rapidocr,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab10236,low_light,Hybrid,tesseract,PEWA380,,0.0,0.0,0.0,0.0
+LPBlur/grab4804,normal,Blurred (no enhancement),rapidocr,EDH5708,EDH5708,0.4769790396094322,1.0,1.0,1.0
+LPBlur/grab4804,normal,Blurred (no enhancement),tesseract,EDH5708,4,0.0,0.0,0.0,1.0
+LPBlur/grab4804,normal,HE,rapidocr,EDH5708,ED570,0.4928052595683506,0.7142857142857143,0.0,1.0
+LPBlur/grab4804,normal,HE,tesseract,EDH5708,2,0.0,0.0,0.0,1.0
+LPBlur/grab4804,normal,CLAHE,rapidocr,EDH5708,EDH57,0.589028388261795,0.7142857142857143,0.0,1.0
+LPBlur/grab4804,normal,CLAHE,tesseract,EDH5708,,0.0,0.0,0.0,0.0
+LPBlur/grab4804,normal,Gamma,rapidocr,EDH5708,EDH5708,0.4769790396094322,1.0,1.0,1.0
+LPBlur/grab4804,normal,Gamma,tesseract,EDH5708,4,0.0,0.0,0.0,1.0
+LPBlur/grab4804,normal,Unsharp,rapidocr,EDH5708,EDH570,0.4664155766367912,0.8571428571428572,0.0,1.0
+LPBlur/grab4804,normal,Unsharp,tesseract,EDH5708,34,0.0,0.0,0.0,1.0
+LPBlur/grab4804,normal,Wiener,rapidocr,EDH5708,EDH57,0.5072214688573565,0.7142857142857143,0.0,1.0
+LPBlur/grab4804,normal,Wiener,tesseract,EDH5708,,0.0,0.0,0.0,0.0
+LPBlur/grab4804,normal,Gaussian,rapidocr,EDH5708,ED45708,0.5053292044571468,0.8571428571428572,0.0,1.0
+LPBlur/grab4804,normal,Gaussian,tesseract,EDH5708,,0.0,0.0,0.0,0.0
+LPBlur/grab4804,normal,Median,rapidocr,EDH5708,EDH5708,0.4755433244364602,1.0,1.0,1.0
+LPBlur/grab4804,normal,Median,tesseract,EDH5708,,0.0,0.0,0.0,0.0
+LPBlur/grab4804,normal,Hybrid,rapidocr,EDH5708,EDH578,0.5101032214505332,0.8571428571428572,0.0,1.0
+LPBlur/grab4804,normal,Hybrid,tesseract,EDH5708,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Blurred (no enhancement),rapidocr,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Blurred (no enhancement),tesseract,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,HE,rapidocr,UP3R15,,0.1147742345929145,0.0,0.0,0.0
+LPBlur/grab3506,normal,HE,tesseract,UP3R15,I,0.0,0.0,0.0,1.0
+LPBlur/grab3506,normal,CLAHE,rapidocr,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,CLAHE,tesseract,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Gamma,rapidocr,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Gamma,tesseract,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Unsharp,rapidocr,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Unsharp,tesseract,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Wiener,rapidocr,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Wiener,tesseract,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Gaussian,rapidocr,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Gaussian,tesseract,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Median,rapidocr,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Median,tesseract,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Hybrid,rapidocr,UP3R15,,0.0,0.0,0.0,0.0
+LPBlur/grab3506,normal,Hybrid,tesseract,UP3R15,3,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab181,normal,Blurred (no enhancement),rapidocr,EG04G7,6,0.1111410980423291,0.0,0.0,1.0
+LPBlur/grab181,normal,Blurred (no enhancement),tesseract,EG04G7,,0.0,0.0,0.0,0.0
+LPBlur/grab181,normal,HE,rapidocr,EG04G7,,0.1794907450675964,0.0,0.0,0.0
+LPBlur/grab181,normal,HE,tesseract,EG04G7,5,0.0,0.0,0.0,1.0
+LPBlur/grab181,normal,CLAHE,rapidocr,EG04G7,ES,0.3141855895519256,0.1666666666666666,0.0,1.0
+LPBlur/grab181,normal,CLAHE,tesseract,EG04G7,,0.0,0.0,0.0,0.0
+LPBlur/grab181,normal,Gamma,rapidocr,EG04G7,6,0.1111410980423291,0.0,0.0,1.0
+LPBlur/grab181,normal,Gamma,tesseract,EG04G7,,0.0,0.0,0.0,0.0
+LPBlur/grab181,normal,Unsharp,rapidocr,EG04G7,6,0.1214405111968517,0.0,0.0,1.0
+LPBlur/grab181,normal,Unsharp,tesseract,EG04G7,,0.0,0.0,0.0,0.0
+LPBlur/grab181,normal,Wiener,rapidocr,EG04G7,6,0.1369002163410186,0.0,0.0,1.0
+LPBlur/grab181,normal,Wiener,tesseract,EG04G7,,0.0,0.0,0.0,0.0
+LPBlur/grab181,normal,Gaussian,rapidocr,EG04G7,E6,0.1225336963931719,0.1666666666666666,0.0,1.0
+LPBlur/grab181,normal,Gaussian,tesseract,EG04G7,,0.0,0.0,0.0,0.0
+LPBlur/grab181,normal,Median,rapidocr,EG04G7,E6,0.1412122100591659,0.1666666666666666,0.0,1.0
+LPBlur/grab181,normal,Median,tesseract,EG04G7,,0.0,0.0,0.0,0.0
+LPBlur/grab181,normal,Hybrid,rapidocr,EG04G7,EEST,0.4967234805226326,0.1666666666666666,0.0,1.0
+LPBlur/grab181,normal,Hybrid,tesseract,EG04G7,SS,0.0,0.0,0.0,1.0
+LPBlur/grab4136,normal,Blurred (no enhancement),rapidocr,E08LP3,,0.1317592225968837,0.0,0.0,0.0
+LPBlur/grab4136,normal,Blurred (no enhancement),tesseract,E08LP3,,0.0,0.0,0.0,0.0
+LPBlur/grab4136,normal,HE,rapidocr,E08LP3,F,0.2636997178196907,0.0,0.0,1.0
+LPBlur/grab4136,normal,HE,tesseract,E08LP3,,0.0,0.0,0.0,0.0
+LPBlur/grab4136,normal,CLAHE,rapidocr,E08LP3,E,0.2453873232007026,0.1666666666666666,0.0,1.0
+LPBlur/grab4136,normal,CLAHE,tesseract,E08LP3,I,0.0,0.0,0.0,1.0
+LPBlur/grab4136,normal,Gamma,rapidocr,E08LP3,,0.1317592225968837,0.0,0.0,0.0
+LPBlur/grab4136,normal,Gamma,tesseract,E08LP3,,0.0,0.0,0.0,0.0
+LPBlur/grab4136,normal,Unsharp,rapidocr,E08LP3,,0.1666616760194301,0.0,0.0,0.0
+LPBlur/grab4136,normal,Unsharp,tesseract,E08LP3,,0.0,0.0,0.0,0.0
+LPBlur/grab4136,normal,Wiener,rapidocr,E08LP3,,0.1067275553941726,0.0,0.0,0.0
+LPBlur/grab4136,normal,Wiener,tesseract,E08LP3,,0.0,0.0,0.0,0.0
+LPBlur/grab4136,normal,Gaussian,rapidocr,E08LP3,,0.0918594673275947,0.0,0.0,0.0
+LPBlur/grab4136,normal,Gaussian,tesseract,E08LP3,,0.0,0.0,0.0,0.0
+LPBlur/grab4136,normal,Median,rapidocr,E08LP3,,0.1437564045190811,0.0,0.0,0.0
+LPBlur/grab4136,normal,Median,tesseract,E08LP3,5,0.0,0.0,0.0,1.0
+LPBlur/grab4136,normal,Hybrid,rapidocr,E08LP3,E,0.3481725454330444,0.1666666666666666,0.0,1.0
+LPBlur/grab4136,normal,Hybrid,tesseract,E08LP3,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Blurred (no enhancement),rapidocr,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Blurred (no enhancement),tesseract,U9N193,S,0.0,0.0,0.0,1.0
+LPBlur/grab5987,normal,HE,rapidocr,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,HE,tesseract,U9N193,WS,0.0,0.0,0.0,1.0
+LPBlur/grab5987,normal,CLAHE,rapidocr,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,CLAHE,tesseract,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Gamma,rapidocr,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Gamma,tesseract,U9N193,S,0.0,0.0,0.0,1.0
+LPBlur/grab5987,normal,Unsharp,rapidocr,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Unsharp,tesseract,U9N193,WS,0.0,0.0,0.0,1.0
+LPBlur/grab5987,normal,Wiener,rapidocr,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Wiener,tesseract,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Gaussian,rapidocr,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Gaussian,tesseract,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Median,rapidocr,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab5987,normal,Median,tesseract,U9N193,L,0.0,0.0,0.0,1.0
+LPBlur/grab5987,normal,Hybrid,rapidocr,U9N193,E,0.2441088110208511,0.0,0.0,1.0
+LPBlur/grab5987,normal,Hybrid,tesseract,U9N193,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Blurred (no enhancement),rapidocr,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Blurred (no enhancement),tesseract,EJP726,53S,0.0,0.0,0.0,1.0
+LPBlur/grab10485,low_light,HE,rapidocr,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,HE,tesseract,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,CLAHE,rapidocr,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,CLAHE,tesseract,EJP726,5,0.0,0.0,0.0,1.0
+LPBlur/grab10485,low_light,Gamma,rapidocr,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Gamma,tesseract,EJP726,53S,0.0,0.0,0.0,1.0
+LPBlur/grab10485,low_light,Unsharp,rapidocr,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Unsharp,tesseract,EJP726,S32P,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab10485,low_light,Wiener,rapidocr,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Wiener,tesseract,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Gaussian,rapidocr,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Gaussian,tesseract,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Median,rapidocr,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Median,tesseract,EJP726,F,0.0,0.0,0.0,1.0
+LPBlur/grab10485,low_light,Hybrid,rapidocr,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab10485,low_light,Hybrid,tesseract,EJP726,,0.0,0.0,0.0,0.0
+LPBlur/grab7107,normal,Blurred (no enhancement),rapidocr,UJUK399,,0.2525098621845245,0.0,0.0,0.0
+LPBlur/grab7107,normal,Blurred (no enhancement),tesseract,UJUK399,3,0.0,0.1428571428571429,0.0,1.0
+LPBlur/grab7107,normal,HE,rapidocr,UJUK399,,0.1091172099113464,0.0,0.0,0.0
+LPBlur/grab7107,normal,HE,tesseract,UJUK399,,0.0,0.0,0.0,0.0
+LPBlur/grab7107,normal,CLAHE,rapidocr,UJUK399,,0.2218487113714218,0.0,0.0,0.0
+LPBlur/grab7107,normal,CLAHE,tesseract,UJUK399,TS,0.0,0.0,0.0,1.0
+LPBlur/grab7107,normal,Gamma,rapidocr,UJUK399,,0.2525098621845245,0.0,0.0,0.0
+LPBlur/grab7107,normal,Gamma,tesseract,UJUK399,3,0.0,0.1428571428571429,0.0,1.0
+LPBlur/grab7107,normal,Unsharp,rapidocr,UJUK399,,0.20083549618721,0.0,0.0,0.0
+LPBlur/grab7107,normal,Unsharp,tesseract,UJUK399,,0.0,0.0,0.0,0.0
+LPBlur/grab7107,normal,Wiener,rapidocr,UJUK399,,0.3453269600868225,0.0,0.0,0.0
+LPBlur/grab7107,normal,Wiener,tesseract,UJUK399,22,0.0,0.0,0.0,1.0
+LPBlur/grab7107,normal,Gaussian,rapidocr,UJUK399,,0.1848265379667282,0.0,0.0,0.0
+LPBlur/grab7107,normal,Gaussian,tesseract,UJUK399,,0.0,0.0,0.0,0.0
+LPBlur/grab7107,normal,Median,rapidocr,UJUK399,,0.1590979397296905,0.0,0.0,0.0
+LPBlur/grab7107,normal,Median,tesseract,UJUK399,,0.0,0.0,0.0,0.0
+LPBlur/grab7107,normal,Hybrid,rapidocr,UJUK399,,0.1205751895904541,0.0,0.0,0.0
+LPBlur/grab7107,normal,Hybrid,tesseract,UJUK399,2,0.0,0.0,0.0,1.0
+LPBlur/grab918,normal,Blurred (no enhancement),rapidocr,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Blurred (no enhancement),tesseract,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,HE,rapidocr,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,HE,tesseract,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,CLAHE,rapidocr,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,CLAHE,tesseract,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Gamma,rapidocr,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Gamma,tesseract,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Unsharp,rapidocr,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Unsharp,tesseract,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Wiener,rapidocr,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Wiener,tesseract,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Gaussian,rapidocr,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Gaussian,tesseract,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Median,rapidocr,ABV3198,,0.1443303823471069,0.0,0.0,0.0
+LPBlur/grab918,normal,Median,tesseract,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Hybrid,rapidocr,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab918,normal,Hybrid,tesseract,ABV3198,,0.0,0.0,0.0,0.0
+LPBlur/grab8199,normal,Blurred (no enhancement),rapidocr,CQ998C,,0.3625395596027374,0.0,0.0,0.0
+LPBlur/grab8199,normal,Blurred (no enhancement),tesseract,CQ998C,1,0.0,0.0,0.0,1.0
+LPBlur/grab8199,normal,HE,rapidocr,CQ998C,,0.0,0.0,0.0,0.0
+LPBlur/grab8199,normal,HE,tesseract,CQ998C,Z,0.0,0.0,0.0,1.0
+LPBlur/grab8199,normal,CLAHE,rapidocr,CQ998C,,0.347145140171051,0.0,0.0,0.0
+LPBlur/grab8199,normal,CLAHE,tesseract,CQ998C,ZZ,0.0,0.0,0.0,1.0
+LPBlur/grab8199,normal,Gamma,rapidocr,CQ998C,,0.3625395596027374,0.0,0.0,0.0
+LPBlur/grab8199,normal,Gamma,tesseract,CQ998C,1,0.0,0.0,0.0,1.0
+LPBlur/grab8199,normal,Unsharp,rapidocr,CQ998C,,0.3683741092681885,0.0,0.0,0.0
+LPBlur/grab8199,normal,Unsharp,tesseract,CQ998C,,0.0,0.0,0.0,0.0
+LPBlur/grab8199,normal,Wiener,rapidocr,CQ998C,,0.0,0.0,0.0,0.0
+LPBlur/grab8199,normal,Wiener,tesseract,CQ998C,A,0.0,0.0,0.0,1.0
+LPBlur/grab8199,normal,Gaussian,rapidocr,CQ998C,,0.0,0.0,0.0,0.0
+LPBlur/grab8199,normal,Gaussian,tesseract,CQ998C,2,0.0,0.0,0.0,1.0
+LPBlur/grab8199,normal,Median,rapidocr,CQ998C,,0.3958682417869568,0.0,0.0,0.0
+LPBlur/grab8199,normal,Median,tesseract,CQ998C,,0.0,0.0,0.0,0.0
+LPBlur/grab8199,normal,Hybrid,rapidocr,CQ998C,,0.0,0.0,0.0,0.0
+LPBlur/grab8199,normal,Hybrid,tesseract,CQ998C,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Blurred (no enhancement),rapidocr,UZ758Y,,0.1334497779607772,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Blurred (no enhancement),tesseract,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,HE,rapidocr,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,HE,tesseract,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,CLAHE,rapidocr,UZ758Y,,0.2464414536952972,0.0,0.0,0.0
+LPBlur/grab10024,low_light,CLAHE,tesseract,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Gamma,rapidocr,UZ758Y,,0.1334497779607772,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Gamma,tesseract,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Unsharp,rapidocr,UZ758Y,,0.1489469558000564,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Unsharp,tesseract,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Wiener,rapidocr,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Wiener,tesseract,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Gaussian,rapidocr,UZ758Y,,0.1355665624141693,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Gaussian,tesseract,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Median,rapidocr,UZ758Y,,0.1006029993295669,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Median,tesseract,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Hybrid,rapidocr,UZ758Y,,0.1020265966653823,0.0,0.0,0.0
+LPBlur/grab10024,low_light,Hybrid,tesseract,UZ758Y,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,Blurred (no enhancement),rapidocr,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,Blurred (no enhancement),tesseract,E98UK7,LT,0.0,0.0,0.0,1.0
+LPBlur/grab10118,low_light,HE,rapidocr,E98UK7,,0.1924875676631927,0.0,0.0,0.0
+LPBlur/grab10118,low_light,HE,tesseract,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,CLAHE,rapidocr,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,CLAHE,tesseract,E98UK7,2,0.0,0.0,0.0,1.0
+LPBlur/grab10118,low_light,Gamma,rapidocr,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,Gamma,tesseract,E98UK7,LT,0.0,0.0,0.0,1.0
+LPBlur/grab10118,low_light,Unsharp,rapidocr,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,Unsharp,tesseract,E98UK7,7,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab10118,low_light,Wiener,rapidocr,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,Wiener,tesseract,E98UK7,LPL,0.0,0.0,0.0,1.0
+LPBlur/grab10118,low_light,Gaussian,rapidocr,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,Gaussian,tesseract,E98UK7,LULULLTE,0.0,0.125,0.0,1.0
+LPBlur/grab10118,low_light,Median,rapidocr,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,Median,tesseract,E98UK7,7,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab10118,low_light,Hybrid,rapidocr,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab10118,low_light,Hybrid,tesseract,E98UK7,,0.0,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Blurred (no enhancement),rapidocr,E786YM,,0.0537039190530777,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Blurred (no enhancement),tesseract,E786YM,,0.0,0.0,0.0,0.0
+LPBlur/grab5118,low_light,HE,rapidocr,E786YM,,0.0,0.0,0.0,0.0
+LPBlur/grab5118,low_light,HE,tesseract,E786YM,,0.0,0.0,0.0,0.0
+LPBlur/grab5118,low_light,CLAHE,rapidocr,E786YM,,0.0659263804554939,0.0,0.0,0.0
+LPBlur/grab5118,low_light,CLAHE,tesseract,E786YM,,0.0,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Gamma,rapidocr,E786YM,,0.0537039190530777,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Gamma,tesseract,E786YM,,0.0,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Unsharp,rapidocr,E786YM,,0.066281646490097,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Unsharp,tesseract,E786YM,F,0.0,0.0,0.0,1.0
+LPBlur/grab5118,low_light,Wiener,rapidocr,E786YM,,0.0596212856471538,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Wiener,tesseract,E786YM,,0.0,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Gaussian,rapidocr,E786YM,,0.0978695601224899,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Gaussian,tesseract,E786YM,,0.0,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Median,rapidocr,E786YM,,0.0570231974124908,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Median,tesseract,E786YM,FS,0.0,0.0,0.0,1.0
+LPBlur/grab5118,low_light,Hybrid,rapidocr,E786YM,,0.0,0.0,0.0,0.0
+LPBlur/grab5118,low_light,Hybrid,tesseract,E786YM,ES,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab1029,low_light,Blurred (no enhancement),rapidocr,E9Y597,E957,0.6059164822101593,0.6666666666666667,0.0,1.0
+LPBlur/grab1029,low_light,Blurred (no enhancement),tesseract,E9Y597,,0.0,0.0,0.0,0.0
+LPBlur/grab1029,low_light,HE,rapidocr,E9Y597,E5,0.3700148046016693,0.3333333333333333,0.0,1.0
+LPBlur/grab1029,low_light,HE,tesseract,E9Y597,,0.0,0.0,0.0,0.0
+LPBlur/grab1029,low_light,CLAHE,rapidocr,E9Y597,9157,0.6260009050369263,0.5,0.0,1.0
+LPBlur/grab1029,low_light,CLAHE,tesseract,E9Y597,SS,0.0,0.0,0.0,1.0
+LPBlur/grab1029,low_light,Gamma,rapidocr,E9Y597,E957,0.6059164822101593,0.6666666666666667,0.0,1.0
+LPBlur/grab1029,low_light,Gamma,tesseract,E9Y597,,0.0,0.0,0.0,0.0
+LPBlur/grab1029,low_light,Unsharp,rapidocr,E9Y597,E957,0.6136339704195658,0.6666666666666667,0.0,1.0
+LPBlur/grab1029,low_light,Unsharp,tesseract,E9Y597,,0.0,0.0,0.0,0.0
+LPBlur/grab1029,low_light,Wiener,rapidocr,E9Y597,E9V57,0.4970338195562362,0.6666666666666667,0.0,1.0
+LPBlur/grab1029,low_light,Wiener,tesseract,E9Y597,,0.0,0.0,0.0,0.0
+LPBlur/grab1029,low_light,Gaussian,rapidocr,E9Y597,E9547,0.6012360602617264,0.6666666666666667,0.0,1.0
+LPBlur/grab1029,low_light,Gaussian,tesseract,E9Y597,,0.0,0.0,0.0,0.0
+LPBlur/grab1029,low_light,Median,rapidocr,E9Y597,E957,0.5959069629510244,0.6666666666666667,0.0,1.0
+LPBlur/grab1029,low_light,Median,tesseract,E9Y597,,0.0,0.0,0.0,0.0
+LPBlur/grab1029,low_light,Hybrid,rapidocr,E9Y597,15,0.5335448756814003,0.1666666666666666,0.0,1.0
+LPBlur/grab1029,low_light,Hybrid,tesseract,E9Y597,,0.0,0.0,0.0,0.0
+LPBlur/grab6580,normal,Blurred (no enhancement),rapidocr,DR2637,5,0.2291459813714027,0.0,0.0,1.0
+LPBlur/grab6580,normal,Blurred (no enhancement),tesseract,DR2637,,0.0,0.0,0.0,0.0
+LPBlur/grab6580,normal,HE,rapidocr,DR2637,5,0.1963609829545021,0.0,0.0,1.0
+LPBlur/grab6580,normal,HE,tesseract,DR2637,,0.0,0.0,0.0,0.0
+LPBlur/grab6580,normal,CLAHE,rapidocr,DR2637,EROS,0.4141908511519432,0.1666666666666666,0.0,1.0
+LPBlur/grab6580,normal,CLAHE,tesseract,DR2637,,0.0,0.0,0.0,0.0
+LPBlur/grab6580,normal,Gamma,rapidocr,DR2637,5,0.2291459813714027,0.0,0.0,1.0
+LPBlur/grab6580,normal,Gamma,tesseract,DR2637,,0.0,0.0,0.0,0.0
+LPBlur/grab6580,normal,Unsharp,rapidocr,DR2637,HS,0.243763913710912,0.0,0.0,1.0
+LPBlur/grab6580,normal,Unsharp,tesseract,DR2637,,0.0,0.0,0.0,0.0
+LPBlur/grab6580,normal,Wiener,rapidocr,DR2637,ES,0.2902211472392082,0.0,0.0,1.0
+LPBlur/grab6580,normal,Wiener,tesseract,DR2637,,0.0,0.0,0.0,0.0
+LPBlur/grab6580,normal,Gaussian,rapidocr,DR2637,5,0.1670723333954811,0.0,0.0,1.0
+LPBlur/grab6580,normal,Gaussian,tesseract,DR2637,,0.0,0.0,0.0,0.0
+LPBlur/grab6580,normal,Median,rapidocr,DR2637,5,0.2506898939609527,0.0,0.0,1.0
+LPBlur/grab6580,normal,Median,tesseract,DR2637,1,0.0,0.0,0.0,1.0
+LPBlur/grab6580,normal,Hybrid,rapidocr,DR2637,TRCST,0.3786739021539688,0.1666666666666666,0.0,1.0
+LPBlur/grab6580,normal,Hybrid,tesseract,DR2637,SS,0.0,0.0,0.0,1.0
+LPBlur/grab5743,normal,Blurred (no enhancement),rapidocr,EL345V,BS,0.2724466323852539,0.0,0.0,1.0
+LPBlur/grab5743,normal,Blurred (no enhancement),tesseract,EL345V,,0.0,0.0,0.0,0.0
+LPBlur/grab5743,normal,HE,rapidocr,EL345V,P5,0.2088906516631444,0.1666666666666666,0.0,1.0
+LPBlur/grab5743,normal,HE,tesseract,EL345V,,0.0,0.0,0.0,0.0
+LPBlur/grab5743,normal,CLAHE,rapidocr,EL345V,PS,0.2845722958445549,0.0,0.0,1.0
+LPBlur/grab5743,normal,CLAHE,tesseract,EL345V,3,0.0,0.1666666666666666,0.0,1.0
+LPBlur/grab5743,normal,Gamma,rapidocr,EL345V,BS,0.2724466323852539,0.0,0.0,1.0
+LPBlur/grab5743,normal,Gamma,tesseract,EL345V,,0.0,0.0,0.0,0.0
+LPBlur/grab5743,normal,Unsharp,rapidocr,EL345V,S,0.3944374322891235,0.0,0.0,1.0
+LPBlur/grab5743,normal,Unsharp,tesseract,EL345V,S,0.0,0.0,0.0,1.0
+LPBlur/grab5743,normal,Wiener,rapidocr,EL345V,PS,0.3073509484529495,0.0,0.0,1.0
+LPBlur/grab5743,normal,Wiener,tesseract,EL345V,,0.0,0.0,0.0,0.0
+LPBlur/grab5743,normal,Gaussian,rapidocr,EL345V,EGS,0.2907477468252182,0.1666666666666666,0.0,1.0
+LPBlur/grab5743,normal,Gaussian,tesseract,EL345V,,0.0,0.0,0.0,0.0
+LPBlur/grab5743,normal,Median,rapidocr,EL345V,EGS,0.2574136853218078,0.1666666666666666,0.0,1.0
+LPBlur/grab5743,normal,Median,tesseract,EL345V,P,0.0,0.0,0.0,1.0
+LPBlur/grab5743,normal,Hybrid,rapidocr,EL345V,ES,0.30931106954813,0.1666666666666666,0.0,1.0
+LPBlur/grab5743,normal,Hybrid,tesseract,EL345V,,0.0,0.0,0.0,0.0

@@ -1,0 +1,31 @@
+{
+  "HE": {},
+  "CLAHE": {
+    "clip_limit": 1.0,
+    "tile": 8
+  },
+  "Gamma": {
+    "gamma": 1.0
+  },
+  "Unsharp": {
+    "sigma": 1.0,
+    "amount": 0.5
+  },
+  "Wiener": {
+    "length": 5,
+    "angle": 0.0,
+    "balance": 0.3
+  },
+  "Gaussian": {
+    "sigma": 1.5
+  },
+  "Median": {
+    "ksize": 5
+  },
+  "Hybrid": {
+    "clip_limit": 2.0,
+    "tile": 8,
+    "sigma": 1.0,
+    "amount": 0.5
+  }
+}
