@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="PlateClear — license plate enhancement" width="760">
+  <img src="PlateClear/assets/banner.png" alt="PlateClear — license plate enhancement" width="760">
 </p>
 
 <h3 align="center">Can classical grayscale image processing make blurred license plates readable again?</h3>
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.png" alt="700 pairs, 8 methods, +0.004 best SSIM gain, 22.0% best OCR accuracy" width="940">
+  <img src="PlateClear/assets/stats.png" alt="700 pairs, 8 methods, +0.004 best SSIM gain, 22.0% best OCR accuracy" width="940">
 </p>
 
 ---
@@ -33,7 +33,7 @@
 > The best one (Gaussian) gains **+0.004 SSIM** and **+0.03 dB PSNR**. HE, CLAHE and the CLAHE + Unsharp hybrid make plates **worse** than doing nothing. OCR improves by only 1.1 points.
 
 <p align="center">
-  <img src="assets/delta_ssim.png" alt="Change in SSIM versus the blurred input, per method" width="940">
+  <img src="PlateClear/assets/delta_ssim.png" alt="Change in SSIM versus the blurred input, per method" width="940">
 </p>
 
 | | Blurred input | Best method | Worst method |
@@ -56,7 +56,7 @@ Automatic License Plate Recognition (ALPR) fails when plates are degraded by mot
 We apply eight techniques to blurred plates and compare every output with the sharp reference of the same plate.
 
 <p align="center">
-  <img src="assets/01_pairs_card.png" alt="Blurred plates (top) and their sharp references (bottom)" width="820"><br>
+  <img src="PlateClear/assets/01_pairs_card.png" alt="Blurred plates (top) and their sharp references (bottom)" width="820"><br>
   <sub>Blurred plates (top) and sharp references (bottom). The blur is real and strong.</sub>
 </p>
 
@@ -75,7 +75,7 @@ We apply eight techniques to blurred plates and compare every output with the sh
 | Lighting | 339 low-light, 361 normal (low light = mean gray level below 90) |
 
 <p align="center">
-  <img src="assets/pipeline.png" alt="Pipeline: load, split, tune, enhance, evaluate" width="940">
+  <img src="PlateClear/assets/pipeline.png" alt="Pipeline: load, split, tune, enhance, evaluate" width="940">
 </p>
 
 **Safeguards that keep the comparison fair**
@@ -87,7 +87,7 @@ We apply eight techniques to blurred plates and compare every output with the sh
 - **Baseline row**: the unenhanced blurred input is scored like any other method.
 
 <p align="center">
-  <img src="assets/02_intensity_card.png" alt="Gray-level distributions by lighting condition" width="820"><br>
+  <img src="PlateClear/assets/02_intensity_card.png" alt="Gray-level distributions by lighting condition" width="820"><br>
   <sub>Low-light plates sit at dark gray levels; normal plates spread wider.</sub>
 </p>
 
@@ -123,10 +123,10 @@ The tuner picked the **mildest** setting in every grid, including γ = 1.0 (no c
 
 | | |
 | :-: | :-: |
-| <img src="assets/tech_HE_card.png" width="400"><br><sub>HE</sub> | <img src="assets/tech_CLAHE_card.png" width="400"><br><sub>CLAHE</sub> |
-| <img src="assets/tech_Gamma_card.png" width="400"><br><sub>Gamma (shown at γ = 0.6; tuned value is 1.0)</sub> | <img src="assets/tech_Unsharp_card.png" width="400"><br><sub>Unsharp Masking</sub> |
-| <img src="assets/tech_Wiener_card.png" width="400"><br><sub>Wiener</sub> | <img src="assets/tech_Gaussian_card.png" width="400"><br><sub>Gaussian</sub> |
-| <img src="assets/tech_Median_card.png" width="400"><br><sub>Median</sub> | <img src="assets/tech_Hybrid_card.png" width="400"><br><sub>Hybrid (CLAHE + Unsharp)</sub> |
+| <img src="PlateClear/assets/tech_HE_card.png" width="400"><br><sub>HE</sub> | <img src="PlateClear/assets/tech_CLAHE_card.png" width="400"><br><sub>CLAHE</sub> |
+| <img src="PlateClear/assets/tech_Gamma_card.png" width="400"><br><sub>Gamma (shown at γ = 0.6; tuned value is 1.0)</sub> | <img src="PlateClear/assets/tech_Unsharp_card.png" width="400"><br><sub>Unsharp Masking</sub> |
+| <img src="PlateClear/assets/tech_Wiener_card.png" width="400"><br><sub>Wiener</sub> | <img src="PlateClear/assets/tech_Gaussian_card.png" width="400"><br><sub>Gaussian</sub> |
+| <img src="PlateClear/assets/tech_Median_card.png" width="400"><br><sub>Median</sub> | <img src="PlateClear/assets/tech_Hybrid_card.png" width="400"><br><sub>Hybrid (CLAHE + Unsharp)</sub> |
 
 </details>
 
@@ -165,7 +165,7 @@ All reference metrics compare the output with the sharp image of the same plate.
 | Hybrid | 18.92 | 0.563 | 958 | 23.2 | 0.189 | 64.4 | 1.0752 |
 
 <p align="center">
-  <img src="assets/05_metric_bars_card.png" alt="PSNR, SSIM and MSE per method" width="900"><br>
+  <img src="PlateClear/assets/05_metric_bars_card.png" alt="PSNR, SSIM and MSE per method" width="900"><br>
   <sub>PSNR, SSIM and MSE on the test split.</sub>
 </p>
 
@@ -182,7 +182,7 @@ Contrast methods lose heavily on low-light plates, because the sharp reference i
 | HE | 9.16 dB | −17.7 dB |
 
 <p align="center">
-  <img src="assets/07_condition_psnr_card.png" alt="PSNR by lighting condition" width="620">
+  <img src="PlateClear/assets/07_condition_psnr_card.png" alt="PSNR by lighting condition" width="620">
 </p>
 
 ### Does enhancement make characters more readable?
@@ -203,7 +203,7 @@ OCR on **120 held-out plates**, recognition only. Ground truth comes from readin
 Median improves 12 plates and worsens 5. No method reads more plates exactly than the blurred input.
 
 <p align="center">
-  <img src="assets/08_ocr_card.png" alt="RapidOCR character accuracy by method" width="620">
+  <img src="PlateClear/assets/08_ocr_card.png" alt="RapidOCR character accuracy by method" width="620">
 </p>
 
 ### Visual comparison on 10 test plates
@@ -211,11 +211,11 @@ Median improves 12 plates and worsens 5. No method reads more plates exactly tha
 Columns: blurred input, the eight methods, sharp reference.
 
 <p align="center">
-  <img src="assets/04_examples_sheet_card.png" alt="Ten test plates across all methods" width="100%">
+  <img src="PlateClear/assets/04_examples_sheet_card.png" alt="Ten test plates across all methods" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/03_histograms_card.png" alt="Gray-level histograms after each method" width="900"><br>
+  <img src="PlateClear/assets/03_histograms_card.png" alt="Gray-level histograms after each method" width="900"><br>
   <sub>HE spreads the histogram across the full range; the other methods keep the blurred shape.</sub>
 </p>
 
@@ -252,7 +252,7 @@ A desktop GUI that repeats the notebook protocol interactively.
 
 | Enhance | Compare all | Batch evaluation |
 | :-: | :-: | :-: |
-| <img src="assets/gui_enhance.png" width="300"> | <img src="assets/gui_compare.png" width="300"> | <img src="assets/gui_batch.png" width="300"> |
+| <img src="PlateClear/assets/gui_enhance.png" width="300"> | <img src="PlateClear/assets/gui_compare.png" width="300"> | <img src="PlateClear/assets/gui_batch.png" width="300"> |
 | Live parameter sliders, histograms, PSNR / SSIM / MSE | All 8 methods on one plate, best SSIM highlighted, CSV export | Run a folder with a separate tuning split |
 
 ---
@@ -283,7 +283,11 @@ Cached tables are reused by default. Set `RECOMPUTE = True` in the settings cell
 
 ## Team
 
-Adham Ashraf Saeed · Hanin Khaled Mohie El-Din · Hanin Mohamed Soliman · Habiba Mohamed Ibrahim Mokhtar · Sama Tarek Abdel Hamid
+<p align="center">
+  <img src="PlateClear/assets/team.png" alt="Project team" width="940">
+</p>
+
+<p align="center"><sub>Image Processing course project</sub></p>
 
 ## Reference
 
