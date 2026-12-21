@@ -2,8 +2,6 @@
   <img src="PlateClear/assets/banner.png" alt="PlateClear — license plate enhancement" width="760">
 </p>
 
-<h3 align="center">Can classical grayscale image processing make blurred license plates readable again?</h3>
-<p align="center">We tested eight methods on real blurred plates and measured the answer.</p>
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white">
