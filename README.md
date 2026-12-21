@@ -1,237 +1,271 @@
-# PlateClear
+<p align="center">
+  <img src="assets/banner.png" alt="PlateClear — license plate enhancement" width="760">
+</p>
 
-**Grayscale enhancement for blurred license plates.** Eight classical image-processing techniques, tuned on a separate split and measured against the sharp reference of every plate. No deep learning.
+<p align="center">
+  <b>Can classical grayscale image processing make blurred license plates readable again?<br>We tested eight methods on real blurred plates and measured the answer.</b>
+</p>
 
-PlateClear asks how far cheap, explainable filtering gets on real blurred plates from the LPBlur dataset, and whether that is enough to make the characters readable. Short answer: the blurred input is hard to beat. Gaussian smoothing leads by +0.004 SSIM and +0.03 dB PSNR, and no method improves the number of plates read exactly right by OCR.
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Notebook-Jupyter-F37626?logo=jupyter&logoColor=white">
+  <img alt="Dataset" src="https://img.shields.io/badge/Dataset-LPBlur-E84A5F">
+  <img alt="Methods" src="https://img.shields.io/badge/Methods-8-2EC4B6">
+  <img alt="Test plates" src="https://img.shields.io/badge/Test%20plates-560-F2B824">
+</p>
 
-## How it works
+---
 
-```mermaid
-flowchart TD
-    ds["LPBlur<br/>10,408 blurred/sharp pairs"] --> gray["grayscale<br/>Y = 0.299R + 0.587G + 0.114B"] --> split["subset and split<br/>700 pairs, seed 42<br/>140 tune / 560 test"]
-    split --> tune["grid search on the tune split<br/>57 combinations, mean SSIM"]
-    tune --> enh["8 techniques with the tuned parameters"]
-    split --> enh
-    enh --> ev["evaluate on the 560 held-out plates<br/>PSNR · SSIM · MSE · MAE · edge SSIM · sharpness · noise"]
-    ev --> ocr["OCR check on 120 plates<br/>RapidOCR + Tesseract"]
-    ev --> out["results/tables · results/figures"]
-    ocr --> out
-```
+## Result at a glance
 
-1. **Pairs.** `data.discover_pairs` walks the dataset root and pairs every `blur/` image with the `sharp/` image of the same name. On our copy that is 10,408 pairs.
-2. **Grayscale.** Both images of a pair go through the same BT.601 luminance conversion (`data.to_gray`), so a difference between them comes from the blur, not from the conversion.
-3. **Split.** A fixed seed (42) picks 700 pairs, tags each as `low_light` or `normal` from the blurred image's mean gray level, then splits them 140 tune / 560 test.
-4. **Tune.** `tuning.grid_search` tries every parameter combination of every method on the 140 tune plates only, maximising mean SSIM. 57 combinations in total.
-5. **Evaluate.** The eight methods run with those parameters on the 560 held-out plates, next to a `Blurred (no enhancement)` baseline row, and every output is scored against the sharp reference. The same plates then go through two OCR engines.
+> **No classical method meaningfully beats the blurred input.**
+> The best one (Gaussian) gains **+0.004 SSIM** and **+0.03 dB PSNR**. HE, CLAHE and the CLAHE + Unsharp hybrid make plates **worse** than doing nothing. OCR improves by only 1.1 points.
 
-The test split is never used to choose a parameter, and the baseline is scored like any other method, so a gain or a loss is always measured against doing nothing.
+| | Blurred input | Best method | Worst method |
+| --- | :---: | :---: | :---: |
+| **PSNR** (dB) | 22.98 | 23.02 · Gaussian | 11.49 · HE |
+| **SSIM** | 0.658 | 0.662 · Gaussian | 0.406 · HE |
+| **Edge SSIM** | 0.233 | 0.236 · Gaussian | 0.170 · HE |
+| **OCR character accuracy** (RapidOCR) | 20.9 % | 22.0 % · Median | 17.5 % · Hybrid |
 
-## Dataset and split
+Mean over 560 held-out test plates. A strong negative result is still a result: it matches the motivation of the LPBlur paper, which proposes a GAN because simple filters cannot undo real motion blur.
 
-| Item | Value |
-|---|---|
-| Dataset | LPBlur, paired blurred and sharp plate crops, released with *A Dataset and Model for Realistic License Plate Deblurring* (IJCAI 2024) |
-| Pairs found by `discover_pairs` | 10,408 |
-| Subset used | 700 pairs, fixed seed 42 |
-| Tune split | 140 pairs (20%), used only to choose parameters |
-| Test split | 560 pairs, used only for the final evaluation |
-| Low light / normal | 339 / 361 pairs (a plate is low light when the blurred image's mean gray is below 90) |
-| Image size in our copy | 350 × 150 px, one channel after conversion |
+---
 
-Source: notebook §1.1 (`Found 10,408 blurred/sharp pairs`), §1.2 (`test 277 low light + 283 normal`, `tune 62 + 78`), §1.3 (`size: (150, 350) | dtype: uint8`), and the dataset table in `Report.pdf` §2.
+## Problem
 
-Two differences from the brief are worth naming. The brief quotes 10,288 pairs at 224 × 112; the copy on disk has 10,408 pairs at 350 × 150, so the README and the report use what was actually read. LPBlur ships normal, low-light and rainy frames; the rainy frames are mixed into both condition tags rather than tagged separately.
+Automatic License Plate Recognition (ALPR) fails when plates are degraded by motion blur, low light, low contrast or rain. This project asks one question:
 
-Five blurred plates and their sharp references (notebook §1.4):
+**Do classical grayscale enhancement techniques restore useful character detail, or do they only change how the image looks?**
 
-![Five blurred plates on top, their sharp references below](images/01_pairs.png)
+We apply eight techniques to blurred plates and compare every output with the sharp reference of the same plate.
 
-## The eight techniques
+<p align="center">
+  <img src="assets/01_pairs.png" alt="Blurred plates (top) and their sharp references (bottom)" width="820"><br>
+  <sub>Blurred plates (top) and sharp references (bottom). The blur is real and strong.</sub>
+</p>
 
-Each function takes a `uint8` grayscale image and returns one of the same size. All of them live in `plateclear/enhance.py`.
+---
 
-| # | Method | Function | Parameter tuned (grid) | Chosen | Mean SSIM (tune) | What it does |
-|---|---|---|---|---|---|---|
-| 1 | Histogram Equalization | `hist_eq` | none | — | 0.421 | Global contrast stretch through the CDF. Parameter-free. |
-| 2 | CLAHE | `clahe` | `clip_limit` [1, 2, 3, 4] × `tile` [4, 8] | 1.0, 8 | 0.624 | Equalizes small tiles, clipping the histogram so noise cannot explode. |
-| 3 | Gamma Correction | `gamma_correction` | `gamma` [0.4, 0.5, 0.6, 0.7, 0.8, 1.0, auto] | 1.0 | 0.649 | Power-law curve, `out = 255 · (in/255)^γ`. γ < 1 brightens. |
-| 4 | Unsharp Masking | `unsharp_mask` | `sigma` [1.0, 1.5, 2.0] × `amount` [0.5, 1.0, 1.5, 2.0] | 1.0, 0.5 | 0.645 | `img + amount · (img − GaussianBlur(img))`: adds the high frequencies back. |
-| 5 | Wiener Filtering | `wiener` | `length` [5, 9, 13] × `balance` [0.01, 0.05, 0.1, 0.3] | 5, 0.0°, 0.3 | 0.646 | Frequency-domain deconvolution with a linear-motion PSF; `balance` is the noise term K. |
-| 6 | Gaussian Filter | `gaussian_filter` | `sigma` [0.5, 1.0, 1.5] | 1.5 | 0.652 | Low-pass smoothing: less noise, softer edges. |
-| 7 | Median Filter | `median_filter` | `ksize` [3, 5] | 5 | 0.651 | Non-linear smoothing that removes speckle and keeps edges better than a Gaussian. |
-| 8 | Hybrid | `hybrid` | `clip_limit` [2, 3] × `sigma` [1.0, 1.5] × `amount` [0.5, 1.0, 1.5] | 2.0, 1.0, 0.5 | 0.561 | CLAHE for illumination, then unsharp masking for edges. |
+## Dataset and protocol
 
-Source: grids in `plateclear/enhance.py` (`METHODS`), chosen values in `results/best_params.json`, tune scores in `results/tables/tune_log.csv` (best row per method).
+**[LPBlur](https://github.com/haoyGONG/LPDGAN)** — paired blurred and sharp plates from a dual-camera setup on real roads, in normal light, low light and rain (*A Dataset and Model for Realistic License Plate Deblurring*, IJCAI 2024).
 
-The search picked the mildest setting in every grid, including γ = 1.0, which leaves the image unchanged. Stronger settings scored worse against the sharp reference, because the reference is as dark as the blurred plate.
+| | |
+| --- | --- |
+| Pairs in our copy | 10,408 (350 × 150 px) |
+| Subset used | **700 pairs**, fixed random seed |
+| Tune split | 140 pairs (20 %), used **only** to choose parameters |
+| Test split | **560 pairs**, used **only** for final evaluation |
+| Lighting | 339 low-light, 361 normal (low light = mean gray level below 90) |
+
+**Safeguards that keep the comparison fair**
+
+- **One grayscale formula** for blurred and sharp images: `Y = 0.299 R + 0.587 G + 0.114 B`.
+- **Fixed seed**: the same plates are selected on every run.
+- **No tuning on test images**: a grid search (57 parameter combinations) maximizes mean SSIM on the 140 tune plates.
+- **Sharp image = ground truth** for every metric.
+- **Baseline row**: the unenhanced blurred input is scored like any other method.
+
+<p align="center">
+  <img src="assets/02_intensity.png" alt="Gray-level distributions by lighting condition" width="820"><br>
+  <sub>Low-light plates sit at dark gray levels; normal plates spread wider.</sub>
+</p>
+
+**How degraded are the inputs?** Blur halves the sharpness in both conditions (first 150 pairs, no enhancement):
+
+| Condition | Plates | PSNR | SSIM | Sharpness blurred | Sharpness sharp |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| Normal light | 77 | 19.09 dB | 0.574 | 9.4 | 23.5 |
+| Low light | 73 | 27.41 dB | 0.750 | 4.6 | 9.1 |
+
+> Low-light plates score a higher PSNR because they are dark, not because they are less blurred.
+
+---
+
+## Methods
+
+| # | Technique | Idea | Tuned parameters |
+| :-: | --- | --- | --- |
+| T1 | Histogram Equalization | Flatten the global histogram | none |
+| T2 | CLAHE | Tile-wise equalization with a clip limit | clip 1.0, tile 8 |
+| T3 | Gamma Correction | `s = 255 · (r / 255)^γ` | γ = 1.0 |
+| T4 | Unsharp Masking | `img + a · (img − blur)` | σ 1.0, amount 0.5 |
+| T5 | Wiener Deconvolution | Invert an assumed linear motion kernel | length 5, angle 0, K 0.3 |
+| T6 | Gaussian Filter | Linear smoothing | σ 1.5 |
+| T7 | Median Filter | Non-linear smoothing | kernel 5 |
+| T8 | Hybrid | CLAHE, then unsharp masking | clip 2.0, tile 8, σ 1.0, amount 0.5 |
+
+The tuner picked the **mildest** setting in every grid, including γ = 1.0 (no change): stronger changes moved plates away from the dark sharp reference and lowered SSIM.
+
+<details>
+<summary><b>See each technique on the same low-light plate</b></summary>
+<br>
+
+| | |
+| :-: | :-: |
+| <img src="assets/tech_HE.png" width="400"><br><sub>HE</sub> | <img src="assets/tech_CLAHE.png" width="400"><br><sub>CLAHE</sub> |
+| <img src="assets/tech_Gamma.png" width="400"><br><sub>Gamma (shown at γ = 0.6; tuned value is 1.0)</sub> | <img src="assets/tech_Unsharp.png" width="400"><br><sub>Unsharp Masking</sub> |
+| <img src="assets/tech_Wiener.png" width="400"><br><sub>Wiener</sub> | <img src="assets/tech_Gaussian.png" width="400"><br><sub>Gaussian</sub> |
+| <img src="assets/tech_Median.png" width="400"><br><sub>Median</sub> | <img src="assets/tech_Hybrid.png" width="400"><br><sub>Hybrid (CLAHE + Unsharp)</sub> |
+
+</details>
+
+---
+
+## Evaluation metrics
+
+All reference metrics compare the output with the sharp image of the same plate.
+
+| Metric | Measures | Better |
+| --- | --- | :---: |
+| **PSNR** | `10 · log10(255² / MSE)`, in dB | higher |
+| **SSIM** | Structural similarity, 0 to 1 | higher |
+| **MSE / MAE** | Mean squared / absolute error | lower |
+| **Edge SSIM** | SSIM of Sobel edge maps: are character strokes preserved? | higher |
+| **Sharpness** | Variance of the Laplacian | read with noise |
+| **Noise** | Noise level of the output | lower |
+| **OCR accuracy** | Characters read correctly by RapidOCR / Tesseract | higher |
+
+---
 
 ## Results
 
-Mean scores over 560 held-out plates × 9 variants = 5,040 rows. The first row is the blurred input, scored like a method.
+### Quantitative comparison (560 test plates)
 
 | Method | PSNR (dB) | SSIM | MSE | MAE | Edge SSIM | Sharpness | Noise |
-|---|---|---|---|---|---|---|---|
-| Blurred (no enhancement) | 22.98 | 0.658 | 571.2 | 16.38 | 0.233 | 7.2 | 0.2687 |
-| Histogram Equalization | 11.49 | 0.406 | 5950.4 | 59.00 | 0.170 | 112.9 | 0.9255 |
-| CLAHE | 21.12 | 0.629 | 668.4 | 18.46 | 0.218 | 18.5 | 0.5162 |
-| Gamma Correction | 22.98 | 0.658 | 571.2 | 16.38 | 0.233 | 7.2 | 0.2687 |
-| Unsharp Masking | 22.96 | 0.654 | 572.4 | 16.41 | 0.223 | 15.5 | 0.4834 |
-| Wiener Filtering | 22.92 | 0.655 | 575.4 | 16.48 | 0.231 | 3.3 | 0.2673 |
-| Gaussian Filter | **23.02** | **0.662** | **569.8** | **16.37** | **0.236** | 2.4 | 0.2474 |
-| Median Filter | 23.00 | 0.661 | 570.5 | 16.37 | 0.232 | 5.1 | 0.2794 |
-| Hybrid (CLAHE + Unsharp) | 18.92 | 0.563 | 957.7 | 23.20 | 0.189 | 64.4 | 1.0752 |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Blurred (baseline) | 22.98 | 0.658 | 571 | 16.4 | 0.233 | 7.2 | 0.2687 |
+| HE | 11.49 | 0.406 | 5950 | 59.0 | 0.170 | 112.9 | 0.9255 |
+| CLAHE | 21.12 | 0.629 | 668 | 18.5 | 0.218 | 18.5 | 0.5162 |
+| Gamma | 22.98 | 0.658 | 571 | 16.4 | 0.233 | 7.2 | 0.2687 |
+| Unsharp | 22.96 | 0.654 | 572 | 16.4 | 0.223 | 15.5 | 0.4834 |
+| Wiener | 22.92 | 0.655 | 575 | 16.5 | 0.231 | 3.3 | 0.2673 |
+| **Gaussian** | **23.02** | **0.662** | **570** | 16.4 | **0.236** | 2.4 | **0.2474** |
+| Median | 23.00 | 0.661 | 570 | 16.4 | 0.232 | 5.1 | 0.2794 |
+| Hybrid | 18.92 | 0.563 | 958 | 23.2 | 0.189 | 64.4 | 1.0752 |
 
-Source: notebook §4.1 output, exported to `results/tables/summary.csv` by `report.save_all`.
+<p align="center">
+  <img src="assets/05_metric_bars.png" alt="PSNR, SSIM and MSE per method" width="900"><br>
+  <sub>PSNR, SSIM and MSE on the test split.</sub>
+</p>
 
-- **Gaussian leads** on PSNR (22.98 → 23.02 dB), SSIM (0.658 → 0.662) and edge SSIM (0.233 → 0.236). Median follows closely.
-- **Contrast enhancement hurts.** HE drops SSIM to 0.406 and the hybrid to 0.563, because the sharp reference is as dark as the blurred plate.
-- **Gamma at γ = 1.0 is the identity**, so its row is the baseline row.
-- **Sharpness alone proves nothing.** HE lifts Laplacian variance from 7.2 to 112.9 and noise from 0.27 to 0.93 at the same time.
+### Normal light vs low light
 
-### Visual comparison on ten held-out plates
+Contrast methods lose heavily on low-light plates, because the sharp reference is also dark and brightening moves the output away from it.
 
-Blurred input, the eight outputs with tuned parameters, and the sharp reference, one plate per row.
+| Method | Low-light PSNR | Change vs blurred |
+| --- | :---: | :---: |
+| Blurred (baseline) | 26.87 dB | n/a |
+| Gaussian | 26.94 dB | **+0.07 dB** |
+| CLAHE | 23.40 dB | −3.5 dB |
+| Hybrid | 20.07 dB | −6.8 dB |
+| HE | 9.16 dB | −17.7 dB |
 
-![Ten held-out plates: blurred input, eight methods, sharp reference](images/04_examples_sheet.png)
+<p align="center">
+  <img src="assets/07_condition_psnr.png" alt="PSNR by lighting condition" width="620">
+</p>
 
-### Metric charts
+### Does enhancement make characters more readable?
 
-![PSNR, SSIM and MSE per method; grey is the blurred input](images/05_metric_bars.png)
+OCR on **120 held-out plates**, recognition only. Ground truth comes from reading the sharp plate (5–7 characters, confidence ≥ 0.85), because LPBlur has no human transcriptions.
 
-### By lighting condition
+| Method | RapidOCR char. accuracy | Exact plates (of 120) | Tesseract char. accuracy |
+| --- | :---: | :---: | :---: |
+| Blurred (baseline) | 20.9 % | 5 | 1.8 % |
+| Median | **22.0 %** | 4 | 1.6 % |
+| Gaussian | 21.3 % | 4 | 1.7 % |
+| CLAHE | 21.0 % | 4 | 2.3 % |
+| Wiener | 20.7 % | 4 | 1.8 % |
+| Unsharp | 20.6 % | 4 | 2.4 % |
+| HE | 18.8 % | 3 | 1.4 % |
+| Hybrid | 17.5 % | 4 | 1.8 % |
 
-PSNR on the low-light plates is higher than on the normal ones for every method, which says more about how dark plates score than about how well the method works: the low-light sharp references are dark, so a dark output is close to them.
+Median improves 12 plates and worsens 5. No method reads more plates exactly than the blurred input.
 
-| Method | PSNR low light | PSNR normal |
-|---|---|---|
-| Blurred (no enhancement) | 26.87 | 19.18 |
-| Histogram Equalization | 9.16 | 13.77 |
-| CLAHE | 23.40 | 18.89 |
-| Gamma Correction | 26.87 | 19.18 |
-| Unsharp Masking | 26.83 | 19.18 |
-| Wiener Filtering | 26.77 | 19.16 |
-| Gaussian Filter | **26.94** | 19.18 |
-| Median Filter | 26.91 | 19.18 |
-| Hybrid (CLAHE + Unsharp) | 20.07 | 17.80 |
+<p align="center">
+  <img src="assets/08_ocr.png" alt="RapidOCR character accuracy by method" width="620">
+</p>
 
-Source: `results/tables/summary_by_condition.csv` (notebook §4.5).
+### Visual comparison on 10 test plates
 
-## OCR readability check
+Columns: blurred input, the eight methods, sharp reference.
 
-The brief makes OCR optional; the instructor asked for it, so it is in. The question is whether enhancement makes characters easier to read, not just smoother.
+<p align="center">
+  <img src="assets/04_examples_sheet.png" alt="Ten test plates across all methods" width="100%">
+</p>
 
-- **Ground truth.** LPBlur ships no transcriptions. The reading of the *sharp* reference plate is the proxy label: 5 to 7 characters at confidence ≥ 0.85, which all 120 sampled test pairs passed. A mistake in a label affects every method equally.
-- **Detection is skipped.** On 30 blurred crops the detector found text on none, while recognition on the whole crop produced a reading on 19. The plates are already cropped, so the benchmark upscales the plate 3× and calls recognition only (`ocr.read_fast` → `read_plate_rec`, RapidOCR with `use_det=False`). Tesseract runs `--psm 7` with an `A-Z 0-9` whitelist on the same upscaled plate.
-- **Scoring.** Character accuracy = 1 − edit distance / max length, an exact-plate match, and whether the engine answered at all.
+<p align="center">
+  <img src="assets/03_histograms.png" alt="Gray-level histograms after each method" width="900"><br>
+  <sub>HE spreads the histogram across the full range; the other methods keep the blurred shape.</sub>
+</p>
 
-| Method | RapidOCR char acc. | RapidOCR exact | RapidOCR answered | Tesseract char acc. |
-|---|---|---|---|---|
-| Blurred (no enhancement) | 0.209 | 0.042 | 0.533 | 0.018 |
-| Histogram Equalization | 0.188 | 0.025 | 0.492 | 0.014 |
-| CLAHE | 0.210 | 0.033 | 0.525 | 0.023 |
-| Gamma Correction | 0.209 | 0.042 | 0.533 | 0.018 |
-| Unsharp Masking | 0.206 | 0.033 | 0.550 | 0.024 |
-| Wiener Filtering | 0.207 | 0.033 | 0.533 | 0.018 |
-| Gaussian Filter | 0.213 | 0.033 | 0.558 | 0.017 |
-| Median Filter | **0.220** | 0.033 | 0.533 | 0.016 |
-| Hybrid (CLAHE + Unsharp) | 0.175 | 0.033 | 0.533 | 0.018 |
+---
 
-Source: `results/tables/ocr_summary.csv` (notebook §5.4), 120 held-out plates.
+## Findings
 
-Median is the best single method at 22.0% character accuracy against 20.9% for the blurred input, but exact matches fall from 5 of 120 plates to 4, and no method beats the blurred input on that measure. Tesseract reads far less than RapidOCR (1.8% mean) and found no plate exactly right. Enhancement moves the numbers by about one percentage point; it does not make the plates readable.
+1. **The baseline is hard to beat.** The best method gains +0.004 SSIM and +0.03 dB. A real, unknown motion blur cannot be inverted by classical filters.
+2. **Contrast enhancement hurts.** HE drops SSIM from 0.658 to 0.406 and the hybrid to 0.563. The reference is dark, so brightening moves away from it.
+3. **Sharpening adds noise, not readability.** Unsharp raises sharpness from 7.2 to 15.5 and noise from 0.269 to 0.483, with no SSIM gain.
+4. **Wiener needs the right kernel.** A guessed straight-line kernel leaves results at 0.655 SSIM; real LPBlur motion is more complex.
+5. **Metrics reward smoothness.** Gaussian scores best while having the lowest sharpness (2.4). Read PSNR and SSIM together with Edge SSIM, sharpness, noise and OCR.
 
-## Repository layout
+| Question | Answer |
+| --- | --- |
+| Which method improves character visibility? | None meaningfully. Gaussian leads Edge SSIM (0.236 vs 0.233); Median leads OCR (22.0 % vs 20.9 %). |
+| Which handles low illumination best? | Gaussian (+0.07 dB). HE, CLAHE and Hybrid lose 3.5 to 17.7 dB. |
+| Which reduces blur without excess noise? | None. Every method that sharpens also adds noise. |
+| Which preserves character edges? | Gaussian. HE (0.170) and Hybrid (0.189) damage the strokes. |
 
-```
-plateclear/                 the package
-  config.py                 paths, seed 42, low-light threshold 90
-  data.py                   pair discovery, grayscale, subset, split, condition tags
-  enhance.py                the eight methods + METHODS registry (params and tuning grids)
-  metrics.py                PSNR, SSIM, MSE, MAE, edge SSIM, sharpness, noise
-  tuning.py                 grid search on the tune split, save/load best_params.json
-  ocr.py                    RapidOCR and Tesseract readers, edit-distance scoring
-  viz.py                    every figure in results/figures
-  report.py                 summary tables, gains, the four comparative answers, export
-gui/                        Tkinter demo (app.py + enhance / compare / batch / help tabs)
-assets/                     logo
-dataset/LPBlur/             blur/ and sharp/ - the dataset, not committed (see Setup)
-results/figures/            figures exported by the notebook
-results/tables/             per_image.csv, summary.csv, summary_by_condition.csv, answers.json, tune_log.csv, ocr_*.csv
-results/best_params.json    the tuned parameters the notebook and GUI load
-requirements.txt
-setup.sh  setup_windows.bat
-run_notebook.sh  run_notebook.bat
-run_gui.sh  run_gui.bat
-PlateClear_Project.ipynb    the notebook (sits one level above the repo folder in the submitted layout)
-```
+### Limitations
 
-`run_notebook.*` opens `../PlateClear_Project.ipynb`, which is where the notebook sits in the submitted folder. The notebook finds the package itself (`find_project` walks up until it sees `plateclear/__init__.py`), so it also works from inside the repo folder.
+- OCR labels are **proxy labels** read from the sharp plates, not human transcriptions.
+- OCR sample is small (120 plates), so a 1.1-point gain is not conclusive.
+- LPIPS was not computed.
+- Rainy frames are mixed into the normal and low-light groups, not analyzed separately.
+- Deep learning (LPDGAN) is the natural next step and was out of scope.
 
-## Setup
+---
 
-Python 3 with the libraries in `requirements.txt`: numpy, pandas, opencv-python, scikit-image, scipy, matplotlib, Pillow, rapidocr-onnxruntime, jupyterlab, nbformat.
+## Demo application
 
-```bash
-# macOS / Linux
-./setup.sh                 # creates .venv and installs requirements.txt
-```
+A desktop GUI that repeats the notebook protocol interactively.
 
-```bat
-REM Windows
-setup_windows.bat
-```
+| Enhance | Compare all | Batch evaluation |
+| :-: | :-: | :-: |
+| <img src="assets/gui_enhance.jpg" width="300"> | <img src="assets/gui_compare.jpg" width="300"> | <img src="assets/gui_batch.jpg" width="300"> |
+| Live parameter sliders, histograms, PSNR / SSIM / MSE | All 8 methods on one plate, best SSIM highlighted, CSV export | Run a folder with a separate tuning split |
 
-Or by hand:
+---
 
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-**Dataset.** Download LPBlur from the [LPDGAN repository](https://github.com/haoyGONG/LPDGAN) and unpack it so the pairs sit under the repo:
+## Project structure
 
 ```
-dataset/LPBlur/blur/grab10.jpg
-dataset/LPBlur/sharp/grab10.jpg
+PlateClear/
+├── PlateClear_Project.ipynb    # Tasks 1–4 + OCR, end to end
+├── plateclear/                 # data · enhance · metrics · tuning · ocr · viz · report
+├── dataset/LPBlur/             # blur/ and sharp/ folders (download separately)
+├── results/
+│   ├── best_params.json        # parameters tuned on the 140 tune plates
+│   ├── tables/                 # per_image.csv, summary.csv, ocr_*.csv, ...
+│   └── figures/                # all figures
+└── assets/                     # images used in this README
 ```
 
-`data.discover_pairs` also accepts other layouts: `input/` + `gt/`, `trainA/` + `trainB/`, or one folder where the file names carry a `blur` / `sharp` token. If nothing is found, it returns an empty table and the notebook's first assert stops with a message telling you where the folder belongs. Keep `dataset/` out of git; it is about 20,000 images.
+## Getting started
 
-**Tesseract (optional).** The second OCR engine needs the Tesseract binary on `PATH`; without it `ocr.is_available("tesseract")` returns `False` and the notebook prints that, while the RapidOCR numbers still run.
+1. Download [LPBlur](https://github.com/haoyGONG/LPDGAN) and extract it to `dataset/LPBlur/` (with `blur/` and `sharp/` inside).
+2. Install Python 3 with NumPy, pandas, Matplotlib and Jupyter. For the optional OCR check, install RapidOCR (ONNX Runtime) and Tesseract.
+3. Open `PlateClear_Project.ipynb` next to the `plateclear/` folder and run all cells.
 
-## Run
+Cached tables are reused by default. Set `RECOMPUTE = True` in the settings cell to rerun everything.
 
-| # | What | Command |
-|---|---|---|
-| 1 | Notebook | `./run_notebook.sh` or `run_notebook.bat`, then Run All |
-| 2 | GUI | `./run_gui.sh` or `run_gui.bat` |
+---
 
-Notebook order: Setup → Task 1 dataset → Task 2 techniques → Task 3 comparison → Task 4 evaluation → OCR → Discussion → Export. It is meant to be run top to bottom; the later sections read the tables the earlier ones wrote.
+## Team
 
-**Caches.** Three results are reused if they already exist, so a re-run is fast: `results/best_params.json` + `results/tables/tune_log.csv` (tuning), `results/tables/per_image.csv` (evaluation), `results/tables/ocr_readings.csv` (OCR). Set `RECOMPUTE = True` in the Settings cell to throw them away and recompute. Tuning is the slow part: 57 combinations × 140 plates.
+Adham Ashraf Saeed · Hanin Khaled Mohie El-Din · Hanin Mohamed Soliman · Habiba Mohamed Ibrahim Mokhtar · Sama Tarek Abdel Hamid
 
-**Outputs.** The notebook writes every table and figure into `results/`; `report.save_all` prints the paths at the end. The numbers in this README are those files, not a separate run.
+## Reference
 
-## GUI
-
-`gui/app.py` repeats the same protocol interactively, loading the same `results/best_params.json`.
-
-| Tab | What it does |
-|---|---|
-| Enhance | Pick a plate, move a method's parameters, watch the image, its histogram and PSNR / SSIM / MSE update. |
-| Compare all | Run all eight methods on one plate, highlight the best SSIM, export the metrics to CSV. |
-| Batch evaluation | Run a folder of plates with its own tune/test split, with a progress bar, a chart and a results table. |
-| Help | Method descriptions and the metric definitions. |
-
-The GUI is a demo, not the source of the reported numbers: the report and this README come from the notebook's 140 / 560 split.
-
-## Limitations
-
-- **A straight-line kernel is a guess.** `motion_psf` models motion blur as one line at one angle. LPBlur's blur is real, mixed with low light and rain, so Wiener filtering either rings or barely changes the plate (0.655 SSIM, 22.92 dB).
-- **Classical filtering cannot restore the characters.** The best gain is +0.004 SSIM and +0.03 dB PSNR. Making the plate look sharper is not the same as making it readable.
-- **Full-reference metrics favour smooth images.** Gaussian wins SSIM while lowering sharpness from 7.2 to 2.4, which is why edge SSIM, sharpness, noise and OCR are reported next to PSNR and SSIM.
-- **Dark plates score well for free.** Low-light PSNR (26.87 dB baseline) beats normal-light PSNR (19.18 dB) without any enhancement, because the reference is dark too.
-- **The OCR labels are proxy labels.** They come from reading the sharp plate, not from human transcription, and a wrong label is shared by every method.
-- **700 of 10,408 pairs.** The subset clears the brief's 500 minimum, but the tuning grids are coarse (57 combinations in total) and one seed was used.
-- **Grayscale only, as the brief requires.** Colour is discarded before any method runs, so anything encoded in the plate's colour is gone.
-- **Rain is not a separate condition here.** Rainy frames are folded into `low_light` and `normal` instead of being evaluated on their own.
+LPBlur dataset and LPDGAN: *A Dataset and Model for Realistic License Plate Deblurring*, IJCAI 2024 — <https://github.com/haoyGONG/LPDGAN>
